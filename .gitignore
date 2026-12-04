@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+history.json
+.env
+.streamlit/secrets.toml
+.DS_Store

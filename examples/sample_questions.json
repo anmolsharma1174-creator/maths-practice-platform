@@ -1,0 +1,154 @@
+{
+  "mock_test": [
+    {
+      "id": "q-001",
+      "question_type": "calculation",
+      "topic": "Percentages",
+      "year_level": 8,
+      "difficulty": "basic",
+      "question": "Find 15% of $80.",
+      "options": [
+        "$12",
+        "$8",
+        "$15",
+        "$68"
+      ],
+      "correct_option": "A",
+      "answer_value": 12,
+      "wrong_option_reasons": [
+        null,
+        "Found 10% instead of 15%",
+        "Wrote the percentage as the answer",
+        "Subtracted 15% from $80"
+      ],
+      "solutions": [
+        [
+          "Write 15% as a decimal: 15% = 0.15.",
+          "Multiply by the amount: 0.15 × 80.",
+          "0.15 × 80 = 12, so 15% of $80 is $12."
+        ],
+        [
+          "Write 15% as a fraction: 15/100.",
+          "Multiply: 15/100 × 80 = 1200/100.",
+          "Simplify: 1200 ÷ 100 = 12, so the answer is $12."
+        ]
+      ]
+    },
+    {
+      "id": "q-002",
+      "question_type": "equation",
+      "topic": "Linear equations",
+      "year_level": 9,
+      "difficulty": "moderate",
+      "question": "Solve 3x + 5 = 20.",
+      "options": [
+        "x = 15",
+        "x = 5",
+        "x = 25/3",
+        "x = -5"
+      ],
+      "correct_option": "B",
+      "answer_value": 5,
+      "wrong_option_reasons": [
+        "Forgot to divide by 3",
+        null,
+        "Added 5 to both sides instead of subtracting",
+        "Made a sign error"
+      ],
+      "solutions": [
+        [
+          "Get the x-term on its own: subtract 5 from both sides.",
+          "3x + 5 − 5 = 20 − 5, so 3x = 15.",
+          "Divide both sides by 3: x = 15 ÷ 3 = 5."
+        ]
+      ]
+    },
+    {
+      "id": "q-003",
+      "question_type": "word_problem",
+      "topic": "Rates",
+      "year_level": 8,
+      "difficulty": "moderate",
+      "question": "A car travels 180 km in 2.5 hours. What is its average speed?",
+      "options": [
+        "450 km/h",
+        "90 km/h",
+        "72 km/h",
+        "75 km/h"
+      ],
+      "correct_option": "C",
+      "answer_value": 72,
+      "wrong_option_reasons": [
+        "Multiplied distance by time instead of dividing",
+        "Divided by 2 and ignored the half hour",
+        null,
+        "Rounded the time incorrectly"
+      ],
+      "solutions": [
+        [
+          "Recall the formula: average speed = distance ÷ time.",
+          "Substitute: speed = 180 ÷ 2.5.",
+          "180 ÷ 2.5 = 72, so the average speed is 72 km/h."
+        ]
+      ]
+    },
+    {
+      "id": "q-004",
+      "question_type": "geometry",
+      "topic": "Angles in triangles",
+      "year_level": 7,
+      "difficulty": "basic",
+      "question": "Two angles of a triangle are 47° and 68°. What is the third angle?",
+      "options": [
+        "115°",
+        "245°",
+        "75°",
+        "65°"
+      ],
+      "correct_option": "D",
+      "answer_value": 65,
+      "wrong_option_reasons": [
+        "Added the two angles and stopped",
+        "Used 360° instead of 180°",
+        "Made an arithmetic slip",
+        null
+      ],
+      "solutions": [
+        [
+          "Recall: the three angles in a triangle add to 180°.",
+          "Add the two known angles: 47 + 68 = 115.",
+          "Subtract from 180°: 180 − 115 = 65, so the third angle is 65°."
+        ]
+      ]
+    },
+    {
+      "id": "q-005",
+      "question_type": "statement",
+      "topic": "Index laws",
+      "year_level": 10,
+      "difficulty": "advanced",
+      "question": "Which of these statements is true?",
+      "options": [
+        "2³ × 2⁴ = 4⁷",
+        "(2³)² = 2⁶",
+        "2⁻¹ = −2",
+        "2⁰ = 0"
+      ],
+      "correct_option": "B",
+      "answer_value": null,
+      "wrong_option_reasons": [
+        "Multiplied the bases as well as adding the powers (it equals 2⁷)",
+        null,
+        "Treated a negative power as a negative number (2⁻¹ = 1/2)",
+        "Thought anything to the power 0 is 0 (2⁰ = 1)"
+      ],
+      "solutions": [
+        [
+          "Recall the power-of-a-power law: (aᵐ)ⁿ = aᵐˣⁿ.",
+          "Apply it to option B: (2³)² = 2^(3×2) = 2⁶, so B is true.",
+          "Check the others: A equals 2⁷, C equals 1/2, and D equals 1, so they are false."
+        ]
+      ]
+    }
+  ]
+}
