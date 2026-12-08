@@ -4,3 +4,4 @@ history.json
 .env
 .streamlit/secrets.toml
 .DS_Store
+Admin/
