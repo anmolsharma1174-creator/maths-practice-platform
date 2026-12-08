@@ -6,6 +6,7 @@ import sys
 import anthropic
 
 from questions import (generate_checked_questions, DIFFICULTIES, OPTION_LETTERS, EXAMPLES_FILE)
+from scores import build_record, save_score
 
 
 STUDENT_CODE_PATTERN = r"^S\d{2}$"     # S plus two digits, e.g. S01
@@ -162,6 +163,7 @@ def main():
     if "--sample" in sys.argv:
         # Practice mode: the 5 sample questions, no API call, no cost
         questions = load_sample_questions()
+        topic, year_level, difficulty = "sample questions", None, "mixed"
     else:
         if not os.environ.get("ANTHROPIC_API_KEY"):
             print("No API key found. Set ANTHROPIC_API_KEY, or run: python quiz.py --sample")
@@ -183,7 +185,10 @@ def main():
 
     results = run_quiz(questions)
     show_summary(results)
-    # Milestone 7: save student_code and results here
+
+    record = build_record(student_code, topic, year_level, difficulty, questions, results)
+    save_score(record)
+    print("Your results have been saved.")
 
 
 if __name__ == "__main__":
