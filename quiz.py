@@ -1,0 +1,193 @@
+import json
+import os
+import re
+import sys
+
+import anthropic
+
+from questions import (generate_checked_questions, DIFFICULTIES, OPTION_LETTERS, EXAMPLES_FILE)
+
+
+STUDENT_CODE_PATTERN = r"^S\d{2}$"     # S plus two digits, e.g. S01
+YEAR_LEVELS = (7, 12)                  # lowest and highest year level
+MAX_QUESTIONS = 10
+
+
+# ---------- Logic: decides things, never asks or prints (easy to test) ----------
+
+def mark_answer(question, letter):
+    return letter == question["correct_option"]
+
+
+def option_text(question, letter):
+    position = OPTION_LETTERS.index(letter)      # "B" -> 1
+    return question["options"][position]
+
+
+def score(results):
+    correct = 0
+    for result in results:
+        if result["correct"]:
+            correct += 1
+    return correct
+
+
+# ---------- Input: asks the student, and keeps asking until the answer is valid ----------
+
+def ask_student_code():
+    while True:
+        code = input("Student code (e.g. S01): ").strip().upper()
+        if re.search(STUDENT_CODE_PATTERN, code):
+            return code
+        print("Please enter S followed by two digits, e.g. S01.")
+
+
+def ask_number(prompt, lowest, highest):
+    while True:
+        text = input(prompt).strip()
+        try:
+            number = int(text)
+        except ValueError:
+            print(f"Please enter a whole number from {lowest} to {highest}.")
+            continue
+        if lowest <= number <= highest:
+            return number
+        print(f"Please enter a whole number from {lowest} to {highest}.")
+
+
+def ask_choice(prompt, choices):
+    while True:
+        answer = input(prompt).strip().lower()
+        if answer in choices:
+            return answer
+        print(f"Please choose one of: {', '.join(choices)}.")
+
+
+def ask_text(prompt):
+    while True:
+        text = input(prompt).strip()
+        if text != "":
+            return text
+        print("Please type something.")
+
+
+def ask_answer(question):
+    # Returns (letter, hints_used). H reveals the next step of the first method as a hint.
+    steps = question["solutions"][0]
+    hints_used = 0
+    while True:
+        answer = input("Your answer (A–D, or H for a hint): ").strip().upper()
+        if answer in OPTION_LETTERS:
+            return answer, hints_used
+        if answer == "H":
+            if hints_used < len(steps):
+                print(f"Hint: {steps[hints_used]}")
+                hints_used += 1
+            else:
+                print("No more hints: you've seen every step.")
+        else:
+            print("Please type A, B, C or D (or H for a hint).")
+
+
+# ---------- Output: prints things ----------
+
+def show_question(number, total, question):
+    print()
+    print(f"Question {number} of {total}")
+    print(question["question"])
+    for position, option in enumerate(question["options"]):
+        print(f"  {OPTION_LETTERS[position]}) {option}")
+
+
+def show_feedback(question, letter):
+    if mark_answer(question, letter):
+        print("✓ Correct!")
+        return
+
+    correct = question["correct_option"]
+    print(f"✗ Not quite. The answer is {correct}) {option_text(question, correct)}.")
+
+    reason = question["wrong_option_reasons"][OPTION_LETTERS.index(letter)]
+    if reason:
+        print(f"  Your answer comes from: {reason}")
+
+    print("  Worked solution:")
+    for method_number, method in enumerate(question["solutions"], start=1):
+        if len(question["solutions"]) > 1:
+            print(f"  Method {method_number}:")
+        for step_number, step in enumerate(method, start=1):
+            print(f"    {step_number}. {step}")
+
+
+def show_summary(results):
+    print()
+    print(f"Score: {score(results)} / {len(results)}")
+    missed = []
+    for result in results:
+        if not result["correct"]:
+            missed.append(str(result["number"]))
+    if missed:
+        print(f"Missed: Question {', '.join(missed)}")
+    else:
+        print("You got every question right!")
+
+
+# ---------- Running the quiz ----------
+
+def run_quiz(questions):
+    results = []
+    for number, question in enumerate(questions, start=1):
+        show_question(number, len(questions), question)
+        letter, hints_used = ask_answer(question)
+        show_feedback(question, letter)
+        results.append({
+            "number": number,
+            "topic": question["topic"],
+            "difficulty": question["difficulty"],
+            "answer": letter,
+            "correct": mark_answer(question, letter),
+            "hints_used": hints_used,
+        })
+    return results
+
+
+def load_sample_questions():
+    with open(EXAMPLES_FILE, encoding="utf-8") as f:
+        return json.load(f)["mock_test"]
+
+
+def main():
+    student_code = ask_student_code()       # never sent to the AI
+
+    if "--sample" in sys.argv:
+        # Practice mode: the 5 sample questions, no API call, no cost
+        questions = load_sample_questions()
+    else:
+        if not os.environ.get("ANTHROPIC_API_KEY"):
+            print("No API key found. Set ANTHROPIC_API_KEY, or run: python quiz.py --sample")
+            return
+        topic = ask_text("Topic: ")
+        year_level = ask_number(f"Year level ({YEAR_LEVELS[0]}–{YEAR_LEVELS[1]}): ", *YEAR_LEVELS)
+        difficulty = ask_choice(f"Difficulty ({', '.join(DIFFICULTIES)}): ", DIFFICULTIES)
+        n = ask_number(f"How many questions (1–{MAX_QUESTIONS}): ", 1, MAX_QUESTIONS)
+
+        print("\nWriting your questions...")
+        try:
+            questions = generate_checked_questions(topic, year_level, difficulty, n)
+        except ValueError:
+            print("Sorry, I couldn't write good questions this time. Please try again.")
+            return
+        except anthropic.APIError:
+            print("Sorry, I couldn't reach the question writer. Check the internet and try again.")
+            return
+
+    results = run_quiz(questions)
+    show_summary(results)
+    # Milestone 7: save student_code and results here
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except KeyboardInterrupt:
+        print("\nQuiz stopped. See you next time!")
