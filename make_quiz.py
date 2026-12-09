@@ -91,7 +91,11 @@ def save_quiz(quiz, path):
 
 
 def print_next_steps(path):
-    print(f"\nSaved to {path.relative_to(Path(__file__).resolve().parent)}")
+    try:
+        shown = path.resolve().relative_to(Path(__file__).resolve().parent)
+    except ValueError:
+        shown = path
+    print(f"\nSaved to {shown}")
     print("Next: check every question. Fix or delete any that are wrong, then change")
     print('"checked": false to "checked": true at the top of the file.')
 
