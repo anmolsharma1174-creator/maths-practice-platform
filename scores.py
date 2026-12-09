@@ -25,7 +25,8 @@ def save_score(record, path=SCORES_FILE):
         json.dump(scores, f, indent=2, ensure_ascii=False)
 
 
-def build_record(student_code, topic, year_level, difficulty, questions, results, finished=True):
+def build_record(student_code, topic, year_level, difficulty, questions, results, finished=True,
+                 mode="practice"):
     # One record per quiz. Only the student code identifies the student: never a name.
     question_records = []
     for question, result in zip(questions, results):
@@ -52,6 +53,7 @@ def build_record(student_code, topic, year_level, difficulty, questions, results
         "topic": topic,
         "year_level": year_level,
         "difficulty": difficulty,
+        "mode": mode,                             # "practice" (feedback each question) or "exam"
         "score": score,
         "total": len(results),                    # questions answered
         "questions_in_quiz": len(questions),      # questions asked
