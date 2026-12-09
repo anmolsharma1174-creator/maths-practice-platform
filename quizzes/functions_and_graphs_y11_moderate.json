@@ -3,7 +3,7 @@
   "year_level": 11,
   "difficulty": "moderate",
   "created_at": "2026-12-09T14:56:22",
-  "checked": false,
+  "checked": true,
   "mock_test": [
     {
       "question_type": "calculation",
