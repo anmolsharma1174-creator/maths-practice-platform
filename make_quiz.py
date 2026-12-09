@@ -7,7 +7,7 @@ from pathlib import Path
 
 import anthropic
 
-from questions import generate_checked_questions, DIFFICULTIES, OPTION_LETTERS
+from questions import generate_checked_questions, load_notes, DIFFICULTIES, OPTION_LETTERS
 from quiz import ask_text, ask_number, ask_choice, YEAR_LEVELS, MAX_QUESTIONS
 
 QUIZZES_FOLDER = Path(__file__).resolve().parent / "quizzes"
@@ -128,6 +128,21 @@ def main():
         reshuffle(sys.argv[position + 1])
         return
 
+    # Optional notes file: check it before asking anything, so a bad file fails straight away
+    notes, notes_file = None, None
+    if "--notes" in sys.argv:
+        position = sys.argv.index("--notes")
+        if position + 1 >= len(sys.argv):
+            print("Give the notes file after --notes, e.g. python make_quiz.py --notes notes/fractions.md")
+            return
+        try:
+            notes = load_notes(sys.argv[position + 1])
+        except ValueError as error:
+            print(f"Can't use those notes: {error}")
+            return
+        notes_file = Path(sys.argv[position + 1]).name      # file name only, no folders
+        print(f"Using notes from {notes_file} ({len(notes):,} characters).")
+
     print("Make a quiz for students. You'll check it before anyone sits it.\n")
     topic = ask_text("Topic: ")
     year_level = ask_number(f"Year level ({YEAR_LEVELS[0]}–{YEAR_LEVELS[1]}): ", *YEAR_LEVELS)
@@ -136,7 +151,7 @@ def main():
 
     print("\nWriting the questions...")
     try:
-        questions = generate_checked_questions(topic, year_level, difficulty, n)
+        questions = generate_checked_questions(topic, year_level, difficulty, n, notes=notes)
     except ValueError as error:
         print(f"Couldn't get good questions: {error}")
         return
@@ -154,6 +169,8 @@ def main():
         "checked": False,          # set to true by hand once you've checked every question
         "mock_test": questions,
     }
+    if notes_file:
+        quiz["notes_file"] = notes_file      # so you can trace questions back to the notes
 
     path = make_file_name(topic, year_level, difficulty)
     save_quiz(quiz, path)
