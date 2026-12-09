@@ -1,0 +1,126 @@
+quiz_file,question_id,year_level,difficulty,question_type,answer_correct,explanation_ok,problem_type,notes,checked_on
+differential_calculus_y12_advanced.json,q-001,12,advanced,calculation,yes,yes,none,,2026-12-09
+differential_calculus_y12_advanced.json,q-002,12,advanced,calculation,yes,no,bad_distractor,-4e^(-2) didn't come from the stated mistake; replaced with -2e^(-2),2026-12-09
+differential_calculus_y12_advanced.json,q-003,12,advanced,word_problem,yes,no,ambiguous_answer,Answer 108 equalled the surface area given in the question; changed to 75 cm^2 (answer 62.5),2026-12-09
+differential_calculus_y12_advanced.json,q-004,12,advanced,calculation,yes,yes,none,,2026-12-09
+differential_calculus_y12_advanced.json,q-005,12,advanced,word_problem,yes,no,formatting,'x' used for multiplication,2026-12-09
+differential_calculus_y12_basic.json,q-001,12,basic,calculation,yes,yes,none,,2026-12-09
+differential_calculus_y12_basic.json,q-002,12,basic,calculation,yes,yes,none,,2026-12-09
+differential_calculus_y12_basic.json,q-003,12,basic,calculation,yes,yes,none,,2026-12-09
+differential_calculus_y12_basic.json,q-004,12,basic,word_problem,yes,yes,none,,2026-12-09
+differential_calculus_y12_basic.json,q-005,12,basic,calculation,yes,yes,none,,2026-12-09
+differential_calculus_y12_challenging.json,q-001,12,challenging,calculation,yes,yes,none,,2026-12-09
+differential_calculus_y12_challenging.json,q-002,12,challenging,calculation,yes,no,wrong_reason,Reason for √2 didn't lead to √2,2026-12-09
+differential_calculus_y12_challenging.json,q-003,12,challenging,word_problem,yes,yes,none,,2026-12-09
+differential_calculus_y12_challenging.json,q-004,12,challenging,word_problem,yes,yes,none,,2026-12-09
+differential_calculus_y12_challenging.json,q-005,12,challenging,calculation,yes,yes,none,,2026-12-09
+differential_calculus_y12_moderate.json,q-001,12,moderate,calculation,yes,yes,none,,2026-12-09
+differential_calculus_y12_moderate.json,q-002,12,moderate,calculation,yes,yes,none,,2026-12-09
+differential_calculus_y12_moderate.json,q-003,12,moderate,word_problem,yes,yes,none,,2026-12-09
+differential_calculus_y12_moderate.json,q-004,12,moderate,calculation,yes,yes,none,,2026-12-09
+differential_calculus_y12_moderate.json,q-005,12,moderate,word_problem,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_advanced.json,q-001,7,advanced,calculation,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_advanced.json,q-002,7,advanced,calculation,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_advanced.json,q-003,7,advanced,word_problem,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_advanced.json,q-004,7,advanced,word_problem,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_advanced.json,q-005,7,advanced,calculation,yes,no,wrong_reason,Reason for 1/6 didn't lead to 1/6,2026-12-09
+fractions_decimals_and_percentages_y7_basic.json,q-001,7,basic,calculation,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_basic.json,q-002,7,basic,calculation,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_basic.json,q-003,7,basic,word_problem,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_basic.json,q-004,7,basic,calculation,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_basic.json,q-005,7,basic,word_problem,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_challenging.json,q-001,7,challenging,calculation,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_challenging.json,q-002,7,challenging,word_problem,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_challenging.json,q-003,7,challenging,word_problem,yes,no,ambiguous_answer,Amount to add (900 L) equalled the amount already in the tank; changed to 7/8 full (answer 1200 L),2026-12-09
+fractions_decimals_and_percentages_y7_challenging.json,q-004,7,challenging,calculation,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_challenging.json,q-005,7,challenging,word_problem,yes,no,bad_distractor,$270 didn't come from the stated mistake; replaced with $300,2026-12-09
+fractions_decimals_and_percentages_y7_moderate.json,q-001,7,moderate,calculation,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_moderate.json,q-002,7,moderate,word_problem,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_moderate.json,q-003,7,moderate,calculation,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_moderate.json,q-004,7,moderate,calculation,yes,yes,none,,2026-12-09
+fractions_decimals_and_percentages_y7_moderate.json,q-005,7,moderate,word_problem,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_advanced.json,q-001,11,advanced,calculation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_advanced.json,q-002,11,advanced,calculation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_advanced.json,q-003,11,advanced,equation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_advanced.json,q-004,11,advanced,equation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_advanced.json,q-005,11,advanced,word_problem,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_basic.json,q-001,11,basic,calculation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_basic.json,q-002,11,basic,calculation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_basic.json,q-003,11,basic,calculation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_basic.json,q-004,11,basic,statement,yes,no,position_reference,Last step said 'the second set',2026-12-09
+functions_and_graphs_y11_basic.json,q-005,11,basic,calculation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_challenging.json,q-001,11,challenging,calculation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_challenging.json,q-002,11,challenging,calculation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_challenging.json,q-003,11,challenging,calculation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_challenging.json,q-004,11,challenging,word_problem,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_challenging.json,q-005,11,challenging,equation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_moderate.json,q-001,11,moderate,calculation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_moderate.json,q-002,11,moderate,calculation,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_moderate.json,q-003,11,moderate,word_problem,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_moderate.json,q-004,11,moderate,statement,yes,yes,none,,2026-12-09
+functions_and_graphs_y11_moderate.json,q-005,11,moderate,calculation,yes,yes,none,,2026-12-09
+linear_equations_y8_advanced.json,q-001,8,advanced,equation,yes,yes,none,,2026-12-09
+linear_equations_y8_advanced.json,q-002,8,advanced,word_problem,yes,yes,none,,2026-12-09
+linear_equations_y8_advanced.json,q-003,8,advanced,equation,yes,yes,none,,2026-12-09
+linear_equations_y8_advanced.json,q-004,8,advanced,equation,yes,yes,none,,2026-12-09
+linear_equations_y8_advanced.json,q-005,8,advanced,geometry,yes,yes,none,,2026-12-09
+linear_equations_y8_basic.json,q-001,8,basic,equation,yes,yes,none,,2026-12-09
+linear_equations_y8_basic.json,q-002,8,basic,equation,yes,yes,none,,2026-12-09
+linear_equations_y8_basic.json,q-003,8,basic,word_problem,yes,yes,none,,2026-12-09
+linear_equations_y8_basic.json,q-004,8,basic,equation,yes,yes,none,,2026-12-09
+linear_equations_y8_basic.json,q-005,8,basic,equation,yes,yes,none,,2026-12-09
+linear_equations_y8_challenging.json,q-001,8,challenging,equation,yes,no,wrong_reason,Reason for x = −4 was muddled,2026-12-09
+linear_equations_y8_challenging.json,q-002,8,challenging,equation,yes,no,wrong_reason,Reason for x = −19 was muddled,2026-12-09
+linear_equations_y8_challenging.json,q-003,8,challenging,word_problem,yes,yes,none,,2026-12-09
+linear_equations_y8_challenging.json,q-004,8,challenging,equation,yes,yes,none,,2026-12-09
+linear_equations_y8_challenging.json,q-005,8,challenging,word_problem,yes,yes,none,,2026-12-09
+linear_equations_y8_moderate.json,q-001,8,moderate,equation,yes,yes,none,,2026-12-09
+linear_equations_y8_moderate.json,q-002,8,moderate,word_problem,yes,yes,none,,2026-12-09
+linear_equations_y8_moderate.json,q-003,8,moderate,equation,yes,yes,none,,2026-12-09
+linear_equations_y8_moderate.json,q-004,8,moderate,equation,yes,yes,none,,2026-12-09
+linear_equations_y8_moderate.json,q-005,8,moderate,equation,yes,yes,none,,2026-12-09
+pythagoras_theorem_y7_basic.json,q-001,7,basic,calculation,yes,yes,none,,2026-12-09
+pythagoras_theorem_y7_basic.json,q-002,7,basic,calculation,yes,yes,none,,2026-12-09
+pythagoras_theorem_y7_basic.json,q-003,7,basic,word_problem,yes,yes,none,,2026-12-09
+pythagoras_theorem_y7_basic.json,q-004,7,basic,statement,yes,no,position_reference,Steps said 'first/second option'; wrong after shuffling,2026-12-09
+pythagoras_theorem_y7_basic.json,q-005,7,basic,calculation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_advanced.json,q-001,10,advanced,equation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_advanced.json,q-002,10,advanced,equation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_advanced.json,q-003,10,advanced,word_problem,yes,yes,none,,2026-12-09
+quadratic_equations_y10_advanced.json,q-004,10,advanced,calculation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_advanced.json,q-005,10,advanced,equation,yes,no,unclear_step,Called it a difference of squares; it's a quadratic in x²,2026-12-09
+quadratic_equations_y10_basic.json,q-001,10,basic,equation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_basic.json,q-002,10,basic,equation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_basic.json,q-003,10,basic,word_problem,yes,yes,none,,2026-12-09
+quadratic_equations_y10_basic.json,q-004,10,basic,equation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_basic.json,q-005,10,basic,equation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_challenging.json,q-001,10,challenging,equation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_challenging.json,q-002,10,challenging,word_problem,yes,yes,none,,2026-12-09
+quadratic_equations_y10_challenging.json,q-003,10,challenging,calculation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_challenging.json,q-004,10,challenging,calculation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_challenging.json,q-005,10,challenging,equation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_moderate.json,q-001,10,moderate,equation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_moderate.json,q-002,10,moderate,equation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_moderate.json,q-003,10,moderate,equation,yes,yes,none,,2026-12-09
+quadratic_equations_y10_moderate.json,q-004,10,moderate,word_problem,yes,yes,none,,2026-12-09
+quadratic_equations_y10_moderate.json,q-005,10,moderate,equation,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_advanced.json,q-001,9,advanced,word_problem,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_advanced.json,q-002,9,advanced,calculation,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_advanced.json,q-003,9,advanced,geometry,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_advanced.json,q-004,9,advanced,word_problem,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_advanced.json,q-005,9,advanced,equation,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_basic.json,q-001,9,basic,calculation,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_basic.json,q-002,9,basic,calculation,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_basic.json,q-003,9,basic,calculation,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_basic.json,q-004,9,basic,word_problem,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_basic.json,q-005,9,basic,calculation,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_challenging.json,q-001,9,challenging,word_problem,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_challenging.json,q-002,9,challenging,calculation,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_challenging.json,q-003,9,challenging,geometry,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_challenging.json,q-004,9,challenging,word_problem,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_challenging.json,q-005,9,challenging,calculation,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_moderate.json,q-001,9,moderate,geometry,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_moderate.json,q-002,9,moderate,calculation,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_moderate.json,q-003,9,moderate,word_problem,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_moderate.json,q-004,9,moderate,word_problem,yes,yes,none,,2026-12-09
+right_angled_trigonometry_y9_moderate.json,q-005,9,moderate,calculation,yes,no,unclear_step,"Method 2 step 2 corrected itself mid-sentence ('... no,')",2026-12-09

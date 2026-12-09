@@ -26,7 +26,8 @@ A pilot with my own tutoring students runs 9–18 December 2026.
 | `scores.py` | `load_scores`, `save_score`, `build_record(..., finished=True, mode="practice")` → appends to `scores.json` |
 | `examples/sample_questions.json` | 5 hand-written questions, one per question type; the first is the one-shot example in the prompt |
 | `quizzes/*.json` | Tutor-checked quizzes |
-| `notes/quality_check.csv` | My hand-check of generated questions (Milestone 9) |
+| `notes/quality_check.csv` | My hand-check of generated questions (Milestone 9): one row per question, with `answer_correct`, `explanation_ok`, `problem_type` (`none`, `wrong_reason`, `bad_distractor`, `ambiguous_answer`, `position_reference`, `unclear_step`, `formatting`) and notes |
+| `summarise_quality.py` | Prints wrong-answer and explanation-problem rates from `quality_check.csv`, by difficulty, year and problem type |
 | `test_*.py` | pytest tests (`pytest -q`, must pass with no API key) |
 
 ## Question format (do not change without asking)
@@ -49,12 +50,13 @@ Allowed values: difficulty `basic | moderate | advanced | challenging`; question
 - Tests must not call the real API: pass a fake `reply_fn` instead.
 
 ## Status and what's next (as of 9 Dec 2026)
-Done: Milestones 1–4, 6–8 and 10 (pytest tests, 49 passing) of the Quiz Generator Spec, checked quizzes in advance, shuffling, the Streamlit student app with Practice/Exam modes, README, repo pushed to GitHub (`maths-practice-platform`). 24 checked quizzes in `quizzes/`: basic/moderate/advanced/challenging for each of Years 7–12 (one topic per year).
+Done: Milestones 1–4, 6–10 (pytest tests, 56 passing) of the Quiz Generator Spec, checked quizzes in advance, shuffling, the Streamlit student app with Practice/Exam modes, README, repo pushed to GitHub (`maths-practice-platform`). 24 checked quizzes in `quizzes/`: basic/moderate/advanced/challenging for each of Years 7–12 (one topic per year).
+
+Milestone 9 result (all 125 questions hand-checked, 9 Dec): 0 wrong answers (0%), 13 explanation problems (10.4%), mostly in advanced/challenging (10 of 60 vs 3 of 65). Most common: wrong-option reasons that don't lead to the option. All 13 fixed.
 
 Still to do:
-1. **Milestone 9:** hand-check 30 generated questions and record results in `notes/quality_check.csv` (I do the checking; code can help summarise).
-2. **Milestone 5:** generate questions from a notes file (`.txt`/`.md`), wrapped in `<notes>` tags in the prompt; refuse empty or very long files.
-3. Small: a tutor-only view of `scores.json` (per student, per topic).
+1. **Milestone 5:** generate questions from a notes file (`.txt`/`.md`), wrapped in `<notes>` tags in the prompt; refuse empty or very long files.
+2. Small: a tutor-only view of `scores.json` (per student, per topic).
 
 ## Not this project
 A separate project, the Sydney Rentals rebuild (`~/Sydney_rentals_rebuild`), is one I'm writing myself to learn. Don't write code for it; only explain concepts or errors if I ask.
