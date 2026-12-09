@@ -70,7 +70,7 @@ Reply with only the JSON object: no introduction, no explanation, no code fences
 def generate_questions(topic, year_level, difficulty, n):
     prompt = build_prompt(topic, year_level, difficulty, n)
     messages = [{"role": "user", "content": prompt}]
-    reply = get_reply(messages, system_prompt=SYSTEM_PROMPT, max_tokens=4000)
+    reply = get_reply(messages, system_prompt=SYSTEM_PROMPT, max_tokens=700 * n + 500)
     return reply
 
 
@@ -196,7 +196,8 @@ def generate_checked_questions(topic, year_level, difficulty, n, reply_fn=get_re
     messages = [{"role": "user", "content": prompt}]
 
     for attempt in range(1, MAX_ATTEMPTS + 1):
-        reply = reply_fn(messages, system_prompt=SYSTEM_PROMPT, max_tokens=4000)
+        # About 700 tokens per question plus spare, so long quizzes aren't cut off
+        reply = reply_fn(messages, system_prompt=SYSTEM_PROMPT, max_tokens=700 * n + 500)
         good, problems = validate_questions(reply)
 
         if len(good) >= n:
