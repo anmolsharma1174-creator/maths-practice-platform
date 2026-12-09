@@ -49,7 +49,7 @@
       "question": "Let y = x^2 e^(-2x). Find the gradient of the tangent to the curve at x = 1.",
       "options": [
         "0",
-        "-4e^(-2)",
+        "-2e^(-2)",
         "4e^(-2)",
         "e^(-2)"
       ],
@@ -57,7 +57,7 @@
       "answer_value": 0,
       "wrong_option_reasons": [
         null,
-        "Used the product rule but forgot the derivative of x^2 in the first term, giving a single term of -4x e^(-2x)",
+        "Forgot the u′v term, keeping only x²·(−2e^(−2x))",
         "Sign error on the -2x^2 e^(-2x) term from the chain rule, so the two terms add instead of cancel",
         "Substituted x = 1 into y rather than into dy/dx"
       ],
@@ -82,33 +82,33 @@
       "topic": "Optimisation",
       "year_level": 12,
       "difficulty": "advanced",
-      "question": "An open-topped rectangular box has a square base of side x cm and height h cm. The total surface area of the four sides and the base is 108 cm^2. Find the maximum possible volume of the box, in cm^3.",
+      "question": "An open-topped rectangular box has a square base of side x cm and height h cm. The total surface area of the four sides and the base is 75 cm^2. Find the maximum possible volume of the box, in cm^3.",
       "options": [
-        "216",
-        "36",
-        "72",
-        "108"
+        "125",
+        "25",
+        "50",
+        "62.5"
       ],
       "correct_option": "D",
-      "answer_value": 108,
+      "answer_value": 62.5,
       "wrong_option_reasons": [
-        "Assumed the height equals the base side length, so h = x = 6, giving V = 6^3",
+        "Assumed the height equals the base side length, so h = x = 5, giving V = 5^3",
         "Gave the base area x^2 at the optimal point instead of the volume",
-        "Calculated the lateral surface area 4xh = 72 instead of the volume",
+        "Gave the side area 4xh = 50 instead of the volume",
         null
       ],
       "solutions": [
         [
-          "Write the surface area constraint: x^2 + 4xh = 108.",
+          "Write the surface area constraint: x^2 + 4xh = 75.",
           "Rearrange the constraint to make h the subject and substitute into V = x^2 h to write V in terms of x only.",
           "Differentiate V with respect to x and set the derivative equal to zero.",
-          "Solve for x, find h from the constraint, then calculate V. From the constraint, h = (108 - x^2)/(4x), so V = (108x - x^3)/4. Then dV/dx = (108 - 3x^2)/4 = 0 gives x = 6. Then h = (108 - 36)/24 = 3, so V = 36 x 3 = 108 cm^3."
+          "Solve for x, find h from the constraint, then calculate V. From the constraint, h = (75 - x^2)/(4x), so V = (75x - x^3)/4. Then dV/dx = (75 - 3x^2)/4 = 0 gives x = 5. Then h = (75 - 25)/20 = 2.5, so V = 25 × 2.5 = 62.5 cm^3."
         ],
         [
-          "Differentiate the constraint x^2 + 4xh = 108 implicitly with respect to x to find dh/dx.",
+          "Differentiate the constraint x^2 + 4xh = 75 implicitly with respect to x to find dh/dx.",
           "Differentiate V = x^2 h with respect to x using the product rule, and substitute your expression for dh/dx.",
           "Set dV/dx = 0 and solve for the relationship between x and h.",
-          "This gives x = 2h. Substituting into the constraint: 4h^2 + 8h^2 = 108, so 12h^2 = 108, giving h = 3 and x = 6. The maximum volume is 6^2 x 3 = 108 cm^3."
+          "This gives x = 2h. Substituting into the constraint: 4h^2 + 8h^2 = 75, so 12h^2 = 75, giving h = 2.5 and x = 5. The maximum volume is 5^2 × 2.5 = 62.5 cm^3."
         ]
       ],
       "id": "q-003"
@@ -174,7 +174,7 @@
           "Differentiate V with respect to r to get dV/dr, then use the chain rule: dV/dt = (dV/dr)(dr/dt).",
           "Rearrange to make dr/dt the subject and substitute dV/dt = 10 and r = 5.",
           "dV/dr = 4pi r^2, so 10 = 4pi r^2 (dr/dt).",
-          "dr/dt = 10/(4pi x 25) = 1/(10pi), which is approximately 0.0318 cm/s."
+          "dr/dt = 10/(4pi × 25) = 1/(10pi), which is approximately 0.0318 cm/s."
         ],
         [
           "Write the equation dV/dt = 4pi r^2 (dr/dt) by differentiating V implicitly with respect to t.",

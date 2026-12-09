@@ -167,7 +167,7 @@
         "Multiplied by the numerator 3 and ignored the denominator 8",
         "Multiplied by 3/8 instead of by its reciprocal",
         null,
-        "Flipped the first fraction instead of the one being divided by"
+        "Divided the wrong way round (3/8 ÷ 9/4), giving 1/6"
       ],
       "solutions": [
         [

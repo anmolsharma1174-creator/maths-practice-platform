@@ -177,7 +177,7 @@
         ],
         [
           "Find the other acute angle: 90° − 52° = 38°.",
-          "The hypotenuse x is opposite the 38°... no, the 9 cm side is opposite the 38° angle.",
+          "The 9 cm side is opposite the 38° angle.",
           "sin 38° = 9 ÷ x, so x = 9 ÷ sin 38°.",
           "9 ÷ 0.6157 ≈ 14.62, which rounds to 14.6 cm."
         ]

@@ -138,7 +138,7 @@
           "Recall that a function assigns exactly one output to each input.",
           "Check whether any x-value appears more than once with different y-values.",
           "In {(1, 2), (1, 5), (3, 4)}, the input 1 is paired with both 2 and 5.",
-          "So this relation is not a function, and the answer is the second set."
+          "So {(1, 2), (1, 5), (3, 4)} is not a function."
         ],
         [
           "Draw an arrow diagram for each set, joining each input to its output.",

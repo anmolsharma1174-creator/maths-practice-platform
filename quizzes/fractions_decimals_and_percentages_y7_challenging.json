@@ -82,33 +82,33 @@
       "topic": "Fractions",
       "year_level": 7,
       "difficulty": "challenging",
-      "question": "A rainwater tank holds 2400 litres. It is currently 3/8 full. How many litres must be added to make it 3/4 full?",
+      "question": "A rainwater tank holds 2400 litres. It is currently 3/8 full. How many litres must be added to make it 7/8 full?",
       "options": [
         "1500 L",
-        "900 L",
-        "1800 L",
-        "600 L"
+        "1200 L",
+        "2100 L",
+        "900 L"
       ],
       "correct_option": "B",
-      "answer_value": 900,
+      "answer_value": 1200,
       "wrong_option_reasons": [
         "Calculated the space left to fill the tank completely (5/8 of 2400)",
         null,
-        "Found 3/4 of the tank, which is the final amount, not the amount to add",
-        "Subtracted the fractions incorrectly and found the difference to be 1/4"
+        "Found 7/8 of the tank, which is the final amount, not the amount to add",
+        "Gave the amount already in the tank (3/8 of 2400)"
       ],
       "solutions": [
         [
-          "Write the target level, 3/4, and the current level, 3/8, as fractions with the same denominator: 6/8 and 3/8.",
-          "Find the fraction of the tank that needs to be added: 6/8 − 3/8.",
-          "Work out 3/8 of 2400 by dividing by 8 and multiplying by 3.",
-          "So 900 litres must be added."
+          "Write the target level, 7/8, and the current level, 3/8. They already have the same denominator.",
+          "Find the fraction of the tank that needs to be added: 7/8 − 3/8 = 4/8.",
+          "Work out 4/8 of 2400 by dividing by 8 and multiplying by 4: 2400 ÷ 8 = 300, and 300 × 4 = 1200.",
+          "So 1200 litres must be added."
         ],
         [
           "Find 3/8 of 2400: 2400 ÷ 8 = 300, and 300 × 3 = 900. This is the current amount of water.",
-          "Find 3/4 of 2400: 2400 ÷ 4 = 600, and 600 × 3 = 1800. This is the target amount of water.",
-          "Subtract the current amount from the target amount: 1800 − 900.",
-          "The amount to add is 900 litres."
+          "Find 7/8 of 2400: 2400 ÷ 8 = 300, and 300 × 7 = 2100. This is the target amount of water.",
+          "Subtract the current amount from the target amount: 2100 − 900.",
+          "The amount to add is 1200 litres."
         ]
       ],
       "id": "q-003"
@@ -157,7 +157,7 @@
       "question": "After a 20% discount, a bike is sold for $360. What was the original price of the bike?",
       "options": [
         "$450",
-        "$270",
+        "$300",
         "$288",
         "$432"
       ],
@@ -165,7 +165,7 @@
       "answer_value": 450,
       "wrong_option_reasons": [
         null,
-        "Took 20% of the sale price, $90, and subtracted it from $360, which mixes up the original and sale prices",
+        "Divided $360 by 1.2, thinking a 20% discount is undone by dividing by 1.2",
         "Applied a 20% discount to the sale price, which was already discounted",
         "Increased $360 by 20% instead of finding the original price"
       ],

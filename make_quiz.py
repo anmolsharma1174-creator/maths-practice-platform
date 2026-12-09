@@ -12,8 +12,10 @@ from quiz import ask_text, ask_number, ask_choice, YEAR_LEVELS, MAX_QUESTIONS
 
 QUIZZES_FOLDER = Path(__file__).resolve().parent / "quizzes"
 
-# Steps or reasons like "option B is true" stop making sense once the options move
-LETTER_REFERENCE = r"\b(?:option|answer|choice)s? [A-D]\b|\b[A-D]\) "
+# Steps or reasons like "option B is true" or "the second option" stop making sense
+# once the options move
+LETTER_REFERENCE = (r"\b(?:option|answer|choice)s? [A-D]\b|\b[A-D]\) "
+                    r"|\b(?:first|second|third|fourth|last) (?:option|answer|choice|set)s?\b")
 
 
 def make_file_name(topic, year_level, difficulty):

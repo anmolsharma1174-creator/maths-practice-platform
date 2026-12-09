@@ -57,7 +57,7 @@
       "wrong_option_reasons": [
         null,
         "Confused stationary points with the zeros of f, giving x = 0 as the answer",
-        "Solved 2x = x² by dividing both sides by x and wrongly obtained x² = 2",
+        "Wrote the derivative as e⁻ˣ(2 − x²), so solved x² = 2",
         "Dropped the minus sign in the derivative of e⁻ˣ, leading to the factor (2 + x) and a root of −2"
       ],
       "solutions": [

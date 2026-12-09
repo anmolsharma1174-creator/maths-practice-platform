@@ -142,8 +142,8 @@
       "solutions": [
         [
           "Recall that a triangle is right-angled only if a² + b² = c², where c is the longest side.",
-          "Test the first option: 5² + 6² = 25 + 36 = 61, and 7² = 49. These are not equal.",
-          "Test the second option: 6² + 8² = 36 + 64 = 100, and 10² = 100. These are equal.",
+          "Test 5 cm, 6 cm and 7 cm: 5² + 6² = 25 + 36 = 61, and 7² = 49. These are not equal.",
+          "Test 6 cm, 8 cm and 10 cm: 6² + 8² = 36 + 64 = 100, and 10² = 100. These are equal.",
           "So the triangle with sides 6 cm, 8 cm and 10 cm is right-angled."
         ],
         [

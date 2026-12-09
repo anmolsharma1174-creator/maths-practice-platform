@@ -2,6 +2,8 @@ import copy
 import json
 from collections import Counter
 
+import pytest
+
 import make_quiz
 from make_quiz import shuffle_options, add_ids, make_file_name, letter_warnings
 from questions import EXAMPLES_FILE, OPTION_LETTERS
@@ -61,6 +63,16 @@ def test_letter_warnings_flag_option_letters():
     question = {"wrong_option_reasons": [None, "Chose option B by mistake", "Fine", "Fine"],
                 "solutions": [["So the answer is C) 12."]]}
     assert len(letter_warnings(question)) == 2
+
+
+@pytest.mark.parametrize("text", [
+    "Test the first option: 5² + 6² = 61.",
+    "So this relation is not a function, and the answer is the second set.",
+    "The last choice is too big.",
+])
+def test_letter_warnings_flag_position_words(text):
+    question = {"wrong_option_reasons": [None, "Fine", "Fine", "Fine"], "solutions": [[text]]}
+    assert letter_warnings(question) == [text]
 
 
 def test_no_warnings_for_ordinary_text():

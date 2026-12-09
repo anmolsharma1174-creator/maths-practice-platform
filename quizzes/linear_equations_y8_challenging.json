@@ -21,7 +21,7 @@
       "answer_value": 11,
       "wrong_option_reasons": [
         null,
-        "Moved +15 to the right-hand side as +15 instead of −15, giving 6x + 15 = 4x + 7, then mis-handled the signs",
+        "Expanded 3(2x − 5) as 6x + 15 (sign error)",
         "Made a sign error when moving −7 across the equals sign, giving 6x − 15 = 4x − 7",
         "Multiplied 3 by 2x but did not multiply 3 by −5, so the equation became 6x − 5 = 4x + 7"
       ],
@@ -58,7 +58,7 @@
       "answer_value": -11,
       "wrong_option_reasons": [
         "Forgot to multiply the second fraction's numerator by 4 when clearing denominators, so it became 3(x + 3) − (x − 1) = 24",
-        "Did not distribute the negative sign to both terms in (x − 1), writing −4x − 4 incorrectly as −4x − 4 with the sign of the −4 lost, then solved",
+        "Expanded −4(x − 1) as −4x − 4 instead of −4x + 4",
         "Found the correct magnitude but forgot the negative sign on the final answer",
         null
       ],
