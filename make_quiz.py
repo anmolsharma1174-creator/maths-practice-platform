@@ -1,5 +1,7 @@
 import json
+import random
 import re
+import sys
 from datetime import datetime
 from pathlib import Path
 
@@ -9,6 +11,9 @@ from questions import generate_checked_questions, DIFFICULTIES, OPTION_LETTERS
 from quiz import ask_text, ask_number, ask_choice, YEAR_LEVELS, MAX_QUESTIONS
 
 QUIZZES_FOLDER = Path(__file__).resolve().parent / "quizzes"
+
+# Steps or reasons like "option B is true" stop making sense once the options move
+LETTER_REFERENCE = r"\b(?:option|answer|choice)s? [A-D]\b|\b[A-D]\) "
 
 
 def make_file_name(topic, year_level, difficulty):
@@ -30,6 +35,35 @@ def add_ids(questions):
     return questions
 
 
+def shuffle_options(questions):
+    # The AI tends to put the right answer first. Spread the correct answers evenly
+    # over A–D (e.g. 5 questions -> A, B, C, D and one extra), in a random order.
+    targets = [position % len(OPTION_LETTERS) for position in range(len(questions))]
+    random.shuffle(targets)
+
+    for question, target in zip(questions, targets):
+        correct_position = OPTION_LETTERS.index(question["correct_option"])
+
+        # Keep each option with its reason, so they move together
+        pairs = list(zip(question["options"], question["wrong_option_reasons"]))
+        correct_pair = pairs.pop(correct_position)
+        random.shuffle(pairs)                  # the three wrong options, in random order
+        pairs.insert(target, correct_pair)     # the right answer goes in its target spot
+
+        question["options"] = [option for option, reason in pairs]
+        question["wrong_option_reasons"] = [reason for option, reason in pairs]
+        question["correct_option"] = OPTION_LETTERS[target]
+    return questions
+
+
+def letter_warnings(question):
+    # Text that names an option by letter, which may now point at the wrong option
+    texts = [reason for reason in question["wrong_option_reasons"] if reason]
+    for method in question["solutions"]:
+        texts.extend(method)
+    return [text for text in texts if re.search(LETTER_REFERENCE, text)]
+
+
 def print_for_review(questions):
     # Everything you need to check each question, in one readable block
     for question in questions:
@@ -43,9 +77,51 @@ def print_for_review(questions):
             print(f"  Method {method_number}:")
             for step_number, step in enumerate(method, start=1):
                 print(f"    {step_number}. {step}")
+        for text in letter_warnings(question):
+            print(f"  ⚠ Names an option by letter. Check it still matches after shuffling: \"{text}\"")
+
+    letters = "".join(question["correct_option"] for question in questions)
+    print(f"\nCorrect answers in order: {letters}")
+
+
+def save_quiz(quiz, path):
+    QUIZZES_FOLDER.mkdir(exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(quiz, f, indent=2, ensure_ascii=False)
+
+
+def print_next_steps(path):
+    print(f"\nSaved to {path.relative_to(Path(__file__).resolve().parent)}")
+    print("Next: check every question. Fix or delete any that are wrong, then change")
+    print('"checked": false to "checked": true at the top of the file.')
+
+
+def reshuffle(path_text):
+    # Re-order the options of a quiz you've already made: no API call, no new questions
+    path = Path(path_text)
+    try:
+        with open(path, encoding="utf-8") as f:
+            quiz = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        print(f"Couldn't read a quiz from {path}.")
+        return
+
+    quiz["mock_test"] = shuffle_options(quiz["mock_test"])
+    quiz["checked"] = False        # only the order changed, but glance over it before students do
+    save_quiz(quiz, path)
+    print_for_review(quiz["mock_test"])
+    print_next_steps(path)
 
 
 def main():
+    if "--reshuffle" in sys.argv:
+        position = sys.argv.index("--reshuffle")
+        if position + 1 >= len(sys.argv):
+            print("Give the quiz file after --reshuffle, e.g. python make_quiz.py --reshuffle quizzes/x.json")
+            return
+        reshuffle(sys.argv[position + 1])
+        return
+
     print("Make a quiz for students. You'll check it before anyone sits it.\n")
     topic = ask_text("Topic: ")
     year_level = ask_number(f"Year level ({YEAR_LEVELS[0]}–{YEAR_LEVELS[1]}): ", *YEAR_LEVELS)
@@ -62,6 +138,7 @@ def main():
         print("Couldn't reach the API. Check the internet and your API key.")
         return
 
+    questions = shuffle_options(questions)
     questions = add_ids(questions)
     quiz = {
         "topic": topic,
@@ -72,15 +149,10 @@ def main():
         "mock_test": questions,
     }
 
-    QUIZZES_FOLDER.mkdir(exist_ok=True)
     path = make_file_name(topic, year_level, difficulty)
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(quiz, f, indent=2, ensure_ascii=False)
-
+    save_quiz(quiz, path)
     print_for_review(questions)
-    print(f"\nSaved to {path.relative_to(Path(__file__).resolve().parent)}")
-    print("Next: check every question. Fix or delete any that are wrong, then change")
-    print('"checked": false to "checked": true at the top of the file.')
+    print_next_steps(path)
 
 
 if __name__ == "__main__":
