@@ -1,0 +1,194 @@
+{
+  "topic": "Right-Angled Trigonometry",
+  "year_level": 9,
+  "difficulty": "advanced",
+  "created_at": "2026-12-09T14:55:46",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "word_problem",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "advanced",
+      "question": "From a point A on level ground, the angle of elevation to the top of a tower is 32°. After walking 40 m directly towards the tower to point B, the angle of elevation becomes 47°. To the nearest tenth of a metre, how high is the tower?",
+      "options": [
+        "95.9 m",
+        "42.9 m",
+        "25.0 m",
+        "59.9 m"
+      ],
+      "correct_option": "D",
+      "answer_value": 59.9,
+      "wrong_option_reasons": [
+        "Found the distance from A to the tower instead of the height",
+        "Used the 40 m walk as the adjacent side with the 47° angle, giving h = 40 tan 47°",
+        "Used the 40 m walk as the adjacent side with the 32° angle, giving h = 40 tan 32°",
+        null
+      ],
+      "solutions": [
+        [
+          "Let h be the height of the tower and d be the distance from A to the base of the tower.",
+          "From A, tan 32° = h/d, so h = d tan 32°.",
+          "From B, which is 40 m closer, the distance is d − 40, so tan 47° = h/(d − 40) and h = (d − 40) tan 47°.",
+          "Set the two expressions for h equal: d tan 32° = (d − 40) tan 47°.",
+          "Collect the d terms: d(tan 47° − tan 32°) = 40 tan 47°, so d = 40 tan 47° ÷ (tan 47° − tan 32°) ≈ 95.86 m.",
+          "Substitute back: h = d tan 32° ≈ 95.86 × 0.6249 ≈ 59.9, so the tower is about 59.9 m high."
+        ],
+        [
+          "Let h be the height of the tower.",
+          "From A, the horizontal distance to the base is h ÷ tan 32° = h cot 32°.",
+          "From B, the horizontal distance to the base is h cot 47°.",
+          "The difference between these distances is 40 m, so h cot 32° − h cot 47° = 40.",
+          "Factor out h: h(cot 32° − cot 47°) = 40. Using cot 32° ≈ 1.6003 and cot 47° ≈ 0.9325, the bracket is ≈ 0.6678.",
+          "Divide: h = 40 ÷ 0.6678 ≈ 59.9, so the tower is about 59.9 m high."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "advanced",
+      "question": "An acute angle θ satisfies sin θ = 0.6. What is the exact value of tan θ?",
+      "options": [
+        "0.6",
+        "1.33",
+        "0.75",
+        "0.8"
+      ],
+      "correct_option": "C",
+      "answer_value": 0.75,
+      "wrong_option_reasons": [
+        "Gave sin θ instead of tan θ",
+        "Used cot θ = adjacent ÷ opposite, which is the reciprocal of tan θ",
+        null,
+        "Gave cos θ instead of tan θ"
+      ],
+      "solutions": [
+        [
+          "Draw a right-angled triangle with hypotenuse 5 and the side opposite θ equal to 3, so that sin θ = 3/5 = 0.6.",
+          "Use Pythagoras to find the adjacent side: adjacent² = 5² − 3² = 16.",
+          "So the adjacent side is 4.",
+          "Use tan θ = opposite ÷ adjacent = 3/4 = 0.75."
+        ],
+        [
+          "Use sin²θ + cos²θ = 1 to find cos θ: cos²θ = 1 − 0.6² = 0.64.",
+          "Since θ is acute, cos θ is positive, so cos θ = 0.8.",
+          "Use tan θ = sin θ ÷ cos θ = 0.6 ÷ 0.8.",
+          "So tan θ = 0.75."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "geometry",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "advanced",
+      "question": "The diagonals of a rhombus are 12 cm and 16 cm long. To the nearest tenth of a degree, what is the angle between one side of the rhombus and the diagonal of length 12 cm?",
+      "options": [
+        "106.3°",
+        "53.1°",
+        "26.6°",
+        "36.9°"
+      ],
+      "correct_option": "B",
+      "answer_value": 53.1,
+      "wrong_option_reasons": [
+        "Doubled the angle, treating it as the full angle at the vertex rather than the angle between the side and the half-diagonal",
+        null,
+        "Used the full 12 cm diagonal instead of the half-diagonal of 6 cm, giving tan θ = 6 ÷ 12",
+        "Used the half-diagonal of 8 cm instead of 6 cm, so found the complementary angle"
+      ],
+      "solutions": [
+        [
+          "Recall that the diagonals of a rhombus bisect each other at right angles.",
+          "So the half-diagonals are 6 cm and 8 cm, and each side of the rhombus (10 cm) is the hypotenuse of a right-angled triangle.",
+          "Let θ be the angle between the side and the 12 cm diagonal. In that triangle, the side adjacent to θ is the half-diagonal of 6 cm.",
+          "Use cos θ = adjacent ÷ hypotenuse = 6/10 = 0.6.",
+          "So θ = cos⁻¹(0.6) ≈ 53.1°."
+        ],
+        [
+          "Use the same right-angled triangle, with hypotenuse 10 cm.",
+          "The side opposite θ is the half-diagonal of 8 cm, so sin θ = 8/10 = 0.8.",
+          "Use the inverse sine: θ = sin⁻¹(0.8) ≈ 53.1°."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "advanced",
+      "question": "Mia flies a kite on a string 85 m long. The string makes an angle of 38° with the horizontal ground. Mia holds the reel 1.5 m above the ground. To the nearest tenth of a metre, how high above the ground is the kite?",
+      "options": [
+        "53.8 m",
+        "52.3 m",
+        "68.5 m",
+        "85.0 m"
+      ],
+      "correct_option": "A",
+      "answer_value": 53.8,
+      "wrong_option_reasons": [
+        null,
+        "Forgot to add Mia's hand height of 1.5 m to the vertical height of the kite",
+        "Used cos 38° instead of sin 38°, finding the horizontal distance and adding the hand height",
+        "Took the string length as the height, ignoring the angle"
+      ],
+      "solutions": [
+        [
+          "Let h be the height of the kite above Mia's hand, which is the side opposite the 38° angle.",
+          "Use sin 38° = h/85, so h = 85 sin 38°.",
+          "Calculate 85 × 0.6157 ≈ 52.3 m.",
+          "Add Mia's hand height of 1.5 m: total height ≈ 52.3 + 1.5 = 53.8 m."
+        ],
+        [
+          "Find the horizontal distance from Mia to the kite: 85 cos 38° ≈ 66.98 m.",
+          "Use Pythagoras to find the vertical height above the hand: √(85² − 66.98²) = √(2738.9) ≈ 52.3 m.",
+          "Add Mia's hand height of 1.5 m.",
+          "So the kite is about 53.8 m above the ground."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "advanced",
+      "question": "A right-angled triangle has an angle of 35°. The side opposite the 35° angle is x cm, and the hypotenuse is (x + 4) cm. Solve for x, correct to one decimal place.",
+      "options": [
+        "5.4",
+        "2.3",
+        "18.1",
+        "1.5"
+      ],
+      "correct_option": "A",
+      "answer_value": 5.4,
+      "wrong_option_reasons": [
+        null,
+        "Wrote x = 4 sin 35° and forgot to collect the x terms",
+        "Used cos 35° instead of sin 35° in the ratio",
+        "Sign error when collecting terms: wrote x + x sin 35° = 4 sin 35°"
+      ],
+      "solutions": [
+        [
+          "Write the ratio for the 35° angle: sin 35° = opposite ÷ hypotenuse = x/(x + 4).",
+          "Multiply both sides by (x + 4): x = (x + 4) sin 35°.",
+          "Expand: x = x sin 35° + 4 sin 35°.",
+          "Collect the x terms on one side: x − x sin 35° = 4 sin 35°, so x(1 − sin 35°) = 4 sin 35°.",
+          "Divide: x = 4 sin 35° ÷ (1 − sin 35°) ≈ 2.2943 ÷ 0.4264 ≈ 5.38, so x ≈ 5.4."
+        ],
+        [
+          "Let h = x + 4 be the hypotenuse, so x = h − 4.",
+          "The opposite side is x = h sin 35°, so h − 4 = h sin 35°.",
+          "Collect the h terms: h(1 − sin 35°) = 4, so h = 4 ÷ (1 − sin 35°) ≈ 9.380.",
+          "Subtract 4 to find x: x ≈ 9.380 − 4 = 5.38, so x ≈ 5.4."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "topic": "Linear Equations",
+  "year_level": 8,
+  "difficulty": "advanced",
+  "created_at": "2026-12-09T14:54:44",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "equation",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "advanced",
+      "question": "Solve 3(2x - 5) = 4x + 7.",
+      "options": [
+        "x = 22",
+        "x = -11",
+        "x = 11",
+        "x = 6"
+      ],
+      "correct_option": "C",
+      "answer_value": 11,
+      "wrong_option_reasons": [
+        "Moved the -15 across as +15 but forgot to divide 2x by 2",
+        "Made a sign error when moving terms, giving 2x = -22",
+        null,
+        "Expanded 3(2x - 5) as 6x - 5, forgetting to multiply the -5 by 3"
+      ],
+      "solutions": [
+        [
+          "Expand the brackets on the left: 3 × 2x and 3 × -5.",
+          "Write the equation as 6x - 15 = 4x + 7.",
+          "Collect the x terms on one side by subtracting 4x from both sides.",
+          "Collect the constants on the other side by adding 15 to both sides, giving 2x = 22.",
+          "Divide both sides by 2: x = 11."
+        ],
+        [
+          "Substitute each option into both sides and check which one balances.",
+          "Try x = 11: left side is 3(22 - 5) = 3 × 17 = 51.",
+          "Right side is 4(11) + 7 = 44 + 7 = 51.",
+          "Both sides equal 51, so x = 11."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "advanced",
+      "question": "Plan A for a mobile phone costs a $30 monthly fee plus 20 cents per minute of calls. Plan B costs a $12 monthly fee plus 45 cents per minute of calls. For how many minutes of calls do the two plans cost the same?",
+      "options": [
+        "72 minutes",
+        "42 minutes",
+        "90 minutes",
+        "40 minutes"
+      ],
+      "correct_option": "A",
+      "answer_value": 72,
+      "wrong_option_reasons": [
+        null,
+        "Added the two monthly fees ($30 + $12) instead of finding the difference between the costs",
+        "Divided the $18 difference by the Plan A rate of 0.20 only, ignoring the Plan B rate",
+        "Divided the $18 difference by the Plan B rate of 0.45 only, ignoring the Plan A rate"
+      ],
+      "solutions": [
+        [
+          "Let m be the number of minutes of calls.",
+          "Write the cost of Plan A as 30 + 0.20m and the cost of Plan B as 12 + 0.45m.",
+          "Set the two costs equal: 30 + 0.20m = 12 + 0.45m.",
+          "Subtract 12 and 0.20m from both sides to get 18 = 0.25m.",
+          "Divide both sides by 0.25: m = 72 minutes."
+        ],
+        [
+          "Find the difference in monthly fees: $30 - $12 = $18.",
+          "Find how much Plan B gains per minute compared with Plan A: 0.45 - 0.20 = 0.25 per minute.",
+          "Divide the fee difference by the gain per minute: 18 ÷ 0.25.",
+          "18 ÷ 0.25 = 72, so the plans cost the same at 72 minutes."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "advanced",
+      "question": "Solve (x + 3)/4 - (x - 1)/3 = 2.",
+      "options": [
+        "x = -11",
+        "x = 7",
+        "x = -19",
+        "x = 11"
+      ],
+      "correct_option": "A",
+      "answer_value": -11,
+      "wrong_option_reasons": [
+        null,
+        "Multiplied only the first fraction by 12 and left the second fraction without multiplying",
+        "Expanded -4(x - 1) as -4x - 4, getting the sign of the constant wrong",
+        "Dropped the negative sign when solving -x = 11, giving x = 11"
+      ],
+      "solutions": [
+        [
+          "Find the lowest common denominator of 4 and 3, which is 12.",
+          "Multiply every term on both sides by 12 to clear the fractions: 3(x + 3) - 4(x - 1) = 24.",
+          "Expand the brackets carefully, remembering that the minus sign applies to both terms: 3x + 9 - 4x + 4 = 24.",
+          "Simplify the left side to get -x + 13 = 24.",
+          "Subtract 13 from both sides: -x = 11, so x = -11."
+        ],
+        [
+          "Substitute x = -11 into the left side to check.",
+          "(-11 + 3)/4 = -8/4 = -2.",
+          "(-11 - 1)/3 = -12/3 = -4.",
+          "Left side = -2 - (-4) = -2 + 4 = 2, which matches the right side, so x = -11."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "advanced",
+      "question": "The equation 4x + a = 2(x - 3) has the solution x = -4. What is the value of a?",
+      "options": [
+        "a = -30",
+        "a = 2",
+        "a = -2",
+        "a = 5"
+      ],
+      "correct_option": "B",
+      "answer_value": 2,
+      "wrong_option_reasons": [
+        "Subtracted -14 from -16 incorrectly as -16 - 14, then wrote the result as a",
+        null,
+        "Subtracted in the wrong order, calculating -16 - (-14) instead of finding the missing number",
+        "Expanded 2(x - 3) as 2x - 3, forgetting to multiply the -3 by 2"
+      ],
+      "solutions": [
+        [
+          "Since x = -4 is a solution, substitute x = -4 into both sides of the equation.",
+          "Left side: 4(-4) + a = -16 + a.",
+          "Right side: 2(-4 - 3) = 2 × (-7) = -14.",
+          "Set the two sides equal: -16 + a = -14.",
+          "Add 16 to both sides to find a = 2."
+        ],
+        [
+          "Expand the right side first: 2(x - 3) = 2x - 6, so the equation is 4x + a = 2x - 6.",
+          "Subtract 2x from both sides: 2x + a = -6.",
+          "Substitute x = -4: 2(-4) + a = -6, which gives -8 + a = -6.",
+          "Add 8 to both sides to find a = 2."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "geometry",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "advanced",
+      "question": "A rectangle has a perimeter of 54 cm. Its length is 3 cm more than twice its width. What is the width of the rectangle?",
+      "options": [
+        "9 cm",
+        "17 cm",
+        "8.5 cm",
+        "8 cm"
+      ],
+      "correct_option": "D",
+      "answer_value": 8,
+      "wrong_option_reasons": [
+        "Forgot to multiply the constant 6 when expanding 2(w + 2w + 3), getting 6w = 54",
+        "Added the sides without doubling, using w + 2w + 3 = 54 as the perimeter equation",
+        "Did not multiply the 3 by 2 when expanding, giving 2(w + 2w) + 3 = 54, so 6w = 51",
+        null
+      ],
+      "solutions": [
+        [
+          "Let the width be w cm. Then the length is (2w + 3) cm.",
+          "Use the perimeter formula P = 2(length + width).",
+          "Write the equation: 2(2w + 3 + w) = 54.",
+          "Simplify inside the brackets: 2(3w + 3) = 54, then expand to get 6w + 6 = 54.",
+          "Subtract 6 from both sides: 6w = 48, so w = 8."
+        ],
+        [
+          "Let the width be w cm, so the length is (2w + 3) cm.",
+          "A rectangle has two widths and two lengths, so write the perimeter as w + (2w + 3) + w + (2w + 3) = 54.",
+          "Collect like terms: 6w + 6 = 54.",
+          "Solve: 6w = 48, so w = 8.",
+          "Check: length = 2(8) + 3 = 19 cm, and 2(8 + 19) = 54 cm."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

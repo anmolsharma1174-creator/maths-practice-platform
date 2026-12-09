@@ -1,0 +1,189 @@
+{
+  "topic": "Fractions, Decimals and Percentages",
+  "year_level": 7,
+  "difficulty": "challenging",
+  "created_at": "2026-12-09T14:55:09",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "calculation",
+      "topic": "Fractions",
+      "year_level": 7,
+      "difficulty": "challenging",
+      "question": "Calculate 2/3 of 3/4 of 96.",
+      "options": [
+        "64",
+        "24",
+        "48",
+        "72"
+      ],
+      "correct_option": "C",
+      "answer_value": 48,
+      "wrong_option_reasons": [
+        "Applied only the 2/3 and ignored the 3/4",
+        "Divided 96 by the denominator 4 and ignored the numerators",
+        null,
+        "Found 3/4 of 96 and stopped before applying the 2/3"
+      ],
+      "solutions": [
+        [
+          "Find 3/4 of 96 first by dividing 96 by 4, then multiplying by 3.",
+          "Write 3/4 of 96 as a number.",
+          "Now find 2/3 of your answer by dividing by 3, then multiplying by 2.",
+          "So 2/3 of 3/4 of 96 is 48."
+        ],
+        [
+          "Multiply the fractions first: 2/3 × 3/4 = 6/12.",
+          "Simplify 6/12 to 1/2.",
+          "Find 1/2 of 96.",
+          "So the answer is 48."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Percentages",
+      "year_level": 7,
+      "difficulty": "challenging",
+      "question": "A jacket costs $80. Its price is increased by 25%. The new price is then reduced by 25%. What is the final price of the jacket?",
+      "options": [
+        "$75",
+        "$100",
+        "$80",
+        "$60"
+      ],
+      "correct_option": "A",
+      "answer_value": 75,
+      "wrong_option_reasons": [
+        null,
+        "Applied the 25% increase but forgot the 25% reduction",
+        "Assumed the increase and decrease of 25% cancel out",
+        "Applied only the 25% reduction to the original $80 and forgot the increase"
+      ],
+      "solutions": [
+        [
+          "Find 25% of $80 and add it to get the price after the increase.",
+          "Work out the new price after the increase.",
+          "Now find 25% of that new price and subtract it.",
+          "The final price is $75."
+        ],
+        [
+          "Write the increase as a multiplier: 100% + 25% = 125%, so multiply by 1.25.",
+          "Write the decrease as a multiplier: 100% − 25% = 75%, so multiply by 0.75.",
+          "Calculate 80 × 1.25 × 0.75.",
+          "Calculate 80 × 1.25 = 100, then 100 × 0.75 = 75, so the final price is $75."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Fractions",
+      "year_level": 7,
+      "difficulty": "challenging",
+      "question": "A rainwater tank holds 2400 litres. It is currently 3/8 full. How many litres must be added to make it 3/4 full?",
+      "options": [
+        "1500 L",
+        "900 L",
+        "1800 L",
+        "600 L"
+      ],
+      "correct_option": "B",
+      "answer_value": 900,
+      "wrong_option_reasons": [
+        "Calculated the space left to fill the tank completely (5/8 of 2400)",
+        null,
+        "Found 3/4 of the tank, which is the final amount, not the amount to add",
+        "Subtracted the fractions incorrectly and found the difference to be 1/4"
+      ],
+      "solutions": [
+        [
+          "Write the target level, 3/4, and the current level, 3/8, as fractions with the same denominator: 6/8 and 3/8.",
+          "Find the fraction of the tank that needs to be added: 6/8 − 3/8.",
+          "Work out 3/8 of 2400 by dividing by 8 and multiplying by 3.",
+          "So 900 litres must be added."
+        ],
+        [
+          "Find 3/8 of 2400: 2400 ÷ 8 = 300, and 300 × 3 = 900. This is the current amount of water.",
+          "Find 3/4 of 2400: 2400 ÷ 4 = 600, and 600 × 3 = 1800. This is the target amount of water.",
+          "Subtract the current amount from the target amount: 1800 − 900.",
+          "The amount to add is 900 litres."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Decimals and Fractions",
+      "year_level": 7,
+      "difficulty": "challenging",
+      "question": "Calculate 0.375 × 2/5. Which is the correct answer?",
+      "options": [
+        "0.9375",
+        "0.015",
+        "0.75",
+        "0.15"
+      ],
+      "correct_option": "D",
+      "answer_value": 0.15,
+      "wrong_option_reasons": [
+        "Divided by 2/5 instead of multiplying by it",
+        "Made a decimal point error when working with 0.15",
+        "Multiplied 0.375 by 2 and forgot to apply the 5 in the denominator",
+        null
+      ],
+      "solutions": [
+        [
+          "Write 0.375 as a fraction: 375/1000, then simplify to 3/8.",
+          "Multiply 3/8 by 2/5.",
+          "Multiply the numerators and the denominators: 6/40.",
+          "Simplify 6/40 to 3/20, then write it as a decimal: 3 ÷ 20 = 0.15."
+        ],
+        [
+          "Write 2/5 as a decimal: 2 ÷ 5 = 0.4.",
+          "Multiply 0.375 by 0.4: 0.375 × 0.4.",
+          "Use 375 × 4 = 1500, then count the decimal places: 3 + 1 = 4.",
+          "So 0.375 × 0.4 = 0.1500 = 0.15."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Percentages",
+      "year_level": 7,
+      "difficulty": "challenging",
+      "question": "After a 20% discount, a bike is sold for $360. What was the original price of the bike?",
+      "options": [
+        "$450",
+        "$270",
+        "$288",
+        "$432"
+      ],
+      "correct_option": "A",
+      "answer_value": 450,
+      "wrong_option_reasons": [
+        null,
+        "Took 20% of the sale price, $90, and subtracted it from $360, which mixes up the original and sale prices",
+        "Applied a 20% discount to the sale price, which was already discounted",
+        "Increased $360 by 20% instead of finding the original price"
+      ],
+      "solutions": [
+        [
+          "Let the original price be 100%. After a 20% discount, the sale price is 80% of the original.",
+          "So 80% of the original price is $360.",
+          "Find 1% of the original price: $360 ÷ 80 = $4.50.",
+          "Multiply by 100 to find 100%: $4.50 × 100 = $450."
+        ],
+        [
+          "Write the sale price as a percentage of the original: 100% − 20% = 80%, which is 0.8 as a decimal.",
+          "Divide the sale price by 0.8: 360 ÷ 0.8.",
+          "Calculate 360 ÷ 0.8 = 450.",
+          "Check: 20% of $450 is $90, and $450 − $90 = $360, so the original price was $450."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

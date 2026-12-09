@@ -1,0 +1,188 @@
+{
+  "topic": "Differential Calculus",
+  "year_level": 12,
+  "difficulty": "challenging",
+  "created_at": "2026-12-09T15:01:20",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "calculation",
+      "topic": "Differential Calculus",
+      "year_level": 12,
+      "difficulty": "challenging",
+      "question": "Let f(x) = x³ − 3x² + 2. What is the y-intercept of the tangent to the curve y = f(x) at x = 3?",
+      "options": [
+        "−25",
+        "−7",
+        "29",
+        "2"
+      ],
+      "correct_option": "A",
+      "answer_value": -25,
+      "wrong_option_reasons": [
+        null,
+        "Used c = f(3) − f′(3), forgetting to multiply the gradient by x = 3",
+        "Added m·x instead of subtracting it when finding the y-intercept, giving c = 2 + 27",
+        "Gave f(3) = 2 as the y-intercept, confusing the y-value of the point with c"
+      ],
+      "solutions": [
+        [
+          "Find the point of tangency by evaluating f(3).",
+          "Differentiate to get f′(x) = 3x² − 6x, then find the gradient f′(3).",
+          "Write the tangent in the form y = mx + c, using the gradient m and the point (3, f(3)).",
+          "Substitute the point to find c, then state the y-intercept of the tangent."
+        ],
+        [
+          "Use the point-gradient form y − f(3) = f′(3)(x − 3).",
+          "Expand the tangent equation and read off the constant term.",
+          "The tangent is y = 9x − 25, so the y-intercept is −25."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Differential Calculus",
+      "year_level": 12,
+      "difficulty": "challenging",
+      "question": "Let f(x) = x² e⁻ˣ. Find the non-zero x-coordinate of the stationary point of f.",
+      "options": [
+        "2",
+        "0",
+        "√2",
+        "−2"
+      ],
+      "correct_option": "A",
+      "answer_value": 2,
+      "wrong_option_reasons": [
+        null,
+        "Confused stationary points with the zeros of f, giving x = 0 as the answer",
+        "Solved 2x = x² by dividing both sides by x and wrongly obtained x² = 2",
+        "Dropped the minus sign in the derivative of e⁻ˣ, leading to the factor (2 + x) and a root of −2"
+      ],
+      "solutions": [
+        [
+          "Use the product rule with u = x² and v = e⁻ˣ.",
+          "Remember that the derivative of e⁻ˣ is −e⁻ˣ, so write f′(x) = 2xe⁻ˣ − x²e⁻ˣ.",
+          "Factor out e⁻ˣ, which is never zero, to get f′(x) = e⁻ˣ(2x − x²).",
+          "Solve 2x − x² = 0 by factorising, and identify the non-zero root."
+        ],
+        [
+          "Write f′(x) = e⁻ˣ · x(2 − x) after the product rule and factorising.",
+          "Since e⁻ˣ is always positive, the stationary points occur where x(2 − x) = 0.",
+          "The roots are x = 0 and x = 2, so the non-zero x-coordinate is 2."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Differential Calculus",
+      "year_level": 12,
+      "difficulty": "challenging",
+      "question": "An open box is made from a square sheet of cardboard with side length 30 cm. Equal squares of side x cm are cut from each corner, and the sides are folded up to form an open box with a square base. What is the maximum volume of the box, in cubic centimetres?",
+      "options": [
+        "5",
+        "2000",
+        "1944",
+        "1000"
+      ],
+      "correct_option": "B",
+      "answer_value": 2000,
+      "wrong_option_reasons": [
+        "Took the cut length x = 5 as the maximum volume, confusing the x-value with V",
+        null,
+        "Estimated x = 6 by trial instead of solving the derivative exactly, then substituted into the volume",
+        "Assumed the cut is half the side length, x = 10, and substituted into the volume"
+      ],
+      "solutions": [
+        [
+          "Let the base of the box have side length 30 − 2x, since x is cut from each end.",
+          "Write the volume as V = x(30 − 2x)².",
+          "Differentiate using the product rule to get dV/dx in factorised form.",
+          "Solve dV/dx = 0 for 0 < x < 15 and check that the solution gives a maximum.",
+          "Substitute the value of x into V to find the maximum volume."
+        ],
+        [
+          "Expand the volume: V = 900x − 120x² + 4x³.",
+          "Differentiate: dV/dx = 900 − 240x + 12x² = 12(x − 5)(x − 15).",
+          "Stationary points are at x = 5 and x = 15. Reject x = 15 because the base would have zero side length.",
+          "Substitute x = 5 to find the volume: V = 5 × 20² = 2000 cm³."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Differential Calculus",
+      "year_level": 12,
+      "difficulty": "challenging",
+      "question": "A spherical balloon is inflated so that its radius increases at a constant rate of 0.5 cm/s. At the instant when the radius is 4 cm, at what rate is the surface area of the balloon increasing? Use S = 4πr².",
+      "options": [
+        "32π cm²/s",
+        "8π cm²/s",
+        "4π cm²/s",
+        "16π cm²/s"
+      ],
+      "correct_option": "D",
+      "answer_value": 50.27,
+      "wrong_option_reasons": [
+        "Forgot to multiply by dr/dt, so the answer is 8πr = 32π",
+        "Used dS/dt = 4πr·dr/dt, forgetting the factor 2 from the power rule",
+        "Differentiated 4πr² as 2πr, mixing up the power and the coefficient",
+        null
+      ],
+      "solutions": [
+        [
+          "Write the surface area as S = 4πr², where both S and r depend on time t.",
+          "Use the chain rule: dS/dt = (dS/dr)(dr/dt).",
+          "Differentiate S with respect to r to find dS/dr.",
+          "Substitute r = 4 and dr/dt = 0.5, then simplify."
+        ],
+        [
+          "Write dS/dt = 8πr · dr/dt using the power rule and the chain rule.",
+          "Substitute r = 4 and dr/dt = 0.5: dS/dt = 8π × 4 × 0.5.",
+          "Simplify to get 16π cm²/s, which is approximately 50.27 cm²/s."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Differential Calculus",
+      "year_level": 12,
+      "difficulty": "challenging",
+      "question": "Let f(x) = ln(x) / x for x > 0. What is the maximum value of f(x)?",
+      "options": [
+        "1",
+        "0",
+        "1/e",
+        "e"
+      ],
+      "correct_option": "C",
+      "answer_value": 0.3679,
+      "wrong_option_reasons": [
+        "Used ln(e) = 1 and forgot to divide by x = e",
+        "Took x = 1 as the maximum because ln 1 = 0 makes the numerator zero",
+        null,
+        "Gave the x-coordinate of the maximum, x = e, instead of the function value"
+      ],
+      "solutions": [
+        [
+          "Use the quotient rule with u = ln x and v = x.",
+          "Simplify the derivative to a single fraction over x².",
+          "Solve f′(x) = 0 to find the stationary point.",
+          "Check the sign of f′(x) on either side of the stationary point to confirm it is a maximum.",
+          "Substitute the x-value into f(x) to find the maximum value."
+        ],
+        [
+          "Recognise that f′(x) = (1 − ln x)/x² has the same sign as 1 − ln x, because x² > 0.",
+          "Solve 1 − ln x = 0 to find the stationary point.",
+          "Check values: f(2) ≈ 0.3466, f(3) ≈ 0.3662, f(e) ≈ 0.3679, f(4) ≈ 0.3466.",
+          "The largest value occurs at x = e, so the maximum value is f(e) = 1/e ≈ 0.3679."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

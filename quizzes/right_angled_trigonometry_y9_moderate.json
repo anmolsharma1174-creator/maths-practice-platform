@@ -1,0 +1,188 @@
+{
+  "topic": "Right-Angled Trigonometry",
+  "year_level": 9,
+  "difficulty": "moderate",
+  "created_at": "2026-12-09T14:54:47",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "geometry",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "moderate",
+      "question": "A right-angled triangle has hypotenuse 12 cm and one acute angle of 35°. Find the length of the side opposite the 35° angle, correct to one decimal place.",
+      "options": [
+        "6.9 cm",
+        "8.4 cm",
+        "9.8 cm",
+        "20.9 cm"
+      ],
+      "correct_option": "A",
+      "answer_value": 6.9,
+      "wrong_option_reasons": [
+        null,
+        "Used tan instead of sin, multiplying the hypotenuse by tan 35°",
+        "Used cos instead of sin, so found the adjacent side (12 × cos 35°)",
+        "Divided the hypotenuse by sin 35° instead of multiplying"
+      ],
+      "solutions": [
+        [
+          "Label the hypotenuse 12 cm, the angle 35°, and the unknown side x opposite the angle.",
+          "Choose the ratio that links opposite and hypotenuse. Which trig ratio uses O and H?",
+          "sin θ = opposite ÷ hypotenuse, so sin 35° = x ÷ 12.",
+          "Rearrange: x = 12 × sin 35° ≈ 12 × 0.5736 ≈ 6.88.",
+          "Rounded to one decimal place, x = 6.9 cm."
+        ],
+        [
+          "Find the third angle: 180° − 90° − 35° = 55°.",
+          "The side x is adjacent to the 55° angle, and the hypotenuse is 12 cm.",
+          "cos 55° = x ÷ 12, so x = 12 × cos 55°.",
+          "12 × 0.5736 ≈ 6.88, which rounds to 6.9 cm."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "moderate",
+      "question": "In a right-angled triangle, the two shorter sides are 5 cm and 8 cm. Find the size of the angle θ opposite the 5 cm side, correct to one decimal place.",
+      "options": [
+        "58.0°",
+        "38.7°",
+        "0.63",
+        "32.0°"
+      ],
+      "correct_option": "D",
+      "answer_value": 32.0,
+      "wrong_option_reasons": [
+        "Found the complementary angle (90° − 32°) and gave that instead",
+        "Used sin⁻¹(5 ÷ 8) instead of tan⁻¹, which is the wrong ratio for the two given sides",
+        "Calculated tan θ = 0.63 and forgot to use the inverse tan function",
+        null
+      ],
+      "solutions": [
+        [
+          "Identify the sides relative to θ: opposite = 5 cm, adjacent = 8 cm.",
+          "Choose the ratio using O and A. Which ratio is that?",
+          "tan θ = opposite ÷ adjacent = 5 ÷ 8 = 0.625.",
+          "To find the angle, use the inverse tangent: θ = tan⁻¹(0.625).",
+          "θ ≈ 32.0°."
+        ],
+        [
+          "Use Pythagoras to find the hypotenuse: h² = 5² + 8² = 25 + 64 = 89.",
+          "h = √89 ≈ 9.434 cm.",
+          "sin θ = opposite ÷ hypotenuse = 5 ÷ 9.434 ≈ 0.530.",
+          "θ = sin⁻¹(0.530) ≈ 32.0°."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "moderate",
+      "question": "A 6.5 m ladder leans against a vertical wall. The foot of the ladder is 2.5 m from the base of the wall. How high up the wall does the top of the ladder reach?",
+      "options": [
+        "6.0 m",
+        "9.0 m",
+        "4.0 m",
+        "7.0 m"
+      ],
+      "correct_option": "A",
+      "answer_value": 6.0,
+      "wrong_option_reasons": [
+        null,
+        "Added the two lengths (6.5 + 2.5) rather than using the right-angled triangle relationship",
+        "Subtracted the two given lengths (6.5 − 2.5) instead of using Pythagoras",
+        "Added the squares but forgot to subtract: √(6.5² + 2.5²) instead of √(6.5² − 2.5²)"
+      ],
+      "solutions": [
+        [
+          "Draw the wall, ground and ladder as a right-angled triangle. The ladder is the hypotenuse (6.5 m).",
+          "The ground distance 2.5 m and the wall height h are the two shorter sides.",
+          "Use Pythagoras: h² + 2.5² = 6.5².",
+          "h² = 42.25 − 6.25 = 36.",
+          "h = √36 = 6, so the ladder reaches 6.0 m up the wall."
+        ],
+        [
+          "Find the angle the ladder makes with the ground using cos θ = adjacent ÷ hypotenuse = 2.5 ÷ 6.5.",
+          "θ = cos⁻¹(2.5 ÷ 6.5) ≈ 67.4°.",
+          "The height h is opposite θ, so sin θ = h ÷ 6.5.",
+          "h = 6.5 × sin 67.4° ≈ 6.5 × 0.9231 ≈ 6.0 m."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "moderate",
+      "question": "Maya stands 20 m from the base of a tree. Her eyes are 1.5 m above the ground. She measures the angle of elevation to the top of the tree as 28°. What is the height of the tree, correct to one decimal place?",
+      "options": [
+        "10.6 m",
+        "10.9 m",
+        "12.1 m",
+        "39.1 m"
+      ],
+      "correct_option": "C",
+      "answer_value": 12.1,
+      "wrong_option_reasons": [
+        "Forgot to add Maya's eye height of 1.5 m to the calculated height",
+        "Used sin 28° instead of tan 28° in the trig ratio",
+        null,
+        "Divided by tan 28° instead of multiplying, so used the wrong rearrangement"
+      ],
+      "solutions": [
+        [
+          "Draw a right-angled triangle with the horizontal distance 20 m as the adjacent side.",
+          "The height from eye level to the top of the tree is the opposite side, at angle 28°.",
+          "Choose the ratio using O and A: tan 28° = opposite ÷ 20.",
+          "Opposite = 20 × tan 28° ≈ 20 × 0.5317 ≈ 10.63 m.",
+          "Add Maya's eye height: total height ≈ 10.63 + 1.5 = 12.13, so the tree is 12.1 m tall."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "moderate",
+      "question": "In a right-angled triangle, the side adjacent to an angle of 52° is 9 cm. Find the length of the hypotenuse, correct to one decimal place.",
+      "options": [
+        "5.5 cm",
+        "14.6 cm",
+        "11.5 cm",
+        "7.1 cm"
+      ],
+      "correct_option": "B",
+      "answer_value": 14.6,
+      "wrong_option_reasons": [
+        "Multiplied 9 by cos 52° instead of dividing by it",
+        null,
+        "Used tan 52° instead of cos 52°",
+        "Used sin 52° instead of cos 52°"
+      ],
+      "solutions": [
+        [
+          "Label the adjacent side 9 cm, the angle 52°, and the hypotenuse x.",
+          "Choose the ratio using A and H: cos θ = adjacent ÷ hypotenuse.",
+          "cos 52° = 9 ÷ x.",
+          "Rearrange: x = 9 ÷ cos 52° ≈ 9 ÷ 0.6157 ≈ 14.62.",
+          "Rounded to one decimal place, the hypotenuse is 14.6 cm."
+        ],
+        [
+          "Find the other acute angle: 90° − 52° = 38°.",
+          "The hypotenuse x is opposite the 38°... no, the 9 cm side is opposite the 38° angle.",
+          "sin 38° = 9 ÷ x, so x = 9 ÷ sin 38°.",
+          "9 ÷ 0.6157 ≈ 14.62, which rounds to 14.6 cm."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

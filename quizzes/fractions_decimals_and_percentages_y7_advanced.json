@@ -1,0 +1,189 @@
+{
+  "topic": "Fractions, Decimals and Percentages",
+  "year_level": 7,
+  "difficulty": "advanced",
+  "created_at": "2026-12-09T14:54:10",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "calculation",
+      "topic": "Fractions",
+      "year_level": 7,
+      "difficulty": "advanced",
+      "question": "Calculate 2/3 of 3/4 of 48.",
+      "options": [
+        "32",
+        "24",
+        "16",
+        "36"
+      ],
+      "correct_option": "B",
+      "answer_value": 24,
+      "wrong_option_reasons": [
+        "Only applied the 2/3 and ignored the 3/4",
+        null,
+        "Found one third of 48 and forgot to multiply by 2",
+        "Only applied the 3/4 and ignored the 2/3"
+      ],
+      "solutions": [
+        [
+          "Work from left to right, starting with 3/4 of 48.",
+          "Find 1/4 of 48 first, then multiply by 3.",
+          "3/4 of 48 = 36.",
+          "Now find 2/3 of 36: divide 36 by 3, then multiply by 2.",
+          "2/3 of 36 = 24, so the answer is 24."
+        ],
+        [
+          "Multiply the two fractions together first: 2/3 × 3/4.",
+          "Simplify before multiplying: the 3s cancel, leaving 2/4.",
+          "2/4 = 1/2, so the expression becomes 1/2 of 48.",
+          "Half of 48 is 24, so the answer is 24."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Decimals and Fractions",
+      "year_level": 7,
+      "difficulty": "advanced",
+      "question": "Express 0.375 as a fraction in simplest form.",
+      "options": [
+        "3/8",
+        "8/3",
+        "375/1000",
+        "37/100"
+      ],
+      "correct_option": "A",
+      "answer_value": 0.375,
+      "wrong_option_reasons": [
+        null,
+        "Flipped the fraction over, giving 8 over 3",
+        "Wrote 0.375 as 375/1000 and did not simplify",
+        "Read 0.375 as 37/100, dropping the last digit"
+      ],
+      "solutions": [
+        [
+          "Read the decimal by place value: 0.375 has 3 decimal places, so the denominator is 1000.",
+          "Write the fraction: 0.375 = 375/1000.",
+          "Find a common factor of 375 and 1000. Try dividing both by 5, then by 5 again, then by 5 again.",
+          "Dividing by 125 in total gives 3/8, so the answer is 3/8."
+        ],
+        [
+          "Write 0.375 = 375/1000.",
+          "Divide top and bottom by 5 to get 75/200.",
+          "Divide by 5 again to get 15/40.",
+          "Divide by 5 once more to get 3/8, which cannot be simplified further, so the answer is 3/8."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Percentages",
+      "year_level": 7,
+      "difficulty": "advanced",
+      "question": "A jacket normally costs $180. It is marked down by 25%. At the register, a further 20% is taken off the sale price. What is the final price of the jacket?",
+      "options": [
+        "$135",
+        "$99",
+        "$144",
+        "$108"
+      ],
+      "correct_option": "D",
+      "answer_value": 108,
+      "wrong_option_reasons": [
+        "Only applied the 25% discount",
+        "Added the discounts (25% + 20% = 45%) and took 45% off the original price",
+        "Only applied the 20% discount to the original price",
+        null
+      ],
+      "solutions": [
+        [
+          "Find the price after the first discount: 25% of $180 = $45.",
+          "Subtract to get the sale price: $180 - $45 = $135.",
+          "Find 20% of the sale price: 20% of $135 = $27.",
+          "Subtract to get the final price: $135 - $27 = $108, so the answer is $108."
+        ],
+        [
+          "Write each discount as a multiplier: 25% off leaves 75%, so multiply by 0.75. 20% off leaves 80%, so multiply by 0.80.",
+          "Multiply the two multipliers: 0.75 × 0.80 = 0.60.",
+          "Find 60% of $180: 0.60 × 180 = 108.",
+          "The final price is $108."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Percentages",
+      "year_level": 7,
+      "difficulty": "advanced",
+      "question": "A rainwater tank holds 2400 litres and is 5/8 full. On a dry day, 35% of the water in the tank is pumped out for the garden. How many litres of water are left in the tank?",
+      "options": [
+        "975 litres",
+        "525 litres",
+        "1500 litres",
+        "1560 litres"
+      ],
+      "correct_option": "A",
+      "answer_value": 975,
+      "wrong_option_reasons": [
+        null,
+        "Stopped after finding the amount pumped out, which is 35% of 1500",
+        "Forgot to subtract the water that was pumped out",
+        "Took 35% of the full 2400 litres instead of the water in the tank, then subtracted from 2400"
+      ],
+      "solutions": [
+        [
+          "Find how much water is in the tank: 5/8 of 2400 litres.",
+          "Divide 2400 by 8, then multiply by 5. 2400 ÷ 8 = 300, and 300 × 5 = 1500, so the tank holds 1500 litres.",
+          "Find 35% of the 1500 litres that is pumped out: 0.35 × 1500 = 525 litres.",
+          "Subtract the water pumped out from the water in the tank: 1500 - 525 = 975, so the answer is 975 litres."
+        ],
+        [
+          "Find how much water is in the tank: 5/8 of 2400 = 1500 litres.",
+          "If 35% is pumped out, then 100% - 35% = 65% is left.",
+          "Find 65% of 1500: 0.65 × 1500 = 975, so the answer is 975 litres."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Fractions",
+      "year_level": 7,
+      "difficulty": "advanced",
+      "question": "Calculate 2 1/4 ÷ 3/8.",
+      "options": [
+        "6 3/4",
+        "27/32",
+        "6",
+        "1/6"
+      ],
+      "correct_option": "C",
+      "answer_value": 6,
+      "wrong_option_reasons": [
+        "Multiplied by the numerator 3 and ignored the denominator 8",
+        "Multiplied by 3/8 instead of by its reciprocal",
+        null,
+        "Flipped the first fraction instead of the one being divided by"
+      ],
+      "solutions": [
+        [
+          "Write 2 1/4 as an improper fraction: 2 1/4 = 9/4.",
+          "Dividing by a fraction is the same as multiplying by its reciprocal. The reciprocal of 3/8 is 8/3.",
+          "Calculate 9/4 × 8/3 = 72/12.",
+          "Simplify 72/12 = 6, so the answer is 6."
+        ],
+        [
+          "Convert both numbers to decimals: 2 1/4 = 2.25 and 3/8 = 0.375.",
+          "Calculate 2.25 ÷ 0.375. Multiply both numbers by 1000 to get 2250 ÷ 375.",
+          "Check the division: 375 × 6 = 2250.",
+          "So 2.25 ÷ 0.375 = 6, and the answer is 6."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

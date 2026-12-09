@@ -1,0 +1,186 @@
+{
+  "topic": "Fractions, Decimals and Percentages",
+  "year_level": 7,
+  "difficulty": "moderate",
+  "created_at": "2026-12-09T14:18:18",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "calculation",
+      "topic": "Fractions, Decimals and Percentages",
+      "year_level": 7,
+      "difficulty": "moderate",
+      "question": "Write 3/8 as a decimal.",
+      "options": [
+        "0.38",
+        "0.3",
+        "2.67",
+        "0.375"
+      ],
+      "correct_option": "D",
+      "answer_value": 0.375,
+      "wrong_option_reasons": [
+        "Rounded too early or made a long division error, so the answer was not exact",
+        "Read 3/8 as 3 tenths, ignoring the denominator of 8",
+        "Divided the denominator by the numerator (8 ÷ 3) instead of the numerator by the denominator",
+        null
+      ],
+      "solutions": [
+        [
+          "A fraction bar means divide, so 3/8 means 3 ÷ 8.",
+          "Since 3 is smaller than 8, the answer will be less than 1 and start with 0.",
+          "Set up the long division 3 ÷ 8, adding zeros after the decimal point as needed.",
+          "3 ÷ 8 = 0.375, so 3/8 as a decimal is 0.375."
+        ],
+        [
+          "Find an equivalent fraction with a denominator of 1000, since 1000 is a power of 10.",
+          "8 × 125 = 1000, so multiply the numerator by 125 as well.",
+          "3 × 125 = 375, so 3/8 = 375/1000.",
+          "375/1000 = 0.375, so the answer is 0.375."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Fractions, Decimals and Percentages",
+      "year_level": 7,
+      "difficulty": "moderate",
+      "question": "A jacket normally costs $80. It is on sale for 35% off. What is the sale price of the jacket?",
+      "options": [
+        "$52",
+        "$108",
+        "$45",
+        "$28"
+      ],
+      "correct_option": "A",
+      "answer_value": 52,
+      "wrong_option_reasons": [
+        null,
+        "Added the discount to the price instead of subtracting it",
+        "Subtracted the percentage number 35 from $80 as if it were dollars",
+        "Calculated the discount amount ($28) but gave it as the sale price"
+      ],
+      "solutions": [
+        [
+          "Find the discount by working out 35% of $80.",
+          "Write 35% as 0.35 and multiply: 0.35 × 80.",
+          "0.35 × 80 = 28, so the discount is $28.",
+          "Subtract the discount from the original price: $80 − $28 = $52, so the sale price is $52."
+        ],
+        [
+          "If the jacket is 35% off, the sale price is what percentage of the original price?",
+          "100% − 35% = 65%, so the sale price is 65% of $80.",
+          "Write 65% as 0.65 and multiply: 0.65 × 80 = 52.",
+          "The sale price is $52."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Fractions, Decimals and Percentages",
+      "year_level": 7,
+      "difficulty": "moderate",
+      "question": "What is 3/4 of 36?",
+      "options": [
+        "33",
+        "27",
+        "9",
+        "48"
+      ],
+      "correct_option": "B",
+      "answer_value": 27,
+      "wrong_option_reasons": [
+        "Subtracted the numerator from the amount (36 − 3) instead of finding a fraction of it",
+        null,
+        "Divided by the denominator only and forgot to multiply by the numerator",
+        "Inverted the fraction, calculating 36 ÷ 3 × 4 instead of 36 ÷ 4 × 3"
+      ],
+      "solutions": [
+        [
+          "Find 1/4 of 36 first by dividing 36 by 4.",
+          "36 ÷ 4 = 9, so 1/4 of 36 is 9.",
+          "3/4 means three lots of 1/4, so multiply 9 by 3.",
+          "9 × 3 = 27, so 3/4 of 36 is 27."
+        ],
+        [
+          "Write 3/4 as a decimal: 3 ÷ 4 = 0.75.",
+          "Multiply the decimal by the amount: 0.75 × 36.",
+          "0.75 × 36 = 27, so 3/4 of 36 is 27."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Fractions, Decimals and Percentages",
+      "year_level": 7,
+      "difficulty": "moderate",
+      "question": "Calculate 2/5 + 0.35.",
+      "options": [
+        "0.75",
+        "0.55",
+        "0.05",
+        "0.39"
+      ],
+      "correct_option": "A",
+      "answer_value": 0.75,
+      "wrong_option_reasons": [
+        null,
+        "Wrote 2/5 as 0.2 by reading the 2 and 5 incorrectly",
+        "Subtracted 0.35 from 0.4 instead of adding",
+        "Wrote 2/5 as 0.04 by mixing up place value"
+      ],
+      "solutions": [
+        [
+          "Change 2/5 to a decimal by dividing 2 by 5.",
+          "2 ÷ 5 = 0.4, so 2/5 = 0.4.",
+          "Line up the decimal points: 0.40 + 0.35.",
+          "0.40 + 0.35 = 0.75, so the answer is 0.75."
+        ],
+        [
+          "Change 2/5 to an equivalent fraction with denominator 100.",
+          "2/5 = 40/100 because 5 × 20 = 100, so multiply the numerator by 20 as well.",
+          "40/100 = 0.40, and 0.35 = 35/100.",
+          "40/100 + 35/100 = 75/100 = 0.75, so the answer is 0.75."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Fractions, Decimals and Percentages",
+      "year_level": 7,
+      "difficulty": "moderate",
+      "question": "A school has 240 students. 45% of the students walk to school. How many students walk to school?",
+      "options": [
+        "10800",
+        "45",
+        "108",
+        "10.8"
+      ],
+      "correct_option": "C",
+      "answer_value": 108,
+      "wrong_option_reasons": [
+        "Multiplied 240 by 45 without converting 45% to a decimal or fraction",
+        "Gave the percentage number (45) as the number of students instead of finding 45% of 240",
+        null,
+        "Used 0.045 instead of 0.45 by putting the decimal point in the wrong place"
+      ],
+      "solutions": [
+        [
+          "Write 45% as a decimal: 45% = 0.45.",
+          "Multiply the decimal by the total number of students: 0.45 × 240.",
+          "0.45 × 240 = 108, so 108 students walk to school."
+        ],
+        [
+          "Write 45% as a fraction: 45/100.",
+          "Find 1% of 240 first: 240 ÷ 100 = 2.4.",
+          "Multiply by 45: 2.4 × 45 = 108, so 108 students walk to school."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

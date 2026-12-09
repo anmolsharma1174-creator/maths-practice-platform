@@ -1,0 +1,184 @@
+{
+  "topic": "Linear Equations",
+  "year_level": 8,
+  "difficulty": "basic",
+  "created_at": "2026-12-09T14:18:26",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "equation",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "basic",
+      "question": "Solve 2x + 7 = 19.",
+      "options": [
+        "x = 13",
+        "x = 6",
+        "x = 9.5",
+        "x = 12"
+      ],
+      "correct_option": "B",
+      "answer_value": 6,
+      "wrong_option_reasons": [
+        "Added 7 to 19 instead of subtracting it",
+        null,
+        "Divided 19 by 2 and forgot about the + 7",
+        "Subtracted 7 from 19 to get 12 but did not divide by 2"
+      ],
+      "solutions": [
+        [
+          "Write the equation: 2x + 7 = 19.",
+          "Undo the + 7 by subtracting 7 from both sides.",
+          "This leaves 2x = 12.",
+          "Undo the × 2 by dividing both sides by 2 to find x."
+        ],
+        [
+          "Think of the equation as a balance with 2x + 7 on the left and 19 on the right.",
+          "Take 7 away from each side to keep it balanced.",
+          "Split the remaining 12 into 2 equal groups.",
+          "Check your answer by substituting it back into the original equation."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "basic",
+      "question": "Solve x ÷ 4 = 5.",
+      "options": [
+        "x = 1.25",
+        "x = 9",
+        "x = 1",
+        "x = 20"
+      ],
+      "correct_option": "D",
+      "answer_value": 20,
+      "wrong_option_reasons": [
+        "Divided 5 by 4 instead of multiplying by 4",
+        "Added 4 to 5 instead of multiplying",
+        "Subtracted 4 from 5 instead of multiplying",
+        null
+      ],
+      "solutions": [
+        [
+          "Write the equation: x ÷ 4 = 5.",
+          "Think about which operation undoes division.",
+          "Multiply both sides by 4.",
+          "Work out the result to find x."
+        ],
+        [
+          "Ask yourself: what number divided by 4 gives 5?",
+          "Think of 5 equal groups of 4 and find the total.",
+          "Count the total number of items in those groups to find x."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "basic",
+      "question": "A taxi charges a flagfall of $4 plus $2 for each kilometre travelled. Sam's taxi fare was $22. How many kilometres did the taxi travel? Let k be the number of kilometres and solve 4 + 2k = 22.",
+      "options": [
+        "9 km",
+        "11 km",
+        "13 km",
+        "18 km"
+      ],
+      "correct_option": "A",
+      "answer_value": 9,
+      "wrong_option_reasons": [
+        null,
+        "Forgot the $4 flagfall and divided 22 by 2",
+        "Added the $4 flagfall instead of subtracting it",
+        "Subtracted the $4 flagfall but forgot to divide by 2"
+      ],
+      "solutions": [
+        [
+          "Write the equation: 4 + 2k = 22.",
+          "Remove the flagfall by subtracting 4 from both sides.",
+          "Divide both sides by 2 to find k.",
+          "State what k means in the context of the taxi trip."
+        ],
+        [
+          "Find the amount charged for the distance only by taking the $4 flagfall away from $22.",
+          "Each kilometre costs $2, so work out how many $2 amounts make up the remaining money.",
+          "Divide the remaining money by 2 and state the number of kilometres."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "basic",
+      "question": "Solve 5x - 3 = 2x + 9.",
+      "options": [
+        "x = 12",
+        "x = -4",
+        "x = 4",
+        "x = 2"
+      ],
+      "correct_option": "C",
+      "answer_value": 4,
+      "wrong_option_reasons": [
+        "Did not divide by 3 after getting 3x = 12",
+        "Sign error when moving the 3, giving 3x = -12",
+        null,
+        "Subtracted 3 from 9 instead of adding it, giving 3x = 6"
+      ],
+      "solutions": [
+        [
+          "Write the equation: 5x - 3 = 2x + 9.",
+          "Subtract 2x from both sides to collect the x terms on one side.",
+          "Add 3 to both sides to isolate the x terms.",
+          "Divide both sides by the coefficient of x to find x."
+        ],
+        [
+          "Add 3 to both sides first to get 5x = 2x + 12.",
+          "Subtract 2x from both sides to collect the x terms.",
+          "Divide both sides by the number in front of x to find x."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "basic",
+      "question": "Solve 4(x + 2) = 28.",
+      "options": [
+        "x = 5",
+        "x = 7",
+        "x = 9",
+        "x = 6.5"
+      ],
+      "correct_option": "A",
+      "answer_value": 5,
+      "wrong_option_reasons": [
+        null,
+        "Divided 28 by 4 and forgot to deal with the + 2",
+        "Divided 28 by 4 to get 7, then added 2 instead of subtracting it",
+        "Multiplied only the x by 4, giving 4x + 2 = 28, so 4x = 26"
+      ],
+      "solutions": [
+        [
+          "Write the equation: 4(x + 2) = 28.",
+          "Expand the brackets by multiplying both terms inside by 4.",
+          "Subtract 8 from both sides.",
+          "Divide both sides by 4 to find x."
+        ],
+        [
+          "Divide both sides by 4 first to get x + 2 = 7.",
+          "Subtract 2 from both sides to find x."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

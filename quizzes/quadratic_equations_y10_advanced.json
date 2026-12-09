@@ -1,0 +1,197 @@
+{
+  "topic": "Quadratic Equations",
+  "year_level": 10,
+  "difficulty": "advanced",
+  "created_at": "2026-12-09T14:55:34",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "equation",
+      "topic": "Quadratic equations",
+      "year_level": 10,
+      "difficulty": "advanced",
+      "question": "Solve 2x² - 5x - 3 = 0. Which value is the larger of the two solutions?",
+      "options": [
+        "3",
+        "1/2",
+        "-1/2",
+        "-3"
+      ],
+      "correct_option": "A",
+      "answer_value": 3,
+      "wrong_option_reasons": [
+        null,
+        "Dropped the negative sign when solving 2x + 1 = 0, giving x = 1/2",
+        "Gave the smaller solution instead of the larger one",
+        "Sign error when factorising, using (x + 3) instead of (x - 3), giving x = -3"
+      ],
+      "solutions": [
+        [
+          "Look for two numbers whose product is 2 × (-3) = -6 and whose sum is -5.",
+          "The numbers are -6 and 1, so split the middle term: 2x² - 6x + x - 3 = 0.",
+          "Factor by grouping: 2x(x - 3) + 1(x - 3) = 0, so (2x + 1)(x - 3) = 0.",
+          "Solve 2x + 1 = 0 to get x = -1/2, and x - 3 = 0 to get x = 3.",
+          "The larger solution is 3."
+        ],
+        [
+          "Identify a = 2, b = -5, c = -3 for the quadratic formula x = (-b ± √(b² - 4ac)) / 2a.",
+          "Calculate the discriminant: b² - 4ac = 25 + 24 = 49.",
+          "Substitute: x = (5 ± √49) / 4 = (5 ± 7) / 4.",
+          "The two solutions are (5 + 7)/4 = 3 and (5 - 7)/4 = -1/2.",
+          "The larger solution is 3."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Quadratic equations",
+      "year_level": 10,
+      "difficulty": "advanced",
+      "question": "The equation x² - 6x + k = 0 has exactly one real solution. What is the value of k?",
+      "options": [
+        "36",
+        "3",
+        "6",
+        "9"
+      ],
+      "correct_option": "D",
+      "answer_value": 9,
+      "wrong_option_reasons": [
+        "Used b² = 36 and set it equal to k, forgetting the 4ac term in the discriminant",
+        "Took the square root of 9 (or halved the x-coefficient) instead of working with the discriminant",
+        "Wrote k equal to the coefficient of x, using b instead of the discriminant condition",
+        null
+      ],
+      "solutions": [
+        [
+          "Recall that a quadratic has exactly one real solution when its discriminant equals zero.",
+          "Identify a = 1, b = -6 and c = k.",
+          "Write the discriminant: b² - 4ac = (-6)² - 4(1)(k) = 36 - 4k.",
+          "Set the discriminant equal to zero: 36 - 4k = 0.",
+          "Solve: 4k = 36, so k = 9."
+        ],
+        [
+          "Write x² - 6x + k in completed-square form: (x - 3)² - 9 + k.",
+          "Set the expression equal to zero: (x - 3)² = 9 - k.",
+          "A squared term equals zero only when its inside is zero, so there is exactly one solution when the right-hand side is zero.",
+          "Solve 9 - k = 0, so k = 9."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Quadratic equations",
+      "year_level": 10,
+      "difficulty": "advanced",
+      "question": "A rectangular garden has a length that is 3 metres longer than its width. The area of the garden is 88 square metres. What is the width of the garden, in metres?",
+      "options": [
+        "8",
+        "-8",
+        "-11",
+        "11"
+      ],
+      "correct_option": "A",
+      "answer_value": 8,
+      "wrong_option_reasons": [
+        null,
+        "Sign error when factorising, for example writing (w + 8)(w - 11)",
+        "Kept the negative root and did not reject it, even though a width cannot be negative",
+        "Gave the length (w + 3 = 11) instead of the width"
+      ],
+      "solutions": [
+        [
+          "Let the width be w metres. Then the length is (w + 3) metres.",
+          "Write the area equation: w(w + 3) = 88.",
+          "Expand and rearrange to standard form: w² + 3w - 88 = 0.",
+          "Factor by finding two numbers with product -88 and sum 3: these are 11 and -8, so (w + 11)(w - 8) = 0.",
+          "Solve to get w = -11 or w = 8. A width must be positive, so w = 8."
+        ],
+        [
+          "Write w² + 3w - 88 = 0 with a = 1, b = 3, c = -88.",
+          "Calculate the discriminant: b² - 4ac = 9 + 352 = 361, so √361 = 19.",
+          "Substitute into the quadratic formula: w = (-3 ± 19) / 2.",
+          "The solutions are w = 8 and w = -11.",
+          "Reject the negative solution, so the width is 8 metres."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Quadratic equations",
+      "year_level": 10,
+      "difficulty": "advanced",
+      "question": "What is the minimum value of y = x² - 6x + 13?",
+      "options": [
+        "3",
+        "13",
+        "4",
+        "-4"
+      ],
+      "correct_option": "C",
+      "answer_value": 4,
+      "wrong_option_reasons": [
+        "Gave the x-value of the turning point instead of the minimum y-value",
+        "Gave the constant term 13 instead of finding the minimum value of the expression",
+        null,
+        "Sign error when completing the square, writing (x - 3)² - 4"
+      ],
+      "solutions": [
+        [
+          "Complete the square for x² - 6x: take half of -6 to get -3, and square it to get 9.",
+          "Write y = (x² - 6x + 9) - 9 + 13.",
+          "Simplify to get y = (x - 3)² + 4.",
+          "Since a squared term is never negative, the smallest value of (x - 3)² is 0, which occurs when x = 3.",
+          "Substitute x = 3 to find the minimum value of y."
+        ],
+        [
+          "The axis of symmetry of y = ax² + bx + c is x = -b / 2a. Here x = -(-6) / 2 = 3.",
+          "Substitute x = 3 into the equation: y = 9 - 18 + 13.",
+          "Calculate the result: y = 4.",
+          "Since the coefficient of x² is positive, this turning point is a minimum, so the minimum value is 4."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Quadratic equations",
+      "year_level": 10,
+      "difficulty": "advanced",
+      "question": "What is the sum of the squares of all real solutions of x⁴ - 13x² + 36 = 0?",
+      "options": [
+        "5",
+        "26",
+        "13",
+        "0"
+      ],
+      "correct_option": "B",
+      "answer_value": 26,
+      "wrong_option_reasons": [
+        "Summed only the positive solutions 2 + 3 and did not square them",
+        null,
+        "Added 4 and 9 (the values of x²) and forgot that each value gives two solutions, ±√",
+        "Summed the solutions (2 + (-2) + 3 + (-3)) rather than squaring them"
+      ],
+      "solutions": [
+        [
+          "Let u = x², so x⁴ = u². The equation becomes u² - 13u + 36 = 0.",
+          "Factor: find two numbers with product 36 and sum -13, which are -4 and -9, so (u - 4)(u - 9) = 0.",
+          "Solve for u to get u = 4 or u = 9.",
+          "Substitute back: x² = 4 gives x = ±2, and x² = 9 gives x = ±3.",
+          "Square each real solution: 4 + 4 + 9 + 9 = 26."
+        ],
+        [
+          "Factor the difference of squares: x⁴ - 13x² + 36 = (x² - 4)(x² - 9).",
+          "Factor each bracket: (x - 2)(x + 2)(x - 3)(x + 3) = 0.",
+          "List the real solutions: x = 2, -2, 3, -3.",
+          "Square each solution and add them: 4 + 4 + 9 + 9.",
+          "Calculate the total: 26."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

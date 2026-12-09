@@ -1,0 +1,189 @@
+{
+  "topic": "Functions and Graphs",
+  "year_level": 11,
+  "difficulty": "basic",
+  "created_at": "2026-12-09T14:56:08",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "calculation",
+      "topic": "Function notation and substitution",
+      "year_level": 11,
+      "difficulty": "basic",
+      "question": "Let f(x) = 2x² − 3x + 1. What is f(−2)?",
+      "options": [
+        "−1",
+        "15",
+        "3",
+        "13"
+      ],
+      "correct_option": "B",
+      "answer_value": 15,
+      "wrong_option_reasons": [
+        "Squared −2 as −4 when working out 2x²",
+        null,
+        "Made a sign error on the −3x term: used −3(−2) as −6 instead of +6",
+        "Used −1 instead of +1 for the constant term"
+      ],
+      "solutions": [
+        [
+          "Substitute x = −2 everywhere x appears: f(−2) = 2(−2)² − 3(−2) + 1.",
+          "Work out the square first: (−2)² = 4, so the first term is 2 × 4 = 8.",
+          "Work out the middle term: −3 × (−2) = +6.",
+          "Add the terms: 8 + 6 + 1 = 15, so f(−2) = 15."
+        ],
+        [
+          "Write the function with brackets: f(−2) = 2×(−2)×(−2) − 3×(−2) + 1.",
+          "Multiply the first term: 2 × (−2) × (−2) = 8.",
+          "Multiply the second term: −3 × (−2) = 6.",
+          "Add everything: 8 + 6 + 1 = 15, so the answer is 15."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Gradient of a straight line",
+      "year_level": 11,
+      "difficulty": "basic",
+      "question": "What is the gradient of the straight line passing through the points (2, 5) and (6, −3)?",
+      "options": [
+        "−8",
+        "2",
+        "−1/2",
+        "−2"
+      ],
+      "correct_option": "D",
+      "answer_value": -2,
+      "wrong_option_reasons": [
+        "Forgot to divide the change in y by the change in x",
+        "Ignored the negative sign when finding the change in y",
+        "Inverted the formula and used change in x divided by change in y",
+        null
+      ],
+      "solutions": [
+        [
+          "Label the points: (x₁, y₁) = (2, 5) and (x₂, y₂) = (6, −3).",
+          "Use the gradient formula m = (y₂ − y₁) / (x₂ − x₁).",
+          "Find the change in y: −3 − 5 = −8.",
+          "Find the change in x: 6 − 2 = 4.",
+          "Divide: m = −8 / 4 = −2, so the gradient is −2."
+        ],
+        [
+          "Sketch the line and count the rise and run between the two points.",
+          "Moving from (2, 5) to (6, −3) is a run of +4 to the right.",
+          "This is a fall of 8 units, so the rise is −8.",
+          "Gradient = rise / run = −8 / 4 = −2, so the answer is −2."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Function notation and transformations of inputs",
+      "year_level": 11,
+      "difficulty": "basic",
+      "question": "Let f(x) = 3x − 5. What is the value of f(x + 1) when x = 2?",
+      "options": [
+        "4",
+        "9",
+        "1",
+        "2"
+      ],
+      "correct_option": "A",
+      "answer_value": 4,
+      "wrong_option_reasons": [
+        null,
+        "Forgot to apply the −5 when substituting",
+        "Substituted x = 2 into f(x) without adding 1 first",
+        "Expanded 3(x + 1) as 3x + 1 and forgot to multiply the 1 by 3"
+      ],
+      "solutions": [
+        [
+          "When x = 2, the input to f is x + 1 = 2 + 1 = 3.",
+          "So you need to find f(3).",
+          "Substitute into f(x) = 3x − 5: f(3) = 3(3) − 5.",
+          "Calculate: 9 − 5 = 4, so f(x + 1) = 4 when x = 2."
+        ],
+        [
+          "Write f(x + 1) = 3(x + 1) − 5 by replacing x with (x + 1).",
+          "Expand the bracket: 3(x + 1) = 3x + 3, so f(x + 1) = 3x + 3 − 5 = 3x − 2.",
+          "Substitute x = 2: 3(2) − 2 = 6 − 2 = 4, so the answer is 4."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "statement",
+      "topic": "Definition of a function",
+      "year_level": 11,
+      "difficulty": "basic",
+      "question": "Which of the following relations is NOT a function?",
+      "options": [
+        "{(1, 2), (1, 5), (3, 4)}",
+        "{(2, 1), (3, 1), (4, 1)}",
+        "{(0, 0), (1, 1), (2, 4)}",
+        "{(1, 2), (2, 3), (3, 4)}"
+      ],
+      "correct_option": "A",
+      "answer_value": null,
+      "wrong_option_reasons": [
+        null,
+        "Thought repeated y-values make a relation not a function",
+        "Believed a function must have x-values that are positive whole numbers",
+        "Believed a relation is not a function when it has more than two ordered pairs"
+      ],
+      "solutions": [
+        [
+          "Recall that a function assigns exactly one output to each input.",
+          "Check whether any x-value appears more than once with different y-values.",
+          "In {(1, 2), (1, 5), (3, 4)}, the input 1 is paired with both 2 and 5.",
+          "So this relation is not a function, and the answer is the second set."
+        ],
+        [
+          "Draw an arrow diagram for each set, joining each input to its output.",
+          "Look for any input with two arrows leaving it.",
+          "Only the set {(1, 2), (1, 5), (3, 4)} has an input (1) with two outputs.",
+          "Therefore the answer is {(1, 2), (1, 5), (3, 4)}."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Intercepts of a parabola",
+      "year_level": 11,
+      "difficulty": "basic",
+      "question": "What is the y-intercept of the graph of y = 2x² − x + 7?",
+      "options": [
+        "2",
+        "0",
+        "7",
+        "−1"
+      ],
+      "correct_option": "C",
+      "answer_value": 7,
+      "wrong_option_reasons": [
+        "Used the coefficient of x² instead of the value at x = 0",
+        "Thought the y-intercept is always at the origin",
+        null,
+        "Used the coefficient of x instead of the value at x = 0"
+      ],
+      "solutions": [
+        [
+          "The y-intercept is the point where the graph crosses the y-axis.",
+          "On the y-axis, x = 0, so substitute x = 0 into the equation.",
+          "Calculate y = 2(0)² − 0 + 7.",
+          "Simplify: y = 0 − 0 + 7 = 7, so the y-intercept is 7."
+        ],
+        [
+          "Think of the constant term in y = ax² + bx + c as the y-intercept.",
+          "Here the constant term is +7.",
+          "Check by substitution: when x = 0, y = 7.",
+          "So the y-intercept is 7, the answer is 7."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

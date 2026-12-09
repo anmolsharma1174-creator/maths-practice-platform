@@ -1,0 +1,189 @@
+{
+  "topic": "Differential Calculus",
+  "year_level": 12,
+  "difficulty": "advanced",
+  "created_at": "2026-12-09T14:57:29",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "calculation",
+      "topic": "Stationary points and their nature",
+      "year_level": 12,
+      "difficulty": "advanced",
+      "question": "Let f(x) = x^3 - 6x^2 + 9x + 1. Find the x-coordinate of the local minimum of f(x).",
+      "options": [
+        "3",
+        "2",
+        "-3",
+        "1"
+      ],
+      "correct_option": "A",
+      "answer_value": 3,
+      "wrong_option_reasons": [
+        null,
+        "Solved f''(x) = 0 to find the point of inflection instead of the stationary point",
+        "Sign error when factorising f'(x) = 3x^2 - 12x + 9, obtaining 3(x + 1)(x + 3)",
+        "Found the local maximum instead of the local minimum, because the sign change of f'(x) was read the wrong way round"
+      ],
+      "solutions": [
+        [
+          "Differentiate to get f'(x).",
+          "Set f'(x) = 0 and factorise the quadratic.",
+          "Test the sign of f'(x) either side of each root to find which root gives a minimum (f'(x) changes from negative to positive).",
+          "f'(x) = 3(x - 1)(x - 3) = 0 gives x = 1 or x = 3. f' changes from positive to negative at x = 1 (maximum) and from negative to positive at x = 3 (minimum), so the local minimum is at x = 3."
+        ],
+        [
+          "Differentiate twice: f'(x) = 3x^2 - 12x + 9 and f''(x) = 6x - 12.",
+          "Solve f'(x) = 0 to find the stationary points at x = 1 and x = 3.",
+          "Substitute each into f''(x): f''(1) = -6 and f''(3) = 6.",
+          "Since f''(3) > 0, the curve is concave up there, so the local minimum is at x = 3."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Product rule and chain rule",
+      "year_level": 12,
+      "difficulty": "advanced",
+      "question": "Let y = x^2 e^(-2x). Find the gradient of the tangent to the curve at x = 1.",
+      "options": [
+        "0",
+        "-4e^(-2)",
+        "4e^(-2)",
+        "e^(-2)"
+      ],
+      "correct_option": "A",
+      "answer_value": 0,
+      "wrong_option_reasons": [
+        null,
+        "Used the product rule but forgot the derivative of x^2 in the first term, giving a single term of -4x e^(-2x)",
+        "Sign error on the -2x^2 e^(-2x) term from the chain rule, so the two terms add instead of cancel",
+        "Substituted x = 1 into y rather than into dy/dx"
+      ],
+      "solutions": [
+        [
+          "Write y as a product of u = x^2 and v = e^(-2x).",
+          "Use the product rule: dy/dx = u'v + uv', and find v' using the chain rule.",
+          "Simplify dy/dx to a single expression, then substitute x = 1.",
+          "dy/dx = 2x e^(-2x) - 2x^2 e^(-2x) = 2x(1 - x)e^(-2x). At x = 1 this is 2(0)e^(-2) = 0, so the gradient is 0."
+        ],
+        [
+          "Factorise dy/dx = 2x(1 - x)e^(-2x) at the start.",
+          "Note that a factor of (1 - x) appears, so consider what value of x makes the gradient zero.",
+          "Substitute x = 1 directly into the factorised form and simplify.",
+          "The gradient of the tangent at x = 1 is 0, so the tangent is horizontal there."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Optimisation",
+      "year_level": 12,
+      "difficulty": "advanced",
+      "question": "An open-topped rectangular box has a square base of side x cm and height h cm. The total surface area of the four sides and the base is 108 cm^2. Find the maximum possible volume of the box, in cm^3.",
+      "options": [
+        "216",
+        "36",
+        "72",
+        "108"
+      ],
+      "correct_option": "D",
+      "answer_value": 108,
+      "wrong_option_reasons": [
+        "Assumed the height equals the base side length, so h = x = 6, giving V = 6^3",
+        "Gave the base area x^2 at the optimal point instead of the volume",
+        "Calculated the lateral surface area 4xh = 72 instead of the volume",
+        null
+      ],
+      "solutions": [
+        [
+          "Write the surface area constraint: x^2 + 4xh = 108.",
+          "Rearrange the constraint to make h the subject and substitute into V = x^2 h to write V in terms of x only.",
+          "Differentiate V with respect to x and set the derivative equal to zero.",
+          "Solve for x, find h from the constraint, then calculate V. From the constraint, h = (108 - x^2)/(4x), so V = (108x - x^3)/4. Then dV/dx = (108 - 3x^2)/4 = 0 gives x = 6. Then h = (108 - 36)/24 = 3, so V = 36 x 3 = 108 cm^3."
+        ],
+        [
+          "Differentiate the constraint x^2 + 4xh = 108 implicitly with respect to x to find dh/dx.",
+          "Differentiate V = x^2 h with respect to x using the product rule, and substitute your expression for dh/dx.",
+          "Set dV/dx = 0 and solve for the relationship between x and h.",
+          "This gives x = 2h. Substituting into the constraint: 4h^2 + 8h^2 = 108, so 12h^2 = 108, giving h = 3 and x = 6. The maximum volume is 6^2 x 3 = 108 cm^3."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Tangents and normals",
+      "year_level": 12,
+      "difficulty": "advanced",
+      "question": "Let f(x) = x^3 - 3x + 1. Two tangents to the curve y = f(x) are parallel to the line y = 9x. Find the sum of the y-intercepts of these two tangents.",
+      "options": [
+        "-15",
+        "32",
+        "2",
+        "0"
+      ],
+      "correct_option": "C",
+      "answer_value": 2,
+      "wrong_option_reasons": [
+        "Found only one tangent (at x = 2) and did not find the second tangent at x = -2",
+        "Added the absolute values of the two y-intercepts (15 + 17), ignoring the sign of -15",
+        null,
+        "Forgot the constant +1 in f(x) when finding the points of tangency, which gives intercepts of -16 and 16, summing to 0"
+      ],
+      "solutions": [
+        [
+          "Find f'(x) and set it equal to the gradient of y = 9x.",
+          "Solve for the x-values of the points of tangency.",
+          "For each point, find the corresponding y-value on the curve, then use y = 9x + c to find c.",
+          "f'(x) = 3x^2 - 3 = 9 gives x = 2 or x = -2. At x = 2, f(2) = 3 so 3 = 18 + c, giving c = -15. At x = -2, f(-2) = -1 so -1 = -18 + c, giving c = 17. The sum is -15 + 17 = 2."
+        ],
+        [
+          "Note that the sum of the two y-intercepts equals the sum of the two c-values in y = 9x + c.",
+          "Let the points of tangency be at x = a and x = b, where a and b are the roots of 3x^2 - 3 = 9.",
+          "Use c = f(x) - 9x at each point of tangency and add the two values.",
+          "Since a = 2 and b = -2, the sum is [f(2) - 18] + [f(-2) + 18] = (3 - 18) + (-1 + 18) = 2."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Related rates",
+      "year_level": 12,
+      "difficulty": "advanced",
+      "question": "Air is pumped into a spherical balloon at a constant rate of 10 cm^3/s. The volume of the balloon is V = (4/3)pi r^3, where r is the radius in cm. Find the rate of change of the radius, in cm/s, when r = 5 cm.",
+      "options": [
+        "2/(15pi)",
+        "1/(10pi)",
+        "1/(2pi)",
+        "1000pi"
+      ],
+      "correct_option": "B",
+      "answer_value": 0.0318,
+      "wrong_option_reasons": [
+        "Differentiated r^3 as 3r^2 but forgot the 4/3 coefficient, giving dV/dt = 3pi r^2",
+        null,
+        "Used dr/dt = (dV/dt)/(4pi r) instead of dividing by 4pi r^2, so the r was not squared",
+        "Multiplied by 4pi r^2 instead of dividing, which inverts the relationship between the rates"
+      ],
+      "solutions": [
+        [
+          "Differentiate V with respect to r to get dV/dr, then use the chain rule: dV/dt = (dV/dr)(dr/dt).",
+          "Rearrange to make dr/dt the subject and substitute dV/dt = 10 and r = 5.",
+          "dV/dr = 4pi r^2, so 10 = 4pi r^2 (dr/dt).",
+          "dr/dt = 10/(4pi x 25) = 1/(10pi), which is approximately 0.0318 cm/s."
+        ],
+        [
+          "Write the equation dV/dt = 4pi r^2 (dr/dt) by differentiating V implicitly with respect to t.",
+          "Substitute the known values r = 5 and dV/dt = 10.",
+          "Solve the resulting linear equation for dr/dt.",
+          "10 = 4pi(25)(dr/dt) gives dr/dt = 1/(10pi), approximately 0.0318 cm/s."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

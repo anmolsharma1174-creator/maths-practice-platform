@@ -1,0 +1,201 @@
+{
+  "topic": "Differential Calculus",
+  "year_level": 12,
+  "difficulty": "basic",
+  "created_at": "2026-12-09T14:56:14",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "calculation",
+      "topic": "Differential Calculus",
+      "year_level": 12,
+      "difficulty": "basic",
+      "question": "Let f(x) = 3x⁴ − 2x² + 5x − 7. Find f′(1).",
+      "options": [
+        "8",
+        "15",
+        "21",
+        "13"
+      ],
+      "correct_option": "D",
+      "answer_value": 13,
+      "wrong_option_reasons": [
+        "Forgot to differentiate the term 5x, so it contributed nothing",
+        "Differentiated −2x² as −2x instead of −4x",
+        "Sign error when differentiating −2x², treating it as +4x",
+        null
+      ],
+      "solutions": [
+        [
+          "Differentiate each term using the power rule: d/dx(axⁿ) = naxⁿ⁻¹.",
+          "Differentiate 3x⁴ to get 12x³, −2x² to get −4x, and 5x to get 5.",
+          "So f′(x) = 12x³ − 4x + 5.",
+          "Substitute x = 1: f′(1) = 12(1) − 4(1) + 5.",
+          "Evaluate: f′(1) = 13."
+        ],
+        [
+          "Find the derivative of each term separately and then evaluate it at x = 1.",
+          "The term 3x⁴ gives 12x³, which at x = 1 is 12.",
+          "The term −2x² gives −4x, which at x = 1 is −4.",
+          "The term 5x gives 5, which is 5 at any x.",
+          "Add the three values: 12 − 4 + 5 = 13."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Differential Calculus",
+      "year_level": 12,
+      "difficulty": "basic",
+      "question": "Find the gradient of the tangent to the curve y = x² − 6x + 4 at the point where x = 5.",
+      "options": [
+        "4",
+        "-1",
+        "10",
+        "16"
+      ],
+      "correct_option": "A",
+      "answer_value": 4,
+      "wrong_option_reasons": [
+        null,
+        "Substituted x = 5 into the original equation to find y instead of the gradient",
+        "Differentiated −6x as 0 by forgetting the −6 term, giving dy/dx = 2x",
+        "Sign error in the derivative, writing dy/dx = 2x + 6"
+      ],
+      "solutions": [
+        [
+          "The gradient of the tangent is given by dy/dx.",
+          "Differentiate each term: d/dx(x²) = 2x, d/dx(−6x) = −6, and d/dx(4) = 0.",
+          "So dy/dx = 2x − 6.",
+          "Substitute x = 5 into dy/dx: 2(5) − 6.",
+          "The gradient of the tangent is 4."
+        ],
+        [
+          "Write the curve in completed-square form: y = (x − 3)² − 5.",
+          "The gradient of y = (x − 3)² − 5 is dy/dx = 2(x − 3).",
+          "Substitute x = 5: 2(5 − 3) = 2 × 2.",
+          "The gradient of the tangent is 4."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Differential Calculus",
+      "year_level": 12,
+      "difficulty": "basic",
+      "question": "The curve y = x³ − 3x² − 9x + 2 has a local maximum. What is the x-coordinate of this local maximum?",
+      "options": [
+        "3",
+        "-1",
+        "1",
+        "7"
+      ],
+      "correct_option": "B",
+      "answer_value": -1,
+      "wrong_option_reasons": [
+        "Identified the local minimum instead of the local maximum",
+        null,
+        "Made a sign error when factorising, writing the factors as (x − 1)(x + 3)",
+        "Gave the y-coordinate of the local maximum instead of the x-coordinate"
+      ],
+      "solutions": [
+        [
+          "Find dy/dx: dy/dx = 3x² − 6x − 9.",
+          "Set dy/dx = 0 to find stationary points: 3x² − 6x − 9 = 0.",
+          "Divide by 3: x² − 2x − 3 = 0, then factorise: (x − 3)(x + 1) = 0.",
+          "So the stationary points occur at x = 3 and x = −1.",
+          "Find the second derivative: d²y/dx² = 6x − 6.",
+          "At x = −1, d²y/dx² = −12 < 0, so this is a maximum. At x = 3, d²y/dx² = 12 > 0, so this is a minimum.",
+          "So the local maximum occurs at x = −1."
+        ],
+        [
+          "Find the stationary points by solving dy/dx = 0, giving x = 3 and x = −1.",
+          "Test the sign of dy/dx either side of each point.",
+          "For x slightly less than −1, dy/dx is positive (for example, at x = −2, dy/dx = 15).",
+          "For x between −1 and 3, dy/dx is negative (for example, at x = 0, dy/dx = −9).",
+          "The gradient changes from positive to negative at x = −1, so the curve turns from increasing to decreasing there.",
+          "So the local maximum occurs at x = −1."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Differential Calculus",
+      "year_level": 12,
+      "difficulty": "basic",
+      "question": "A particle moves in a straight line so that its displacement from a fixed point O, in metres, after t seconds is s(t) = t³ − 6t² + 9t, for t ≥ 0. What is the velocity of the particle, in metres per second, when t = 2?",
+      "options": [
+        "-12",
+        "3",
+        "-3",
+        "2"
+      ],
+      "correct_option": "C",
+      "answer_value": -3,
+      "wrong_option_reasons": [
+        "Forgot to differentiate 9t, so the constant contribution of 9 was left out",
+        "Dropped the negative sign, giving the speed rather than the signed velocity",
+        null,
+        "Used the displacement s(2) = 2 instead of differentiating to find velocity"
+      ],
+      "solutions": [
+        [
+          "Velocity is the rate of change of displacement, so v(t) = ds/dt.",
+          "Differentiate each term: d/dt(t³) = 3t², d/dt(−6t²) = −12t, and d/dt(9t) = 9.",
+          "So v(t) = 3t² − 12t + 9.",
+          "Substitute t = 2: v(2) = 3(2)² − 12(2) + 9.",
+          "Evaluate: v(2) = 12 − 24 + 9 = −3, so the velocity is −3 m/s."
+        ],
+        [
+          "Velocity is v(t) = 3t² − 12t + 9.",
+          "Factorise: v(t) = 3(t² − 4t + 3) = 3(t − 1)(t − 3).",
+          "Substitute t = 2: v(2) = 3(2 − 1)(2 − 3).",
+          "Evaluate: v(2) = 3 × 1 × (−1).",
+          "So the velocity is −3 m/s, meaning the particle is moving in the negative direction."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Differential Calculus",
+      "year_level": 12,
+      "difficulty": "basic",
+      "question": "Find the gradient of the normal to the curve y = x² + 3x at the point where x = 1.",
+      "options": [
+        "-1/5",
+        "1/5",
+        "-5",
+        "5"
+      ],
+      "correct_option": "A",
+      "answer_value": -0.2,
+      "wrong_option_reasons": [
+        null,
+        "Forgot the negative sign when taking the negative reciprocal of the tangent gradient",
+        "Took the negative of the tangent gradient but did not take the reciprocal",
+        "Found the gradient of the tangent instead of the normal"
+      ],
+      "solutions": [
+        [
+          "The gradient of the tangent is dy/dx.",
+          "Differentiate: dy/dx = 2x + 3.",
+          "At x = 1, the tangent gradient is m = 2(1) + 3.",
+          "The normal is perpendicular to the tangent, so the normal gradient is m_normal = −1/m.",
+          "So the gradient of the normal is −1/5."
+        ],
+        [
+          "Use first principles: f(x) = x² + 3x, so f(1) = 4.",
+          "Find f(1 + h) = (1 + h)² + 3(1 + h) = 4 + 5h + h².",
+          "Find the difference quotient: [f(1 + h) − f(1)]/h = (5h + h²)/h = 5 + h.",
+          "As h → 0, the tangent gradient is 5.",
+          "The normal gradient is the negative reciprocal, so it is −1/5."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

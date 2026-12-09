@@ -1,0 +1,189 @@
+{
+  "topic": "Right-Angled Trigonometry",
+  "year_level": 9,
+  "difficulty": "basic",
+  "created_at": "2026-12-09T14:54:43",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "calculation",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "basic",
+      "question": "In a right-angled triangle, the hypotenuse is 10 cm long and one acute angle is 35°. Find the length of the side opposite the 35° angle, correct to one decimal place.",
+      "options": [
+        "5.7 cm",
+        "8.2 cm",
+        "17.4 cm",
+        "-4.3 cm"
+      ],
+      "correct_option": "A",
+      "answer_value": 5.7,
+      "wrong_option_reasons": [
+        null,
+        "Used cos instead of sin, so used the adjacent side ratio",
+        "Divided by sin 35° instead of multiplying",
+        "Calculator was in radian mode, so sin(35) was evaluated incorrectly"
+      ],
+      "solutions": [
+        [
+          "Label the sides: the hypotenuse is 10 cm, and the side we want is opposite the 35° angle.",
+          "Choose the ratio that links opposite and hypotenuse: sin θ = opposite ÷ hypotenuse.",
+          "Substitute: sin 35° = x ÷ 10, so x = 10 × sin 35°.",
+          "Make sure the calculator is in degree mode, then evaluate 10 × sin 35° ≈ 5.736.",
+          "Round to one decimal place, so the opposite side is 5.7 cm."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "basic",
+      "question": "In a right-angled triangle, the side opposite angle θ is 4 cm and the side adjacent to angle θ is 7 cm. Find the size of angle θ, correct to one decimal place.",
+      "options": [
+        "60.3°",
+        "0.57",
+        "34.8°",
+        "29.7°"
+      ],
+      "correct_option": "D",
+      "answer_value": 29.7,
+      "wrong_option_reasons": [
+        "Swapped the opposite and adjacent sides, so found the complement of the correct angle",
+        "Gave the tangent ratio 4 ÷ 7 as the angle instead of using the inverse tangent",
+        "Used sin instead of tan, but no hypotenuse is given so the ratio is wrong",
+        null
+      ],
+      "solutions": [
+        [
+          "Identify the sides relative to θ: opposite = 4 cm, adjacent = 7 cm.",
+          "Choose the ratio that uses only opposite and adjacent sides: tan θ = opposite ÷ adjacent.",
+          "Substitute: tan θ = 4 ÷ 7.",
+          "Use the inverse tangent key on your calculator: θ = tan⁻¹(4 ÷ 7).",
+          "Evaluate and round, so θ ≈ 29.7°."
+        ],
+        [
+          "Write the tangent ratio: tan θ = 4/7.",
+          "Undo the tangent by applying tan⁻¹ to both sides: θ = tan⁻¹(4/7).",
+          "Check that the calculator is in degree mode, then find the value.",
+          "The angle is 29.7° to one decimal place."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "basic",
+      "question": "In a right-angled triangle, the side adjacent to an angle of 52° is 8 cm long. Find the length of the hypotenuse, correct to one decimal place.",
+      "options": [
+        "6.3 cm",
+        "13.0 cm",
+        "10.2 cm",
+        "4.9 cm"
+      ],
+      "correct_option": "B",
+      "answer_value": 13.0,
+      "wrong_option_reasons": [
+        "Used sin instead of cos, so the ratio does not involve the hypotenuse",
+        null,
+        "Used tan instead of cos, so the ratio does not involve the hypotenuse",
+        "Multiplied by cos 52° instead of dividing"
+      ],
+      "solutions": [
+        [
+          "Label the sides: the adjacent side is 8 cm and the hypotenuse is the side we want.",
+          "Choose the ratio that links adjacent and hypotenuse: cos θ = adjacent ÷ hypotenuse.",
+          "Substitute: cos 52° = 8 ÷ h.",
+          "Rearrange to make h the subject: h = 8 ÷ cos 52°.",
+          "Evaluate with the calculator in degree mode, then round, so the hypotenuse is 13.0 cm."
+        ],
+        [
+          "Write the cosine ratio: cos 52° = 8/h.",
+          "Multiply both sides by h, then divide both sides by cos 52°: h = 8/cos 52°.",
+          "Evaluate: 8/cos 52° ≈ 12.99.",
+          "Round to one decimal place, so the hypotenuse is 13.0 cm."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "basic",
+      "question": "A 6.5 m ladder leans against a vertical wall. The foot of the ladder is 2.5 m from the base of the wall. What angle does the ladder make with the ground? Give your answer to one decimal place.",
+      "options": [
+        "0.38",
+        "6.0 m",
+        "67.4°",
+        "22.6°"
+      ],
+      "correct_option": "C",
+      "answer_value": 67.4,
+      "wrong_option_reasons": [
+        "Gave the ratio 2.5 ÷ 6.5 as the answer instead of finding the angle",
+        "Calculated the height of the wall using Pythagoras but did not answer the question asked",
+        null,
+        "Found the angle between the ladder and the wall instead of the ground"
+      ],
+      "solutions": [
+        [
+          "Draw a right-angled triangle: the ladder is the hypotenuse (6.5 m), the ground distance is adjacent to the angle with the ground (2.5 m), and the wall is opposite.",
+          "Choose the ratio that uses hypotenuse and adjacent: cos θ = adjacent ÷ hypotenuse.",
+          "Substitute: cos θ = 2.5 ÷ 6.5.",
+          "Use the inverse cosine key: θ = cos⁻¹(2.5 ÷ 6.5).",
+          "Evaluate in degree mode and round, so the ladder makes an angle of 67.4° with the ground."
+        ],
+        [
+          "Use Pythagoras to find the height of the wall reached by the ladder: h² = 6.5² − 2.5² = 42.25 − 6.25 = 36.",
+          "So h = 6 m, which is the side opposite the angle with the ground.",
+          "Choose the ratio using opposite and adjacent: tan θ = 6 ÷ 2.5.",
+          "Use the inverse tangent key: θ = tan⁻¹(6 ÷ 2.5) = tan⁻¹(2.4).",
+          "Evaluate and round, so the angle with the ground is 67.4°."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "basic",
+      "question": "In a right-angled triangle, the side adjacent to a 40° angle is 12 cm long. Find the length of the side opposite the 40° angle, correct to one decimal place.",
+      "options": [
+        "10.1 cm",
+        "15.7 cm",
+        "14.3 cm",
+        "7.7 cm"
+      ],
+      "correct_option": "A",
+      "answer_value": 10.1,
+      "wrong_option_reasons": [
+        null,
+        "Divided by cos 40° instead of multiplying by tan 40°",
+        "Divided by tan 40° instead of multiplying",
+        "Used sin instead of tan, so the ratio does not use the adjacent side"
+      ],
+      "solutions": [
+        [
+          "Label the sides: the adjacent side is 12 cm and the side we want is opposite the 40° angle.",
+          "Choose the ratio that links opposite and adjacent: tan θ = opposite ÷ adjacent.",
+          "Substitute: tan 40° = x ÷ 12, so x = 12 × tan 40°.",
+          "Make sure the calculator is in degree mode, then evaluate 12 × tan 40° ≈ 10.07.",
+          "Round to one decimal place, so the opposite side is 10.1 cm."
+        ],
+        [
+          "Write the tangent ratio: tan 40° = x/12.",
+          "Multiply both sides by 12 to isolate x: x = 12 tan 40°.",
+          "Evaluate using degree mode, giving about 10.07.",
+          "Round to one decimal place, so x = 10.1 cm."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

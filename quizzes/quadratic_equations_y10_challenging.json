@@ -1,0 +1,202 @@
+{
+  "topic": "Quadratic Equations",
+  "year_level": 10,
+  "difficulty": "challenging",
+  "created_at": "2026-12-09T14:56:19",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "equation",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "challenging",
+      "question": "The equation x² + kx + 16 = 0 has exactly one real solution. Which of the following is a possible value of k?",
+      "options": [
+        "16",
+        "4",
+        "64",
+        "8"
+      ],
+      "correct_option": "D",
+      "answer_value": 8,
+      "wrong_option_reasons": [
+        "Used k = c (16) instead of finding k from the discriminant",
+        "Used k² = 16 (forgot the 4ac term), so k = 4",
+        "Found k² = 64 but did not take the square root",
+        null
+      ],
+      "solutions": [
+        [
+          "For exactly one real solution, the discriminant must equal zero.",
+          "Identify a = 1, b = k and c = 16 in ax² + bx + c = 0.",
+          "Write the discriminant as b² − 4ac = k² − 4(1)(16).",
+          "Set k² − 64 = 0 and solve for k.",
+          "k² = 64, so k = ±8. The possible value in the options is 8."
+        ],
+        [
+          "Write x² + kx = −16.",
+          "Complete the square: (x + k/2)² − k²/4 + 16 = 0.",
+          "Rearrange to (x + k/2)² = k²/4 − 16.",
+          "A single solution requires the right-hand side to be zero, so k²/4 = 16.",
+          "This gives k² = 64, so k = ±8. The possible value in the options is 8."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "challenging",
+      "question": "A rectangular garden has an area of 90 m². Its length is 3 m more than twice its width. What is the width of the garden, in metres?",
+      "options": [
+        "6",
+        "15",
+        "7.5",
+        "−7.5"
+      ],
+      "correct_option": "A",
+      "answer_value": 6,
+      "wrong_option_reasons": [
+        null,
+        "Found the length (2w + 3 = 15) instead of the width",
+        "Took the magnitude of the negative root (−7.5) and ignored its sign",
+        "Accepted the negative root as the width"
+      ],
+      "solutions": [
+        [
+          "Let the width be w metres, so the length is (2w + 3) metres.",
+          "Write an equation for the area: w(2w + 3) = 90.",
+          "Expand and rearrange into the form ax² + bx + c = 0.",
+          "Find two numbers that multiply to 2 × (−90) = −180 and add to 3. These are 15 and −12.",
+          "Split the middle term and factorise: (2w + 15)(w − 6) = 0.",
+          "Solve: w = 6 or w = −7.5. A width cannot be negative, so the width is 6 m."
+        ],
+        [
+          "Let the width be w, so the length is 2w + 3, and write w(2w + 3) = 90.",
+          "Rearrange to 2w² + 3w − 90 = 0.",
+          "Use the quadratic formula with a = 2, b = 3, c = −90.",
+          "Calculate the discriminant: b² − 4ac = 9 + 720 = 729.",
+          "Find w = (−3 ± √729)/4 = (−3 ± 27)/4.",
+          "The solutions are w = 6 or w = −7.5. Since a width must be positive, the width is 6 m."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "challenging",
+      "question": "If α and β are the roots of 2x² − 5x − 3 = 0, what is the value of α² + β²?",
+      "options": [
+        "13/4",
+        "5/2",
+        "37/4",
+        "25/4"
+      ],
+      "correct_option": "C",
+      "answer_value": 9.25,
+      "wrong_option_reasons": [
+        "Sign error when using −2αβ: wrote 25/4 − 3 instead of 25/4 + 3",
+        "Gave the sum of the roots α + β instead of α² + β²",
+        null,
+        "Forgot the −2αβ term, so only (α + β)² was found"
+      ],
+      "solutions": [
+        [
+          "Use the identity α² + β² = (α + β)² − 2αβ.",
+          "For ax² + bx + c = 0, the sum of roots is −b/a and the product is c/a.",
+          "Here the sum α + β = 5/2 and the product αβ = −3/2.",
+          "Substitute: α² + β² = (5/2)² − 2(−3/2).",
+          "Evaluate: 25/4 + 3 = 37/4."
+        ],
+        [
+          "Factorise 2x² − 5x − 3 = (2x + 1)(x − 3).",
+          "Find the roots: α = −1/2 and β = 3.",
+          "Square each root and add: (−1/2)² + 3².",
+          "Evaluate: 1/4 + 9 = 37/4."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "challenging",
+      "question": "The roots of 2x² + 5x + k = 0 differ by 3. What is the value of k?",
+      "options": [
+        "−11/4",
+        "−11/8",
+        "2",
+        "11/8"
+      ],
+      "correct_option": "B",
+      "answer_value": -1.375,
+      "wrong_option_reasons": [
+        "Used a = 1 in the discriminant (25 − 4k) instead of a = 2",
+        null,
+        "Forgot to divide the square root by a = 2, so √(25 − 8k) = 3 was used, giving 25 − 8k = 9",
+        "Sign error when solving 25 − 8k = 36, giving 8k = −11 as 8k = 11"
+      ],
+      "solutions": [
+        [
+          "For ax² + bx + c = 0, the difference between the roots is √(b² − 4ac)/|a|.",
+          "Identify a = 2, b = 5 and c = k.",
+          "Write the discriminant as 25 − 8k.",
+          "Set √(25 − 8k)/2 = 3 and square both sides to remove the root.",
+          "Solve 25 − 8k = 36 for k."
+        ],
+        [
+          "Let the roots be α and β with α − β = 3.",
+          "From 2x² + 5x + k = 0, the sum is α + β = −5/2 and the product is αβ = k/2.",
+          "Use (α − β)² = (α + β)² − 4αβ.",
+          "Substitute: 9 = 25/4 − 4(k/2), which simplifies to 9 = 25/4 − 2k.",
+          "Solve 2k = 25/4 − 9 = −11/4 for k."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "challenging",
+      "question": "Solve (x + 2)/(x − 1) + (x − 1)/(x + 2) = 5/2. What is the sum of all the solutions?",
+      "options": [
+        "−1",
+        "−20",
+        "9",
+        "1"
+      ],
+      "correct_option": "A",
+      "answer_value": -1,
+      "wrong_option_reasons": [
+        null,
+        "Gave the product of the solutions (the constant term −20) instead of the sum",
+        "Took the solutions to be 4 and 5 by dropping the negative sign of −5",
+        "Sign error when reading the sum from x² + x − 20 = 0, giving 1 instead of −1"
+      ],
+      "solutions": [
+        [
+          "State the restrictions: x ≠ 1 and x ≠ −2, so that no denominator is zero.",
+          "Multiply every term by 2(x − 1)(x + 2) to clear the fractions.",
+          "Expand: 2(x + 2)² + 2(x − 1)² = 5(x − 1)(x + 2).",
+          "Simplify both sides to get 4x² + 4x + 10 = 5x² + 5x − 10.",
+          "Rearrange to x² + x − 20 = 0 and factorise as (x + 5)(x − 4) = 0.",
+          "Find the solutions x = 4 and x = −5, then add them. The sum is −1."
+        ],
+        [
+          "State the restrictions x ≠ 1 and x ≠ −2.",
+          "Let u = (x + 2)/(x − 1). Since (x − 1)/(x + 2) = 1/u, the equation becomes u + 1/u = 5/2.",
+          "Multiply by 2u to get 2u² − 5u + 2 = 0, then factorise: (2u − 1)(u − 2) = 0.",
+          "So u = 2 or u = 1/2.",
+          "Solve (x + 2)/(x − 1) = 2 to get x = 4, and (x + 2)/(x − 1) = 1/2 to get x = −5.",
+          "Add the solutions: 4 + (−5) = −1."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

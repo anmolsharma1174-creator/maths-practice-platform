@@ -1,0 +1,189 @@
+{
+  "topic": "Fractions, Decimals and Percentages",
+  "year_level": 7,
+  "difficulty": "basic",
+  "created_at": "2026-12-09T14:18:23",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "calculation",
+      "topic": "Fractions, Decimals and Percentages",
+      "year_level": 7,
+      "difficulty": "basic",
+      "question": "Which decimal is equal to the fraction 3/4?",
+      "options": [
+        "0.43",
+        "0.75",
+        "1.33",
+        "0.34"
+      ],
+      "correct_option": "B",
+      "answer_value": 0.75,
+      "wrong_option_reasons": [
+        "Wrote the denominator before the numerator as digits after the decimal point",
+        null,
+        "Divided the denominator by the numerator (4 ÷ 3) instead of the numerator by the denominator",
+        "Wrote the numerator and denominator as digits after the decimal point without dividing"
+      ],
+      "solutions": [
+        [
+          "A fraction bar means divide: 3/4 = 3 ÷ 4.",
+          "Set up the division 3.00 ÷ 4, adding zeros after the decimal point as needed.",
+          "Work it out: 4 goes into 3.0 zero times, then 4 goes into 30 seven times with 2 left over, and 4 goes into 20 exactly five times.",
+          "So 3/4 = 0.75."
+        ],
+        [
+          "Find an equivalent fraction with denominator 100, since 100 is easy to write as a decimal.",
+          "Ask what you multiply 4 by to get 100: 4 × 25 = 100.",
+          "Multiply the numerator by 25 as well: 3 × 25 = 75.",
+          "So 3/4 = 75/100 = 0.75."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Fractions, Decimals and Percentages",
+      "year_level": 7,
+      "difficulty": "basic",
+      "question": "What is 20% of $65?",
+      "options": [
+        "$32.50",
+        "$45",
+        "$3.25",
+        "$13"
+      ],
+      "correct_option": "D",
+      "answer_value": 13,
+      "wrong_option_reasons": [
+        "Found 50% of $65 instead of 20%",
+        "Subtracted 20 from 65 instead of finding 20% of it",
+        "Divided $65 by 20 instead of finding 20% of it",
+        null
+      ],
+      "solutions": [
+        [
+          "Write 20% as a decimal by dividing by 100: 20% = 0.20.",
+          "Multiply the decimal by the amount: 0.2 × 65.",
+          "Work it out: 0.2 × 65 = 13.",
+          "So 20% of $65 is $13."
+        ],
+        [
+          "Write 20% as a fraction: 20/100, which simplifies to 1/5.",
+          "Find one fifth of 65 by dividing by 5: 65 ÷ 5 = 13.",
+          "So 20% of $65 is $13."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Fractions, Decimals and Percentages",
+      "year_level": 7,
+      "difficulty": "basic",
+      "question": "Tom has a piece of ribbon 2.4 m long. He uses 0.9 m to wrap a present. How much ribbon is left?",
+      "options": [
+        "1.5 m",
+        "2.31 m",
+        "3.3 m",
+        "1.7 m"
+      ],
+      "correct_option": "A",
+      "answer_value": 1.5,
+      "wrong_option_reasons": [
+        null,
+        "Treated 0.9 as 0.09 and then subtracted, a place value error",
+        "Added 0.9 to 2.4 instead of subtracting",
+        "Made a subtraction error when borrowing in the tenths column"
+      ],
+      "solutions": [
+        [
+          "The ribbon used is taken away from the total, so the question is a subtraction.",
+          "Set the numbers out in columns with the decimal points lined up: 2.4 and 0.9.",
+          "Subtract the tenths first: 4 tenths minus 9 tenths needs borrowing from the ones column.",
+          "Borrow 1 one (10 tenths): 14 tenths minus 9 tenths is 5 tenths. The ones are now 1, so 1 minus 0 is 1.",
+          "So 2.4 - 0.9 = 1.5, and there is 1.5 m of ribbon left."
+        ],
+        [
+          "Count on from 0.9 to 2.4 on a number line.",
+          "From 0.9 to 1.0 is 0.1, then from 1.0 to 2.4 is 1.4.",
+          "Add the jumps: 0.1 + 1.4 = 1.5.",
+          "So 1.5 m of ribbon is left."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Fractions, Decimals and Percentages",
+      "year_level": 7,
+      "difficulty": "basic",
+      "question": "Which percentage is equal to the fraction 1/5?",
+      "options": [
+        "20%",
+        "25%",
+        "5%",
+        "2%"
+      ],
+      "correct_option": "A",
+      "answer_value": 20,
+      "wrong_option_reasons": [
+        null,
+        "Confused 1/5 with 1/4, which is 25%",
+        "Used the denominator 5 as the percentage",
+        "Put the decimal point in the wrong place, writing 0.2 as 2%"
+      ],
+      "solutions": [
+        [
+          "A percentage is a fraction out of 100.",
+          "Find an equivalent fraction with denominator 100: 5 × 20 = 100.",
+          "Multiply the numerator by 20 as well: 1 × 20 = 20.",
+          "So 1/5 = 20/100 = 20%."
+        ],
+        [
+          "Divide the numerator by the denominator to get a decimal: 1 ÷ 5 = 0.2.",
+          "Multiply the decimal by 100 to make it a percentage: 0.2 × 100 = 20.",
+          "So 1/5 = 20%."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Fractions, Decimals and Percentages",
+      "year_level": 7,
+      "difficulty": "basic",
+      "question": "A jacket usually costs $80. The shop has a sale with 25% off the price. What is the sale price of the jacket?",
+      "options": [
+        "$55",
+        "$20",
+        "$60",
+        "$100"
+      ],
+      "correct_option": "C",
+      "answer_value": 60,
+      "wrong_option_reasons": [
+        "Subtracted 25 dollars instead of 25% of $80",
+        "Found the discount amount ($20) but did not subtract it from the price",
+        null,
+        "Added 25% of the price to the price instead of taking it off"
+      ],
+      "solutions": [
+        [
+          "Find the discount first: 25% of $80.",
+          "Write 25% as a fraction: 25% = 1/4, so the discount is 80 ÷ 4.",
+          "The discount is $20.",
+          "The sale price is the original price minus the discount: $80 - $20 = $60.",
+          "So the sale price is $60."
+        ],
+        [
+          "Write 25% as a decimal: 0.25.",
+          "Multiply by the price to find the discount: 0.25 × 80 = 20.",
+          "Subtract the discount from the original price: 80 - 20 = 60.",
+          "So the sale price is $60."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

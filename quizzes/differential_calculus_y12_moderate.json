@@ -1,0 +1,189 @@
+{
+  "topic": "Differential Calculus",
+  "year_level": 12,
+  "difficulty": "moderate",
+  "created_at": "2026-12-09T14:56:49",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "calculation",
+      "topic": "Gradients of tangents",
+      "year_level": 12,
+      "difficulty": "moderate",
+      "question": "Find the gradient of the tangent to the curve y = 2x³ − 3x² at the point where x = 2.",
+      "options": [
+        "12",
+        "−12",
+        "24",
+        "18"
+      ],
+      "correct_option": "A",
+      "answer_value": 12,
+      "wrong_option_reasons": [
+        null,
+        "Reversed the sign of the derivative when substituting",
+        "Differentiated only the 2x³ term and left out the −3x² term",
+        "Differentiated −3x² as −3x, giving f′(x) = 6x² − 3x, then evaluated at x = 2"
+      ],
+      "solutions": [
+        [
+          "The gradient of the tangent is the value of dy/dx at the point.",
+          "Differentiate each term using the power rule: d/dx(axⁿ) = naxⁿ⁻¹.",
+          "For 2x³, the derivative is 6x². For −3x², the derivative is −6x.",
+          "So dy/dx = 6x² − 6x. Substitute x = 2: 6(2)² − 6(2) = 24 − 12 = 12. The gradient is 12."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Stationary points",
+      "year_level": 12,
+      "difficulty": "moderate",
+      "question": "The function f(x) = x³ − 3x² − 9x + 1 has a local maximum. What is the x-coordinate of this local maximum?",
+      "options": [
+        "−3",
+        "1",
+        "−1",
+        "3"
+      ],
+      "correct_option": "C",
+      "answer_value": -1,
+      "wrong_option_reasons": [
+        "Sign error when solving 3(x − 3)(x + 1) = 0, giving x = −3",
+        "Solved f″(x) = 0 (6x − 6 = 0) instead of f′(x) = 0",
+        null,
+        "Chose the local minimum instead of the local maximum"
+      ],
+      "solutions": [
+        [
+          "Stationary points occur where f′(x) = 0.",
+          "Differentiate: f′(x) = 3x² − 6x − 9.",
+          "Factorise by taking out the common factor 3: f′(x) = 3(x² − 2x − 3).",
+          "Factorise the quadratic and solve f′(x) = 0 to get the x-values of the stationary points.",
+          "Test each point with the second derivative f″(x) = 6x − 6. If f″(x) < 0, the point is a local maximum. At x = −1, f″(−1) = −12 < 0, so the local maximum is at x = −1."
+        ],
+        [
+          "Find f′(x) and solve f′(x) = 0 to get the stationary points.",
+          "Make a sign diagram for f′(x) = 3(x − 3)(x + 1) around the roots.",
+          "For x < −1, f′(x) > 0 (increasing). Between −1 and 3, f′(x) < 0 (decreasing). For x > 3, f′(x) > 0 (increasing).",
+          "The gradient changes from positive to negative at x = −1, so the local maximum is at x = −1."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Related rates",
+      "year_level": 12,
+      "difficulty": "moderate",
+      "question": "The side length of a square tile is increasing at a constant rate of 0.5 cm/s. At the instant when the side length is 6 cm, at what rate is the area of the tile increasing?",
+      "options": [
+        "12 cm²/s",
+        "3 cm²/s",
+        "36 cm²/s",
+        "6 cm²/s"
+      ],
+      "correct_option": "D",
+      "answer_value": 6,
+      "wrong_option_reasons": [
+        "Used dA/dx = 2x but forgot to multiply by dx/dt = 0.5",
+        "Differentiated A = x² as x, forgetting the factor of 2, so found x·dx/dt = 6 × 0.5",
+        "Substituted x = 6 into the area formula to get the area itself, not the rate of change",
+        null
+      ],
+      "solutions": [
+        [
+          "Let x cm be the side length and A cm² be the area, so A = x².",
+          "The rate of change of area is dA/dt, and the given rate is dx/dt = 0.5 cm/s.",
+          "Use the chain rule: dA/dt = (dA/dx) × (dx/dt).",
+          "Differentiate A = x²: dA/dx = 2x. At x = 6, dA/dx = 12.",
+          "Multiply: dA/dt = 12 × 0.5 = 6. The area is increasing at 6 cm²/s."
+        ],
+        [
+          "Let the area be A = x · x, so the rate of change is found by the product rule applied to x with respect to t.",
+          "Differentiate both factors with respect to t: d/dt(x · x) = x · dx/dt + x · dx/dt.",
+          "This simplifies to dA/dt = 2x · dx/dt.",
+          "Substitute x = 6 and dx/dt = 0.5: dA/dt = 2 × 6 × 0.5 = 6. The area is increasing at 6 cm²/s."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Chain rule",
+      "year_level": 12,
+      "difficulty": "moderate",
+      "question": "Find the value of dy/dx when x = 1, given that y = (x² + 1)³.",
+      "options": [
+        "24",
+        "12",
+        "8",
+        "48"
+      ],
+      "correct_option": "A",
+      "answer_value": 24,
+      "wrong_option_reasons": [
+        null,
+        "Forgot to multiply by the derivative of the inner bracket, 2x",
+        "Evaluated the original function at x = 1 (giving 2³ = 8) without differentiating",
+        "Reduced the power to 2 incorrectly, leaving (x² + 1)³ inside, giving 3 × 8 × 2 = 48"
+      ],
+      "solutions": [
+        [
+          "Let u = x² + 1, so y = u³.",
+          "Use the chain rule: dy/dx = (dy/du) × (du/dx).",
+          "Differentiate: dy/du = 3u² and du/dx = 2x.",
+          "So dy/dx = 3(x² + 1)² × 2x = 6x(x² + 1)².",
+          "Substitute x = 1: 6 × 1 × (2)² = 6 × 4 = 24. So dy/dx = 24 when x = 1."
+        ],
+        [
+          "Expand the brackets first: (x² + 1)³ = x⁶ + 3x⁴ + 3x² + 1.",
+          "Differentiate term by term: dy/dx = 6x⁵ + 12x³ + 6x.",
+          "Substitute x = 1: 6(1)⁵ + 12(1)³ + 6(1) = 6 + 12 + 6.",
+          "Add the terms: dy/dx = 24 when x = 1."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Optimisation",
+      "year_level": 12,
+      "difficulty": "moderate",
+      "question": "A rectangular garden bed is to be enclosed by 40 m of fencing. What is the maximum area, in square metres, that the garden bed can have?",
+      "options": [
+        "50 m²",
+        "100 m²",
+        "200 m²",
+        "400 m²"
+      ],
+      "correct_option": "B",
+      "answer_value": 100,
+      "wrong_option_reasons": [
+        "Found the critical value x = 5 and used sides of 5 m and 10 m, which do not add to 20 m",
+        null,
+        "Used half the perimeter (20 m) as one side and 10 m as the other side, giving 20 × 10",
+        "Used the full perimeter of 40 m as the length of one side, giving 40 × 10"
+      ],
+      "solutions": [
+        [
+          "Let the width be x metres. The perimeter is 2(x + L) = 40, so x + L = 20 and L = 20 − x.",
+          "Write the area in terms of x: A = xL = x(20 − x) = 20x − x².",
+          "Find the stationary points by differentiating: dA/dx = 20 − 2x.",
+          "Set dA/dx = 0 and solve: 20 − 2x = 0, so x = 10.",
+          "Check it is a maximum: d²A/dx² = −2 < 0, so this gives a maximum.",
+          "When x = 10, L = 10, so A = 10 × 10 = 100. The maximum area is 100 m²."
+        ],
+        [
+          "Let the width be x metres, so the length is 20 − x metres, and A = x(20 − x).",
+          "Complete the square: A = −(x² − 20x) = −[(x − 10)² − 100].",
+          "This gives A = −(x − 10)² + 100.",
+          "Since (x − 10)² ≥ 0, the largest value of A occurs when (x − 10)² = 0, so x = 10.",
+          "The maximum area is A = 100 m²."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

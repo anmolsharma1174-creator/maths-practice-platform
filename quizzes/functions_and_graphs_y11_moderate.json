@@ -1,0 +1,189 @@
+{
+  "topic": "Functions and Graphs",
+  "year_level": 11,
+  "difficulty": "moderate",
+  "created_at": "2026-12-09T14:56:22",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "calculation",
+      "topic": "Quadratic functions",
+      "year_level": 11,
+      "difficulty": "moderate",
+      "question": "Find the minimum value of f(x) = 2x² − 4x + 1.",
+      "options": [
+        "-1",
+        "-3",
+        "1",
+        "7"
+      ],
+      "correct_option": "A",
+      "answer_value": -1,
+      "wrong_option_reasons": [
+        null,
+        "Sign error on the constant term: used -1 instead of +1 when evaluating",
+        "Gave the x-coordinate of the turning point instead of the minimum value",
+        "Substituted x = -1 (sign error on the x-value of the turning point)"
+      ],
+      "solutions": [
+        [
+          "Factor 2 out of the first two terms: f(x) = 2(x² − 2x) + 1.",
+          "Complete the square inside the bracket: x² − 2x = (x − 1)² − 1.",
+          "Substitute back: f(x) = 2((x − 1)² − 1) + 1 = 2(x − 1)² − 1.",
+          "Since (x − 1)² is never negative, the smallest value occurs when (x − 1)² = 0, so the minimum is −1."
+        ],
+        [
+          "For y = ax² + bx + c, the turning point has x = −b/(2a).",
+          "Here a = 2 and b = −4, so x = 4/4 = 1.",
+          "Substitute x = 1: f(1) = 2(1)² − 4(1) + 1.",
+          "Evaluate: 2 − 4 + 1 = −1, so the minimum value is −1."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Transformations of functions",
+      "year_level": 11,
+      "difficulty": "moderate",
+      "question": "The point (2, 5) lies on the graph of y = f(x). The point P is the image of (2, 5) under the transformation y = 2f(x − 3) + 1. What is the y-coordinate of P?",
+      "options": [
+        "10",
+        "12",
+        "6",
+        "11"
+      ],
+      "correct_option": "D",
+      "answer_value": 11,
+      "wrong_option_reasons": [
+        "Ignored the vertical shift of +1 and applied only the stretch: 2 × 5 = 10",
+        "Applied the +1 shift before the vertical stretch: 2 × (5 + 1) = 12",
+        "Ignored the vertical stretch factor of 2 and applied only the shift: 5 + 1 = 6",
+        null
+      ],
+      "solutions": [
+        [
+          "Find the x-value of P: the transformed function uses f(x − 3), so set x − 3 = 2.",
+          "Solve to find the x-coordinate of P.",
+          "Substitute this x into y = 2f(x − 3) + 1, using f(2) = 5.",
+          "Evaluate 2 × 5 + 1 to get the y-coordinate."
+        ],
+        [
+          "Track the point (2, 5) through each transformation in order.",
+          "Horizontal shift 3 units right: (2, 5) becomes (5, 5).",
+          "Vertical stretch by factor 2 from the x-axis: (5, 5) becomes (5, 10).",
+          "Vertical shift 1 unit up: (5, 10) becomes (5, 11), so the y-coordinate is 11."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Linear functions and modelling",
+      "year_level": 11,
+      "difficulty": "moderate",
+      "question": "A taxi fare is modelled by F(d) = 4.20 + 2.10d dollars, where d is the distance travelled in kilometres. Sam paid $25.20 for a trip. How far did Sam travel?",
+      "options": [
+        "21 km",
+        "10 km",
+        "5 km",
+        "12 km"
+      ],
+      "correct_option": "B",
+      "answer_value": 10,
+      "wrong_option_reasons": [
+        "Subtracted the flagfall to get $21 but did not divide by the rate per km",
+        null,
+        "Divided the distance charge $21 by $4.20, using the flagfall as the rate per km",
+        "Divided the total fare $25.20 by $2.10 without subtracting the flagfall of $4.20"
+      ],
+      "solutions": [
+        [
+          "Let d be the distance in km, so the fare is 4.20 + 2.10d.",
+          "Set the fare equal to 25.20: 4.20 + 2.10d = 25.20.",
+          "Subtract 4.20 from both sides to isolate the distance charge.",
+          "Divide both sides by 2.10 to find d."
+        ],
+        [
+          "Start with the total fare of $25.20 and remove the flagfall of $4.20 to find the distance charge.",
+          "The distance charge is $21.00.",
+          "Each kilometre costs $2.10, so count how many $2.10s make $21.00.",
+          "Check: 4.20 + 2.10 × 10 = 25.20, so the distance is 10 km."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "statement",
+      "topic": "Quadratic functions",
+      "year_level": 11,
+      "difficulty": "moderate",
+      "question": "Consider the parabola y = −2(x + 1)² + 8. Which statement about its graph is true?",
+      "options": [
+        "The graph has a minimum turning point at (-1, 8).",
+        "The graph has x-intercepts at x = -1 and x = 8.",
+        "The graph has a maximum turning point at (-1, 8) and crosses the y-axis at (0, 6).",
+        "The graph has a maximum turning point at (1, 8)."
+      ],
+      "correct_option": "C",
+      "answer_value": null,
+      "wrong_option_reasons": [
+        "Assumed a negative leading coefficient gives a minimum turning point, or confused the type of turning point",
+        "Read the turning point coordinates as the x-intercepts, or confused the intercepts with the vertex",
+        null,
+        "Sign error in the x-coordinate of the turning point: used +1 instead of −1 from (x + 1)²"
+      ],
+      "solutions": [
+        [
+          "Identify the form y = a(x − h)² + k, where a is the leading coefficient and (h, k) is the turning point.",
+          "Here a = −2, h = −1 and k = 8. Since a is negative, decide whether the turning point is a maximum or minimum.",
+          "The turning point is (h, k) = (−1, 8). Check each statement against this.",
+          "Find the y-intercept by setting x = 0: y = −2(1)² + 8, so the graph crosses the y-axis at (0, 6)."
+        ],
+        [
+          "Expand the function: y = −2(x² + 2x + 1) + 8 = −2x² − 4x + 6.",
+          "Set x = 0 to find the y-intercept: y = 6, so the graph crosses the y-axis at (0, 6).",
+          "Find the turning point using x = −b/(2a) with a = −2 and b = −4: x = −1.",
+          "Substitute x = −1 to get y = 8. Since a < 0 the parabola opens downwards, so (−1, 8) is a maximum. Only the statement with a maximum at (−1, 8) and y-intercept (0, 6) is true."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Composite functions",
+      "year_level": 11,
+      "difficulty": "moderate",
+      "question": "Let f(x) = 3x − 5 and g(x) = x² + 1. Find g(f(2)).",
+      "options": [
+        "2",
+        "-2",
+        "5",
+        "10"
+      ],
+      "correct_option": "A",
+      "answer_value": 2,
+      "wrong_option_reasons": [
+        null,
+        "Applied f twice, finding f(f(2)) = f(1) = −2",
+        "Evaluated g(2) = 5 and ignored f altogether",
+        "Applied the functions in the wrong order, finding f(g(2)) = f(5) = 10"
+      ],
+      "solutions": [
+        [
+          "Work from the inside out: first find f(2).",
+          "Substitute x = 2 into f(x) = 3x − 5 to get f(2).",
+          "Next, substitute that result into g(x) = x² + 1 to find g(f(2)).",
+          "Evaluate g(1) to get the final answer."
+        ],
+        [
+          "Write the composite function first: g(f(x)) = (3x − 5)² + 1.",
+          "Substitute x = 2: (3(2) − 5)² + 1.",
+          "Simplify the bracket: (6 − 5)² + 1.",
+          "Evaluate: 1² + 1, which gives the final answer."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

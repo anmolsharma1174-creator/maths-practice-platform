@@ -1,0 +1,189 @@
+{
+  "topic": "Quadratic Equations",
+  "year_level": 10,
+  "difficulty": "moderate",
+  "created_at": "2026-12-09T14:55:33",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "equation",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "moderate",
+      "question": "What is the larger solution of x² − 5x − 14 = 0?",
+      "options": [
+        "7",
+        "2",
+        "-2",
+        "-7"
+      ],
+      "correct_option": "A",
+      "answer_value": 7,
+      "wrong_option_reasons": [
+        null,
+        "Sign error when factorising as (x - 2)(x + 7) = 0, giving x = 2",
+        "Chose the negative root (x = -2) instead of the larger root",
+        "Reversed the signs when factorising as (x + 7)(x - 2) = 0 and solved x + 7 = 0 to get x = -7"
+      ],
+      "solutions": [
+        [
+          "Find two numbers that multiply to -14 and add to -5.",
+          "Those numbers are -7 and 2, so write the factors as (x - 7)(x + 2) = 0.",
+          "Solve each factor: x - 7 = 0 gives x = 7, and x + 2 = 0 gives x = -2.",
+          "The solutions are x = 7 and x = -2, so the larger solution is 7."
+        ],
+        [
+          "Identify a = 1, b = -5 and c = -14 in the quadratic formula x = (-b ± √(b² - 4ac)) / 2a.",
+          "Calculate the discriminant: b² - 4ac = 25 + 56 = 81.",
+          "Substitute: x = (5 ± √81) / 2 = (5 ± 9) / 2.",
+          "The two solutions are (5 + 9)/2 = 7 and (5 - 9)/2 = -2, so the larger solution is 7."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "moderate",
+      "question": "Solve 2x² + 3x − 4 = 0, giving your answer to 2 decimal places. Which is the positive solution?",
+      "options": [
+        "2.35",
+        "-2.35",
+        "-0.85",
+        "0.85"
+      ],
+      "correct_option": "D",
+      "answer_value": 0.85,
+      "wrong_option_reasons": [
+        "Used +b instead of -b in the formula, giving (3 + √41) / 4 = 2.35",
+        "Chose the negative solution, which is the other root of the equation",
+        "Used +b instead of -b in the formula and subtracted the root, giving (3 - √41) / 4 = -0.85",
+        null
+      ],
+      "solutions": [
+        [
+          "Identify a = 2, b = 3 and c = -4 for the quadratic formula.",
+          "Calculate the discriminant: b² - 4ac = 9 + 32 = 41.",
+          "Substitute into x = (-b ± √41) / 2a, which gives x = (-3 ± √41) / 4.",
+          "Use √41 ≈ 6.403. The positive solution is (-3 + 6.403) / 4 ≈ 0.8508, which is 0.85 to 2 decimal places."
+        ],
+        [
+          "Divide the equation by 2 to get x² + 1.5x - 2 = 0.",
+          "Move the constant to the right: x² + 1.5x = 2.",
+          "Complete the square by adding (1.5/2)² = 0.5625 to both sides: (x + 0.75)² = 2.5625.",
+          "Take square roots: x + 0.75 = ±1.6008, so x = -0.75 ± 1.6008.",
+          "The positive solution is x = -0.75 + 1.6008 ≈ 0.85."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "moderate",
+      "question": "For what value of k does the equation x² − 6x + k = 0 have exactly one solution (equal roots)?",
+      "options": [
+        "36",
+        "9",
+        "18",
+        "-9"
+      ],
+      "correct_option": "B",
+      "answer_value": 9,
+      "wrong_option_reasons": [
+        "Forgot to divide by 4 when solving 36 - 4k = 0, giving k = 36",
+        null,
+        "Used 2 instead of 4 in the discriminant, giving 36 - 2k = 0 and k = 18",
+        "Sign error in the discriminant, using b² + 4ac = 0 instead of b² - 4ac = 0"
+      ],
+      "solutions": [
+        [
+          "For equal roots, the discriminant must equal zero: b² - 4ac = 0.",
+          "Here a = 1, b = -6 and c = k, so the discriminant is (-6)² - 4(1)(k) = 36 - 4k.",
+          "Set 36 - 4k = 0 and solve for k.",
+          "Rearrange to get 4k = 36, so k = 9."
+        ],
+        [
+          "Complete the square: x² - 6x = -k.",
+          "Add (6/2)² = 9 to both sides: x² - 6x + 9 = 9 - k.",
+          "Write the left side as a perfect square: (x - 3)² = 9 - k.",
+          "A single repeated solution occurs when the right side is zero, so 9 - k = 0 and k = 9."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "moderate",
+      "question": "A rectangular garden is 3 m longer than it is wide. Its area is 70 m². What is the width of the garden?",
+      "options": [
+        "7 m",
+        "10 m",
+        "-10 m",
+        "35 m"
+      ],
+      "correct_option": "A",
+      "answer_value": 7,
+      "wrong_option_reasons": [
+        null,
+        "Gave the length (w + 3 = 10) instead of the width",
+        "Included the negative root of the equation without rejecting it, even though a width cannot be negative",
+        "Divided the area by 2 instead of forming and solving a quadratic"
+      ],
+      "solutions": [
+        [
+          "Let the width be w metres. Then the length is (w + 3) metres.",
+          "Write the area equation: w(w + 3) = 70.",
+          "Expand and rearrange to standard form: w² + 3w - 70 = 0.",
+          "Factorise: find two numbers that multiply to -70 and add to 3, which are 10 and -7, so (w + 10)(w - 7) = 0.",
+          "Solve: w = -10 or w = 7. A width cannot be negative, so the width is 7 m."
+        ],
+        [
+          "Let the width be w. The length is w + 3 and the area is 70.",
+          "Look for two whole numbers that differ by 3 and multiply to 70.",
+          "The numbers 7 and 10 work, since 10 - 7 = 3 and 7 × 10 = 70.",
+          "The shorter side is the width, so the width is 7 m."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "moderate",
+      "question": "The equation 3x² − 12x + 9 = 0 has two solutions. What is the sum of the two solutions?",
+      "options": [
+        "3",
+        "9",
+        "4",
+        "-4"
+      ],
+      "correct_option": "C",
+      "answer_value": 4,
+      "wrong_option_reasons": [
+        "Found the product of the solutions (9 ÷ 3 = 3) instead of the sum",
+        "Used the constant term c = 9 as the sum",
+        null,
+        "Sign error: used -b/a = -(-12)/3 incorrectly as -4"
+      ],
+      "solutions": [
+        [
+          "Divide every term by 3 to get x² - 4x + 3 = 0.",
+          "Factorise: (x - 1)(x - 3) = 0, so the solutions are x = 1 and x = 3.",
+          "Add the solutions: 1 + 3 = 4."
+        ],
+        [
+          "For ax² + bx + c = 0, the sum of the solutions is -b/a.",
+          "Here a = 3 and b = -12, so the sum is -(-12)/3.",
+          "Simplify: 12/3 = 4, so the sum of the solutions is 4."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "topic": "Right-Angled Trigonometry",
+  "year_level": 9,
+  "difficulty": "challenging",
+  "created_at": "2026-12-09T14:55:36",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "word_problem",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "challenging",
+      "question": "An observer on level ground measures the angle of elevation to the top of a tower as 40°. After walking 30 m directly towards the tower, the angle of elevation is 55°. Ignoring the observer's height, find the height of the tower to the nearest 0.1 m.",
+      "options": [
+        "72.7 m",
+        "25.2 m",
+        "61.0 m",
+        "42.8 m"
+      ],
+      "correct_option": "C",
+      "answer_value": 61.0,
+      "wrong_option_reasons": [
+        "Found the distance from the tower to the first point instead of the tower's height",
+        "Multiplied the 30 m walked by tan 40°, mixing up the two triangles",
+        null,
+        "Calculated 30 × tan 55° only, ignoring the first triangle and the 40° angle"
+      ],
+      "solutions": [
+        [
+          "Let d be the distance from the tower's base to the first observation point, and let h be the tower's height.",
+          "From the first point: tan 40° = h/d, so h = d × tan 40°.",
+          "The second point is (d − 30) m from the base, so from it: h = (d − 30) × tan 55°.",
+          "Set the two expressions for h equal: d × tan 40° = (d − 30) × tan 55°.",
+          "Collect d terms: d (tan 55° − tan 40°) = 30 × tan 55°, so d ≈ 72.73 m.",
+          "Substitute back: h = 72.73 × tan 40° ≈ 61.0, so the tower is 61.0 m high."
+        ],
+        [
+          "Let x be the distance from the closer (second) point to the tower's base.",
+          "From the closer point: h = x × tan 55°.",
+          "From the first point, which is x + 30 m away: h = (x + 30) × tan 40°.",
+          "Equate the two heights: x × tan 55° = (x + 30) × tan 40°.",
+          "Rearrange: x (tan 55° − tan 40°) = 30 × tan 40° , so x ≈ 42.74 m.",
+          "Find h using the closer point: h = 42.74 × tan 55° ≈ 61.0, so the tower is 61.0 m high."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "challenging",
+      "question": "A right-angled triangle has a hypotenuse of 17 cm. The side adjacent to the angle θ is 8 cm. Find θ to the nearest 0.1°.",
+      "options": [
+        "61.9°",
+        "118.1°",
+        "28.1°",
+        "41.4°"
+      ],
+      "correct_option": "A",
+      "answer_value": 61.9,
+      "wrong_option_reasons": [
+        null,
+        "Read the inverse cosine result as an obtuse angle, using 180° minus the answer",
+        "Found the other acute angle (90° − θ) by using the sine ratio with the adjacent side",
+        "Used the hypotenuse as the adjacent side, giving tan⁻¹(15/17)"
+      ],
+      "solutions": [
+        [
+          "Label the sides: hypotenuse 17 cm, adjacent 8 cm, and the unknown opposite side.",
+          "Use Pythagoras to find the opposite side: opposite² = 17² − 8².",
+          "Simplify: opposite² = 225, so the opposite side is 15 cm.",
+          "Choose a ratio that links θ with the adjacent and opposite sides: tan θ = opposite/adjacent = 15/8.",
+          "Use the inverse tangent: θ = tan⁻¹(15/8) ≈ 61.9°."
+        ],
+        [
+          "Identify the sides that relate to θ: adjacent 8 cm and hypotenuse 17 cm.",
+          "Choose the ratio cos θ = adjacent/hypotenuse = 8/17.",
+          "Use the inverse cosine: θ = cos⁻¹(8/17).",
+          "Evaluate on a calculator: θ ≈ 61.9°."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "geometry",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "challenging",
+      "question": "An isosceles triangle has a base of 10 cm and two equal sides of 13 cm each. Find the size of the angle between the two equal sides, to the nearest 0.1°.",
+      "options": [
+        "39.7°",
+        "45.2°",
+        "22.6°",
+        "67.4°"
+      ],
+      "correct_option": "B",
+      "answer_value": 45.2,
+      "wrong_option_reasons": [
+        "Used the full base of 10 cm as the adjacent side in a cosine ratio, instead of half the base",
+        null,
+        "Found half the apex angle and forgot to double it",
+        "Found the base angle (90° − 22.6°) instead of the apex angle"
+      ],
+      "solutions": [
+        [
+          "Draw the perpendicular from the apex to the midpoint of the base. This splits the triangle into two congruent right-angled triangles.",
+          "In one right triangle, the hypotenuse is 13 cm and the side opposite the half-angle at the apex is half the base, 5 cm.",
+          "Use the ratio sin θ = opposite/hypotenuse = 5/13, where θ is half the apex angle.",
+          "Find θ = sin⁻¹(5/13) ≈ 22.6°.",
+          "The apex angle is twice this, so 2 × 22.6° ≈ 45.2°."
+        ],
+        [
+          "Use Pythagoras in one right triangle to find the height: height² = 13² − 5².",
+          "Simplify: height² = 144, so the height is 12 cm.",
+          "Let θ be half the apex angle. Use tan θ = opposite/adjacent = 5/12.",
+          "Find θ = tan⁻¹(5/12) ≈ 22.6°.",
+          "Double θ to get the full apex angle: 2 × 22.6° ≈ 45.2°."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "challenging",
+      "question": "The top of a lighthouse is 45 m above sea level. From the top of the lighthouse, the angle of depression to a boat on the water is 14°. Find the straight-line distance from the top of the lighthouse to the boat, to the nearest 0.1 m.",
+      "options": [
+        "180.5 m",
+        "10.9 m",
+        "45.0 m",
+        "186.0 m"
+      ],
+      "correct_option": "D",
+      "answer_value": 186.0,
+      "wrong_option_reasons": [
+        "Found the horizontal distance to the boat with tan, but did not find the straight-line distance",
+        "Multiplied 45 by sin 14° instead of dividing by it",
+        "Gave the height of the lighthouse rather than the distance to the boat",
+        null
+      ],
+      "solutions": [
+        [
+          "Draw a diagram with the lighthouse top, the boat, and the horizontal line from the top.",
+          "The angle of depression from the top equals the angle of elevation from the boat (alternate angles), so the angle at the boat is 14°.",
+          "The vertical side is 45 m, and the horizontal distance to the boat is x m.",
+          "Use tan 14° = 45/x to find x: x = 45/tan 14° ≈ 180.48 m.",
+          "The straight-line distance is the hypotenuse L, so use Pythagoras: L² = 45² + 180.48².",
+          "Simplify: L² ≈ 34 598, so L ≈ 186.0 m."
+        ],
+        [
+          "Draw the same right-angled triangle, with the 45 m vertical side opposite the 14° angle.",
+          "The straight-line distance L is the hypotenuse, so use sin 14° = opposite/hypotenuse = 45/L.",
+          "Rearrange to get L = 45/sin 14°.",
+          "Evaluate on a calculator: L ≈ 186.0 m."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Right-Angled Trigonometry",
+      "year_level": 9,
+      "difficulty": "challenging",
+      "question": "An acute angle θ in a right-angled triangle satisfies sin θ = 3/5. What is the value of tan θ + cos θ? Give your answer as a decimal.",
+      "options": [
+        "1.55",
+        "2.13",
+        "0.75",
+        "1.40"
+      ],
+      "correct_option": "A",
+      "answer_value": 1.55,
+      "wrong_option_reasons": [
+        null,
+        "Inverted the tangent ratio, using adjacent/opposite = 4/3, then added cos θ",
+        "Found tan θ only and forgot to add cos θ",
+        "Added sin θ and cos θ (0.6 + 0.8) instead of tan θ and cos θ"
+      ],
+      "solutions": [
+        [
+          "Since sin θ = opposite/hypotenuse = 3/5, label the opposite side 3 and the hypotenuse 5.",
+          "Use Pythagoras to find the adjacent side: adjacent² = 5² − 3² = 16, so the adjacent side is 4.",
+          "Write the other ratios: tan θ = opposite/adjacent = 3/4, and cos θ = adjacent/hypotenuse = 4/5.",
+          "Add the two values: 3/4 + 4/5 = 15/20 + 16/20 = 31/20 = 1.55."
+        ],
+        [
+          "Find cos θ using the identity sin²θ + cos²θ = 1: cos²θ = 1 − (3/5)² = 16/25.",
+          "Take the positive root because θ is acute: cos θ = 4/5.",
+          "Use tan θ = sin θ / cos θ = (3/5) ÷ (4/5) = 3/4.",
+          "Add: tan θ + cos θ = 3/4 + 4/5 = 31/20 = 1.55."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

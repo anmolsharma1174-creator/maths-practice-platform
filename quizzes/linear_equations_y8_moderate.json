@@ -1,0 +1,179 @@
+{
+  "topic": "Linear Equations",
+  "year_level": 8,
+  "difficulty": "moderate",
+  "created_at": "2026-12-09T14:54:43",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "equation",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "moderate",
+      "question": "Solve 4x - 5 = 23.",
+      "options": [
+        "x = 4.5",
+        "x = 7",
+        "x = -7",
+        "x = 28"
+      ],
+      "correct_option": "B",
+      "answer_value": 7,
+      "wrong_option_reasons": [
+        "Subtracted 5 from 23 instead of adding it, giving 4x = 18",
+        null,
+        "Sign error when moving -5 to the other side, giving 4x = -28",
+        "Did not divide by 4 after getting 4x = 28"
+      ],
+      "solutions": [
+        [
+          "Aim to get the x-term on its own, so first undo the subtraction of 5.",
+          "Add 5 to both sides: 4x = 23 + 5.",
+          "Calculate the right side and then divide both sides by 4. The answer is x = 7."
+        ],
+        [
+          "Substitute possible values into the left side and check which gives 23.",
+          "Try x = 7: 4 × 7 - 5 = 28 - 5 = 23, which matches.",
+          "So the solution is x = 7."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "moderate",
+      "question": "A taxi charges a flagfall of $4.50 plus $1.80 for each kilometre travelled. Ruby's taxi ride costs $22.50. How many kilometres did she travel?",
+      "options": [
+        "12.5 km",
+        "5 km",
+        "15 km",
+        "10 km"
+      ],
+      "correct_option": "D",
+      "answer_value": 10,
+      "wrong_option_reasons": [
+        "Divided the total by the rate without subtracting the $4.50 flagfall: 22.50 ÷ 1.80 = 12.5",
+        "Divided the total by the flagfall instead of the rate: 22.50 ÷ 4.50 = 5",
+        "Added the flagfall instead of subtracting it: 22.50 + 4.50 = 27, then 27 ÷ 1.80 = 15",
+        null
+      ],
+      "solutions": [
+        [
+          "Let k be the number of kilometres. Write the cost as an equation: 4.50 + 1.80k = 22.50.",
+          "Subtract the flagfall of 4.50 from both sides to find the cost of the distance alone.",
+          "Divide the remaining amount by 1.80 to find k. Ruby travelled 10 km."
+        ],
+        [
+          "Write the equation 4.50 + 1.80k = 22.50 where k is the distance in kilometres.",
+          "Test k = 10: 4.50 + 1.80 × 10 = 4.50 + 18.00 = 22.50, which matches the fare.",
+          "So Ruby travelled 10 km."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "moderate",
+      "question": "Solve 5x + 3 = 2x + 18.",
+      "options": [
+        "x = 18",
+        "x = 3",
+        "x = 5",
+        "x = 7"
+      ],
+      "correct_option": "C",
+      "answer_value": 5,
+      "wrong_option_reasons": [
+        "Took the number on the right side as the answer and ignored the x-terms",
+        "Divided 15 by 5 instead of by 3",
+        null,
+        "Added 3 instead of subtracting it, giving 3x = 21"
+      ],
+      "solutions": [
+        [
+          "Collect the x-terms on one side. Subtract 2x from both sides.",
+          "You should now have 3x + 3 = 18.",
+          "Subtract 3 from both sides, then divide by 3. The answer is x = 5."
+        ],
+        [
+          "Collect the x-terms on the right side by subtracting 5x from both sides: 3 = -3x + 18.",
+          "Subtract 18 from both sides: -15 = -3x.",
+          "Divide both sides by -3. The answer is x = 5."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "moderate",
+      "question": "Solve 2(x + 4) = 3x - 1.",
+      "options": [
+        "x = 9",
+        "x = 5",
+        "x = -9",
+        "x = 7"
+      ],
+      "correct_option": "A",
+      "answer_value": 9,
+      "wrong_option_reasons": [
+        null,
+        "Only multiplied the first term by 2, writing 2x + 4 = 3x - 1",
+        "Forgot to change the sign when dividing by -1 after getting -x = -9",
+        "Sign error when moving -1 to the other side, writing 2x + 8 = 3x + 1"
+      ],
+      "solutions": [
+        [
+          "Expand the brackets by multiplying both terms inside by 2: 2x + 8 = 3x - 1.",
+          "Subtract 2x from both sides: 8 = x - 1.",
+          "Add 1 to both sides. The answer is x = 9."
+        ],
+        [
+          "Expand the brackets: 2x + 8 = 3x - 1.",
+          "Move all x-terms to the right and numbers to the left: 8 + 1 = 3x - 2x.",
+          "Simplify to find x. The answer is x = 9."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Linear Equations",
+      "year_level": 8,
+      "difficulty": "moderate",
+      "question": "Solve x/4 + 3 = 7.",
+      "options": [
+        "x = 16",
+        "x = 28",
+        "x = 4",
+        "x = 40"
+      ],
+      "correct_option": "A",
+      "answer_value": 16,
+      "wrong_option_reasons": [
+        null,
+        "Multiplied 7 by 4 first and forgot to subtract 3 before doing so",
+        "Treated x/4 = 4 as x = 4 and did not multiply by 4",
+        "Added 3 instead of subtracting it, giving x/4 = 10 and then x = 40"
+      ],
+      "solutions": [
+        [
+          "Undo the addition of 3 by subtracting 3 from both sides: x/4 = 4.",
+          "Undo the division by 4 by multiplying both sides by 4.",
+          "Calculate the result. The answer is x = 16."
+        ],
+        [
+          "Multiply every term by 4 to clear the fraction: x + 12 = 28.",
+          "Subtract 12 from both sides to isolate x.",
+          "The answer is x = 16."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}

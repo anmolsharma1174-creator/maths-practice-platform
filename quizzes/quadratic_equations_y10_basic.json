@@ -1,0 +1,198 @@
+{
+  "topic": "Quadratic Equations",
+  "year_level": 10,
+  "difficulty": "basic",
+  "created_at": "2026-12-09T14:55:25",
+  "checked": false,
+  "mock_test": [
+    {
+      "question_type": "equation",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "basic",
+      "question": "Solve x² + 3x - 10 = 0. Which value is the positive solution?",
+      "options": [
+        "x = 2",
+        "x = -5",
+        "x = 5",
+        "x = -2"
+      ],
+      "correct_option": "A",
+      "answer_value": 2,
+      "wrong_option_reasons": [
+        null,
+        "Chose the negative solution, which is not the positive solution the question asks for",
+        "Sign error when factorising: wrote (x - 5)(x + 2) instead of (x + 5)(x - 2)",
+        "Sign error when solving a bracket: took x - 2 = 0 as x = -2"
+      ],
+      "solutions": [
+        [
+          "Write the equation: x² + 3x - 10 = 0.",
+          "Find two numbers that multiply to -10 and add to 3.",
+          "The numbers are 5 and -2, so factorise: (x + 5)(x - 2) = 0.",
+          "Use the null factor law: x + 5 = 0 or x - 2 = 0.",
+          "The solutions are x = -5 or x = 2, so the positive solution is x = 2."
+        ],
+        [
+          "Identify a = 1, b = 3 and c = -10 in ax² + bx + c = 0.",
+          "Calculate the discriminant: b² - 4ac = 9 - 4(1)(-10) = 49.",
+          "Substitute into x = (-b ± √(b² - 4ac)) / 2a: x = (-3 ± 7) / 2.",
+          "Evaluate the two values: (-3 + 7) / 2 = 2 and (-3 - 7) / 2 = -5.",
+          "The positive solution is x = 2."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "basic",
+      "question": "Which value of x is a solution to x² - 6x + 9 = 0?",
+      "options": [
+        "x = 6",
+        "x = -3",
+        "x = 3",
+        "x = -9"
+      ],
+      "correct_option": "C",
+      "answer_value": 3,
+      "wrong_option_reasons": [
+        "Used the coefficient of x (-b = 6) as the solution without dividing by 2a",
+        "Sign error when factorising: wrote (x + 3)² instead of (x - 3)²",
+        null,
+        "Used the constant term 9 as the solution, giving x = -9 after a sign change"
+      ],
+      "solutions": [
+        [
+          "Write the equation: x² - 6x + 9 = 0.",
+          "Find two numbers that multiply to 9 and add to -6.",
+          "Consider the pair -3 and -3, and write the factorisation as (x - 3)(x - 3) = 0.",
+          "Use the null factor law: x - 3 = 0.",
+          "So x = 3."
+        ],
+        [
+          "Identify a = 1, b = -6 and c = 9.",
+          "Calculate the discriminant: b² - 4ac = 36 - 36 = 0.",
+          "Substitute into x = (-b ± √(b² - 4ac)) / 2a: x = (6 ± 0) / 2.",
+          "Since the discriminant is zero, there is only one solution: x = 6 / 2.",
+          "So x = 3."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "basic",
+      "question": "A square vegetable garden has an area of 144 m². What is the side length of the garden?",
+      "options": [
+        "12 m",
+        "36 m",
+        "72 m",
+        "24 m"
+      ],
+      "correct_option": "A",
+      "answer_value": 12,
+      "wrong_option_reasons": [
+        null,
+        "Divided the area by 4 instead of taking the square root",
+        "Halved the area instead of taking the square root",
+        "Doubled the root, confusing the side length with a perimeter calculation"
+      ],
+      "solutions": [
+        [
+          "Let the side length be x metres.",
+          "The area of a square is side × side, so write x² = 144.",
+          "Take the square root of both sides: x = √144.",
+          "A length cannot be negative, so only the positive root is used.",
+          "So the side length is 12 m."
+        ],
+        [
+          "Write the equation for the area: x² = 144.",
+          "Try whole numbers to see which one squares to 144: 10² = 100 and 11² = 121, which are too small.",
+          "Try 12: 12² = 144, which matches exactly.",
+          "So the side length is 12 m."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "basic",
+      "question": "Solve x² = 5x. Which value is the non-zero solution?",
+      "options": [
+        "x = 0",
+        "x = 5",
+        "x = 2.5",
+        "x = -5"
+      ],
+      "correct_option": "B",
+      "answer_value": 5,
+      "wrong_option_reasons": [
+        "Chose the zero solution, which is a solution but not the non-zero one the question asks for",
+        null,
+        "Divided 5 by 2, confusing the equation with the formula -b / 2a",
+        "Sign error when rearranging: wrote x(x + 5) = 0 after moving 5x to the left"
+      ],
+      "solutions": [
+        [
+          "Rearrange so one side is zero: x² - 5x = 0.",
+          "Look for a common factor in x² and -5x. Factor out x to get x(x - 5) = 0.",
+          "Use the null factor law: x = 0 or x - 5 = 0.",
+          "The non-zero solution comes from x - 5 = 0.",
+          "So the non-zero solution is x = 5."
+        ],
+        [
+          "Start with x² = 5x.",
+          "Divide both sides by x, remembering that x ≠ 0 for this step: x = 5.",
+          "Check the step: dividing by x removes the solution x = 0, which is the zero solution, so only the non-zero solution remains.",
+          "So the non-zero solution is x = 5."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "equation",
+      "topic": "Quadratic Equations",
+      "year_level": 10,
+      "difficulty": "basic",
+      "question": "Solve 2x² + 5x - 3 = 0. Which value is the positive solution?",
+      "options": [
+        "x = -0.5",
+        "x = 3",
+        "x = -3",
+        "x = 0.5"
+      ],
+      "correct_option": "D",
+      "answer_value": 0.5,
+      "wrong_option_reasons": [
+        "Sign error on the b term, then chose the smaller root: (5 - 7) / 4 = -0.5",
+        "Sign error on the b term: used +5 in the formula, giving (5 + 7) / 4 = 3",
+        "Chose the negative solution from x + 3 = 0, which is not the positive solution asked for",
+        null
+      ],
+      "solutions": [
+        [
+          "Write the equation: 2x² + 5x - 3 = 0.",
+          "Multiply a × c = 2 × (-3) = -6, and find two numbers that multiply to -6 and add to 5: 6 and -1.",
+          "Split the middle term: 2x² + 6x - x - 3 = 0.",
+          "Factor by grouping: 2x(x + 3) - 1(x + 3) = 0, so (2x - 1)(x + 3) = 0.",
+          "Solve each bracket: 2x - 1 = 0 gives x = 0.5, and x + 3 = 0 gives x = -3.",
+          "The positive solution is x = 0.5."
+        ],
+        [
+          "Identify a = 2, b = 5 and c = -3.",
+          "Calculate the discriminant: b² - 4ac = 25 - 4(2)(-3) = 49.",
+          "Substitute into x = (-b ± √(b² - 4ac)) / 2a: x = (-5 ± 7) / 4.",
+          "Evaluate the two values: (-5 + 7) / 4 = 0.5 and (-5 - 7) / 4 = -3.",
+          "The positive solution is x = 0.5."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}
