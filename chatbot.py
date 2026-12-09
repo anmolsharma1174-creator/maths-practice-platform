@@ -2,14 +2,14 @@ import anthropic
 
 import os
 
-
+from typing import Final
 from llm import get_reply
 from history import save_history, load_history
 
 
 
 HISTORY_FILE = "history.json"
-SYSTEM_PROMPT = "You are a friendly maths tutor for NSW high-school students. Explain step by step, use Australian spelling, and keep answers under 150 words."
+SYSTEM_PROMPT: Final = "You are a friendly maths tutor for NSW high-school students. Explain step by step, use Australian spelling, and keep answers under 150 words."
 
 
 def main():
