@@ -121,8 +121,10 @@ def show_feedback(question, letter):
             print(f"    {step_number}. {step}")
 
 
-def show_summary(results):
+def show_summary(results, finished):
     print()
+    if not finished:
+        print(f"Quiz stopped early. You answered {len(results)} question(s).")
     print(f"Score: {score(results)} / {len(results)}")
     missed = []
     for result in results:
@@ -130,27 +132,35 @@ def show_summary(results):
             missed.append(str(result["number"]))
     if missed:
         print(f"Missed: Question {', '.join(missed)}")
-    else:
+    elif finished:
         print("You got every question right!")
+    else:
+        print("Every question you answered was right!")
 
 
 # ---------- Running the quiz ----------
 
 def run_quiz(questions):
+    # Returns (results, finished). If the student stops early (Ctrl+C, or the window's
+    # input closes), the answers so far are kept and finished is False.
     results = []
-    for number, question in enumerate(questions, start=1):
-        show_question(number, len(questions), question)
-        letter, hints_used = ask_answer(question)
-        show_feedback(question, letter)
-        results.append({
-            "number": number,
-            "topic": question["topic"],
-            "difficulty": question["difficulty"],
-            "answer": letter,
-            "correct": mark_answer(question, letter),
-            "hints_used": hints_used,
-        })
-    return results
+    try:
+        for number, question in enumerate(questions, start=1):
+            show_question(number, len(questions), question)
+            letter, hints_used = ask_answer(question)
+            # Record the answer before the feedback, so stopping during feedback doesn't lose it
+            results.append({
+                "number": number,
+                "topic": question["topic"],
+                "difficulty": question["difficulty"],
+                "answer": letter,
+                "correct": mark_answer(question, letter),
+                "hints_used": hints_used,
+            })
+            show_feedback(question, letter)
+    except (KeyboardInterrupt, EOFError):
+        return results, False
+    return results, True
 
 
 def load_sample_questions():
@@ -239,10 +249,15 @@ def main():
             print("Sorry, I couldn't reach the question writer. Check the internet and try again.")
             return
 
-    results = run_quiz(questions)
-    show_summary(results)
+    results, finished = run_quiz(questions)
 
-    record = build_record(student_code, topic, year_level, difficulty, questions, results)
+    if len(results) == 0:
+        print("\nQuiz stopped before any questions were answered. Nothing was saved.")
+        return
+
+    show_summary(results, finished)
+
+    record = build_record(student_code, topic, year_level, difficulty, questions, results, finished)
     save_score(record)
     print("Your results have been saved.")
 
