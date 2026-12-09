@@ -5,7 +5,8 @@ import sys
 
 import anthropic
 
-from questions import (generate_checked_questions, DIFFICULTIES, OPTION_LETTERS, EXAMPLES_FILE)
+from questions import (generate_checked_questions, check_question, DIFFICULTIES,
+                       OPTION_LETTERS, EXAMPLES_FILE)
 from scores import build_record, save_score
 
 
@@ -157,10 +158,65 @@ def load_sample_questions():
         return json.load(f)["mock_test"]
 
 
+def load_checked_quiz(path):
+    # Returns the quiz, or None with a message if it can't be used
+    try:
+        with open(path, encoding="utf-8") as f:
+            quiz = json.load(f)
+    except FileNotFoundError:
+        print(f"No quiz file at {path}.")
+        return None
+    except json.JSONDecodeError:
+        print(f"{path} isn't valid JSON. A hand edit may have broken it (check commas and quotes).")
+        return None
+
+    if quiz.get("checked") is not True:
+        print(f'{path} hasn\'t been checked yet. Check every question, then set "checked": true.')
+        return None
+
+    # Re-check every question, in case a hand edit broke one
+    questions = quiz.get("mock_test", [])
+    if len(questions) == 0:
+        print(f"{path} has no questions.")
+        return None
+    for question in questions:
+        problems = check_question(question)
+        if problems:
+            print(f"Question {question.get('id', '?')} has problems: {'; '.join(problems)}")
+            return None
+    return quiz
+
+
+def file_argument():
+    # "python quiz.py --file quizzes/x.json" -> "quizzes/x.json"
+    if "--file" not in sys.argv:
+        return None
+    position = sys.argv.index("--file")
+    if position + 1 >= len(sys.argv):
+        return ""                               # --file given with no path after it
+    return sys.argv[position + 1]
+
+
 def main():
+    # Check the quiz file before asking the student anything
+    quiz_path = file_argument()
+    if quiz_path == "":
+        print("Give the quiz file after --file, e.g. python quiz.py --file quizzes/percentages_y8_basic.json")
+        return
+    quiz = None
+    if quiz_path:
+        quiz = load_checked_quiz(quiz_path)
+        if quiz is None:
+            return
+
     student_code = ask_student_code()       # never sent to the AI
 
-    if "--sample" in sys.argv:
+    if quiz:
+        # Pilot mode: a quiz you've generated and checked in advance
+        questions = quiz["mock_test"]
+        topic, year_level, difficulty = quiz["topic"], quiz["year_level"], quiz["difficulty"]
+        print(f"\n{topic} (Year {year_level}, {difficulty}): {len(questions)} questions")
+    elif "--sample" in sys.argv:
         # Practice mode: the 5 sample questions, no API call, no cost
         questions = load_sample_questions()
         topic, year_level, difficulty = "sample questions", None, "mixed"

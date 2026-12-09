@@ -5,3 +5,4 @@ history.json
 .streamlit/secrets.toml
 .DS_Store
 Admin/
+scores.json

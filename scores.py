@@ -31,6 +31,7 @@ def build_record(student_code, topic, year_level, difficulty, questions, results
     for question, result in zip(questions, results):
         question_records.append({
             "number": result["number"],
+            "id": question.get("id"),
             "question": question["question"],
             "topic": question["topic"],
             "difficulty": question["difficulty"],

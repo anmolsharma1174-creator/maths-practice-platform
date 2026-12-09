@@ -1,0 +1,196 @@
+{
+  "topic": "Pythagoras Theorem",
+  "year_level": 7,
+  "difficulty": "basic",
+  "created_at": "2026-12-08T13:32:24",
+  "checked": true,
+  "mock_test": [
+    {
+      "question_type": "calculation",
+      "topic": "Pythagoras' Theorem",
+      "year_level": 7,
+      "difficulty": "basic",
+      "question": "A right-angled triangle has shorter sides of 3 cm and 4 cm. What is the length of the hypotenuse?",
+      "options": [
+        "5 cm",
+        "7 cm",
+        "12 cm",
+        "25 cm"
+      ],
+      "correct_option": "A",
+      "answer_value": 5,
+      "wrong_option_reasons": [
+        null,
+        "Added the two shorter sides (3 + 4 = 7) instead of using Pythagoras' Theorem",
+        "Multiplied the two shorter sides (3 × 4 = 12)",
+        "Found the sum of the squares (3² + 4² = 25) but forgot to take the square root"
+      ],
+      "solutions": [
+        [
+          "Label the hypotenuse as c, the longest side opposite the right angle.",
+          "Write the formula: a² + b² = c², where a and b are the shorter sides.",
+          "Substitute the known sides: 3² + 4² = c².",
+          "Calculate the squares: 9 + 16 = c², so c² = 25.",
+          "Take the square root of both sides: c = √25.",
+          "The hypotenuse is 5 cm."
+        ],
+        [
+          "Recognise the common 3-4-5 Pythagorean triple.",
+          "Check: 3² + 4² = 9 + 16 = 25 = 5².",
+          "So the hypotenuse is 5 cm."
+        ]
+      ],
+      "id": "q-001"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Pythagoras' Theorem",
+      "year_level": 7,
+      "difficulty": "basic",
+      "question": "A right-angled triangle has a hypotenuse of 13 cm and one shorter side of 5 cm. What is the length of the other shorter side?",
+      "options": [
+        "8 cm",
+        "12 cm",
+        "18 cm",
+        "144 cm"
+      ],
+      "correct_option": "B",
+      "answer_value": 12,
+      "wrong_option_reasons": [
+        "Subtracted the sides (13 − 5 = 8) instead of using the squares",
+        null,
+        "Added the sides (13 + 5 = 18) instead of using the squares",
+        "Found the square of the missing side (12² = 144) but forgot to take the square root"
+      ],
+      "solutions": [
+        [
+          "Let the missing side be b, and the hypotenuse c = 13 cm.",
+          "Write the formula: a² + b² = c², with a = 5 cm.",
+          "Substitute: 5² + b² = 13².",
+          "Calculate the squares: 25 + b² = 169.",
+          "Subtract 25 from both sides: b² = 144.",
+          "Take the square root: b = √144. The missing side is 12 cm."
+        ],
+        [
+          "Rearrange the formula to find a shorter side: b² = c² − a².",
+          "Substitute: b² = 13² − 5² = 169 − 25.",
+          "Work out b² = 144.",
+          "Find the square root of 144. The missing side is 12 cm.",
+          "Check: 5² + 12² = 25 + 144 = 169 = 13²."
+        ]
+      ],
+      "id": "q-002"
+    },
+    {
+      "question_type": "word_problem",
+      "topic": "Pythagoras' Theorem",
+      "year_level": 7,
+      "difficulty": "basic",
+      "question": "A 5 m ladder leans against a vertical wall. The foot of the ladder is 3 m from the base of the wall. How high up the wall does the top of the ladder reach?",
+      "options": [
+        "4 m",
+        "2 m",
+        "8 m",
+        "√34 m"
+      ],
+      "correct_option": "A",
+      "answer_value": 4,
+      "wrong_option_reasons": [
+        null,
+        "Subtracted the lengths (5 − 3 = 2) instead of using Pythagoras' Theorem",
+        "Added the lengths (3 + 5 = 8) instead of using Pythagoras' Theorem",
+        "Added the squares (3² + 5² = 34) instead of subtracting, which gives the wrong square root"
+      ],
+      "solutions": [
+        [
+          "Draw a sketch: the wall, the ground and the ladder form a right-angled triangle.",
+          "The ladder is the hypotenuse, so it is 5 m.",
+          "Let the height on the wall be h. The base is 3 m.",
+          "Write the formula: 3² + h² = 5².",
+          "Calculate the squares: 9 + h² = 25.",
+          "Subtract 9 from both sides: h² = 16.",
+          "Take the square root: h = √16. The ladder reaches 4 m up the wall."
+        ],
+        [
+          "Recognise the 3-4-5 Pythagorean triple.",
+          "The base is 3 m and the ladder is 5 m, so the height must be 4 m.",
+          "Check: 3² + 4² = 9 + 16 = 25 = 5²."
+        ]
+      ],
+      "id": "q-003"
+    },
+    {
+      "question_type": "statement",
+      "topic": "Pythagoras' Theorem",
+      "year_level": 7,
+      "difficulty": "basic",
+      "question": "Which of these triangles is right-angled?",
+      "options": [
+        "Sides 5 cm, 6 cm and 7 cm",
+        "Sides 6 cm, 8 cm and 10 cm",
+        "Sides 4 cm, 5 cm and 6 cm",
+        "Sides 7 cm, 8 cm and 9 cm"
+      ],
+      "correct_option": "B",
+      "answer_value": null,
+      "wrong_option_reasons": [
+        "Used the two shorter sides and the longest side but did not check the squares: 5² + 6² = 61, which is not 7² = 49",
+        null,
+        "Chose a triangle with sides that look evenly spaced but did not test them: 4² + 5² = 41, which is not 6² = 36",
+        "Assumed consecutive whole numbers form a right-angled triangle: 7² + 8² = 113, which is not 9² = 81"
+      ],
+      "solutions": [
+        [
+          "Recall that a triangle is right-angled only if a² + b² = c², where c is the longest side.",
+          "Test the first option: 5² + 6² = 25 + 36 = 61, and 7² = 49. These are not equal.",
+          "Test the second option: 6² + 8² = 36 + 64 = 100, and 10² = 100. These are equal.",
+          "So the triangle with sides 6 cm, 8 cm and 10 cm is right-angled."
+        ],
+        [
+          "Identify the longest side in each triangle, as this would be the hypotenuse.",
+          "Check the squares of the two shorter sides against the square of the longest side.",
+          "Only the triangle with sides 6 cm, 8 cm and 10 cm satisfies the rule, so it is the right-angled triangle."
+        ]
+      ],
+      "id": "q-004"
+    },
+    {
+      "question_type": "calculation",
+      "topic": "Pythagoras' Theorem",
+      "year_level": 7,
+      "difficulty": "basic",
+      "question": "A right-angled triangle has two shorter sides of 9 cm and 12 cm. What is the length of the hypotenuse?",
+      "options": [
+        "15 cm",
+        "21 cm",
+        "3 cm",
+        "225 cm"
+      ],
+      "correct_option": "A",
+      "answer_value": 15,
+      "wrong_option_reasons": [
+        null,
+        "Added the two shorter sides (9 + 12 = 21) instead of using Pythagoras' Theorem",
+        "Subtracted the two shorter sides (12 − 9 = 3) instead of using the squares",
+        "Found the sum of the squares (9² + 12² = 225) but forgot to take the square root"
+      ],
+      "solutions": [
+        [
+          "Label the hypotenuse as c, the longest side opposite the right angle.",
+          "Write the formula: a² + b² = c², where a and b are the shorter sides.",
+          "Substitute the known sides: 9² + 12² = c².",
+          "Calculate the squares: 81 + 144 = c², so c² = 225.",
+          "Take the square root of both sides: c = √225.",
+          "The hypotenuse is 15 cm."
+        ],
+        [
+          "Recognise that 9 and 12 are both multiples of 3, so this is a multiple of the 3-4-5 triple.",
+          "Multiply each number in 3-4-5 by 3 to get 9-12-15.",
+          "So the hypotenuse is 15 cm.",
+          "Check: 9² + 12² = 81 + 144 = 225 = 15²."
+        ]
+      ],
+      "id": "q-005"
+    }
+  ]
+}
