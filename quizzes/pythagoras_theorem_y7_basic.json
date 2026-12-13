@@ -126,17 +126,17 @@
       "difficulty": "basic",
       "question": "Which of these triangles is right-angled?",
       "options": [
-        "Sides 6 cm, 8 cm and 10 cm",
-        "Sides 5 cm, 6 cm and 7 cm",
         "Sides 7 cm, 8 cm and 9 cm",
+        "Sides 5 cm, 6 cm and 7 cm",
+        "Sides 6 cm, 8 cm and 10 cm",
         "Sides 4 cm, 5 cm and 6 cm"
       ],
-      "correct_option": "A",
+      "correct_option": "C",
       "answer_value": null,
       "wrong_option_reasons": [
-        null,
-        "Used the two shorter sides and the longest side but did not check the squares: 5² + 6² = 61, which is not 7² = 49",
         "Assumed consecutive whole numbers form a right-angled triangle: 7² + 8² = 113, which is not 9² = 81",
+        "Used the two shorter sides and the longest side but did not check the squares: 5² + 6² = 61, which is not 7² = 49",
+        null,
         "Chose a triangle with sides that look evenly spaced but did not test them: 4² + 5² = 41, which is not 6² = 36"
       ],
       "solutions": [

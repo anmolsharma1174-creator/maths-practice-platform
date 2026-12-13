@@ -48,18 +48,18 @@
       "difficulty": "advanced",
       "question": "Let y = x^2 e^(-2x). Find the gradient of the tangent to the curve at x = 1.",
       "options": [
-        "0",
+        "e^(-2)",
         "-2e^(-2)",
         "4e^(-2)",
-        "e^(-2)"
+        "0"
       ],
-      "correct_option": "A",
+      "correct_option": "D",
       "answer_value": 0,
       "wrong_option_reasons": [
-        null,
+        "Substituted x = 1 into y rather than into dy/dx",
         "Forgot the u′v term, keeping only x²·(−2e^(−2x))",
         "Sign error on the -2x^2 e^(-2x) term from the chain rule, so the two terms add instead of cancel",
-        "Substituted x = 1 into y rather than into dy/dx"
+        null
       ],
       "solutions": [
         [

@@ -30,13 +30,14 @@
           "Write the equation: 2x + 7 = 19.",
           "Undo the + 7 by subtracting 7 from both sides.",
           "This leaves 2x = 12.",
-          "Undo the × 2 by dividing both sides by 2 to find x."
+          "Undo the × 2 by dividing both sides by 2 to find x.",
+          "12 ÷ 2 = 6, so x = 6."
         ],
         [
           "Think of the equation as a balance with 2x + 7 on the left and 19 on the right.",
           "Take 7 away from each side to keep it balanced.",
           "Split the remaining 12 into 2 equal groups.",
-          "Check your answer by substituting it back into the original equation."
+          "Each group is 6, so x = 6. Check: 2 × 6 + 7 = 12 + 7 = 19."
         ]
       ],
       "id": "q-001"
@@ -66,12 +67,14 @@
           "Write the equation: x ÷ 4 = 5.",
           "Think about which operation undoes division.",
           "Multiply both sides by 4.",
-          "Work out the result to find x."
+          "Work out the result to find x.",
+          "5 × 4 = 20, so x = 20."
         ],
         [
           "Ask yourself: what number divided by 4 gives 5?",
           "Think of 5 equal groups of 4 and find the total.",
-          "Count the total number of items in those groups to find x."
+          "Count the total number of items in those groups to find x.",
+          "5 groups of 4 make 20, so x = 20."
         ]
       ],
       "id": "q-002"
@@ -101,12 +104,14 @@
           "Write the equation: 4 + 2k = 22.",
           "Remove the flagfall by subtracting 4 from both sides.",
           "Divide both sides by 2 to find k.",
-          "State what k means in the context of the taxi trip."
+          "State what k means in the context of the taxi trip.",
+          "22 − 4 = 18 and 18 ÷ 2 = 9, so k = 9: the taxi travelled 9 km."
         ],
         [
           "Find the amount charged for the distance only by taking the $4 flagfall away from $22.",
           "Each kilometre costs $2, so work out how many $2 amounts make up the remaining money.",
-          "Divide the remaining money by 2 and state the number of kilometres."
+          "Divide the remaining money by 2 and state the number of kilometres.",
+          "$22 − $4 = $18, and $18 ÷ $2 = 9, so the taxi travelled 9 km."
         ]
       ],
       "id": "q-003"
@@ -136,12 +141,14 @@
           "Write the equation: 5x - 3 = 2x + 9.",
           "Subtract 2x from both sides to collect the x terms on one side.",
           "Add 3 to both sides to isolate the x terms.",
-          "Divide both sides by the coefficient of x to find x."
+          "Divide both sides by the coefficient of x to find x.",
+          "This gives 3x = 12, so x = 12 ÷ 3 = 4."
         ],
         [
           "Add 3 to both sides first to get 5x = 2x + 12.",
           "Subtract 2x from both sides to collect the x terms.",
-          "Divide both sides by the number in front of x to find x."
+          "Divide both sides by the number in front of x to find x.",
+          "This gives 3x = 12, so x = 12 ÷ 3 = 4."
         ]
       ],
       "id": "q-004"
@@ -171,11 +178,13 @@
           "Write the equation: 4(x + 2) = 28.",
           "Expand the brackets by multiplying both terms inside by 4.",
           "Subtract 8 from both sides.",
-          "Divide both sides by 4 to find x."
+          "Divide both sides by 4 to find x.",
+          "4x + 8 = 28 gives 4x = 20, so x = 20 ÷ 4 = 5."
         ],
         [
           "Divide both sides by 4 first to get x + 2 = 7.",
-          "Subtract 2 from both sides to find x."
+          "Subtract 2 from both sides to find x.",
+          "x = 7 − 2 = 5."
         ]
       ],
       "id": "q-005"

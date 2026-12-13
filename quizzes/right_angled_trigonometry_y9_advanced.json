@@ -160,17 +160,17 @@
       "difficulty": "advanced",
       "question": "A right-angled triangle has an angle of 35°. The side opposite the 35° angle is x cm, and the hypotenuse is (x + 4) cm. Solve for x, correct to one decimal place.",
       "options": [
-        "5.4",
-        "2.3",
         "18.1",
+        "2.3",
+        "5.4",
         "1.5"
       ],
-      "correct_option": "A",
+      "correct_option": "C",
       "answer_value": 5.4,
       "wrong_option_reasons": [
-        null,
-        "Wrote x = 4 sin 35° and forgot to collect the x terms",
         "Used cos 35° instead of sin 35° in the ratio",
+        "Wrote x = 4 sin 35° and forgot to collect the x terms",
+        null,
         "Sign error when collecting terms: wrote x + x sin 35° = 4 sin 35°"
       ],
       "solutions": [

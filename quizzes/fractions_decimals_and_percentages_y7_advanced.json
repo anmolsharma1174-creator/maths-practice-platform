@@ -49,17 +49,17 @@
       "difficulty": "advanced",
       "question": "Express 0.375 as a fraction in simplest form.",
       "options": [
-        "3/8",
-        "8/3",
         "375/1000",
+        "8/3",
+        "3/8",
         "37/100"
       ],
-      "correct_option": "A",
+      "correct_option": "C",
       "answer_value": 0.375,
       "wrong_option_reasons": [
-        null,
-        "Flipped the fraction over, giving 8 over 3",
         "Wrote 0.375 as 375/1000 and did not simplify",
+        "Flipped the fraction over, giving 8 over 3",
+        null,
         "Read 0.375 as 37/100, dropping the last digit"
       ],
       "solutions": [

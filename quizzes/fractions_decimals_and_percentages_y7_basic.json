@@ -120,18 +120,18 @@
       "difficulty": "basic",
       "question": "Which percentage is equal to the fraction 1/5?",
       "options": [
-        "20%",
+        "2%",
         "25%",
         "5%",
-        "2%"
+        "20%"
       ],
-      "correct_option": "A",
+      "correct_option": "D",
       "answer_value": 20,
       "wrong_option_reasons": [
-        null,
+        "Put the decimal point in the wrong place, writing 0.2 as 2%",
         "Confused 1/5 with 1/4, which is 25%",
         "Used the denominator 5 as the percentage",
-        "Put the decimal point in the wrong place, writing 0.2 as 2%"
+        null
       ],
       "solutions": [
         [

@@ -50,7 +50,7 @@ Allowed values: difficulty `basic | moderate | advanced | challenging`; question
 - Tests must not call the real API: pass a fake `reply_fn` instead.
 
 ## Status and what's next (as of 9 Dec 2026)
-Done: Milestones 1–10 (pytest tests, 67 passing) of the Quiz Generator Spec, checked quizzes in advance, shuffling, the Streamlit student app with Practice/Exam modes, README, repo pushed to GitHub (`maths-practice-platform`). 24 checked quizzes in `quizzes/`: basic/moderate/advanced/challenging for each of Years 7–12 (one topic per year).
+Done: Milestones 1–10 (pytest tests, 73 passing) of the Quiz Generator Spec, checked quizzes in advance, shuffling, the Streamlit student app with Practice/Exam modes, README, repo pushed to GitHub (`maths-practice-platform`). 24 checked quizzes in `quizzes/`: basic/moderate/advanced/challenging for each of Years 7–12 (one topic per year).
 
 Milestone 9 result (all 125 questions hand-checked, 9 Dec): 0 wrong answers (0%), 13 explanation problems (10.4%), mostly in advanced/challenging (10 of 60 vs 3 of 65). Most common: wrong-option reasons that don't lead to the option. All 13 fixed.
 

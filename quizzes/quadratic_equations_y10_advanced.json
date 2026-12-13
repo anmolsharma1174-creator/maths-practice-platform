@@ -87,18 +87,18 @@
       "difficulty": "advanced",
       "question": "A rectangular garden has a length that is 3 metres longer than its width. The area of the garden is 88 square metres. What is the width of the garden, in metres?",
       "options": [
-        "8",
+        "11",
         "-8",
         "-11",
-        "11"
+        "8"
       ],
-      "correct_option": "A",
+      "correct_option": "D",
       "answer_value": 8,
       "wrong_option_reasons": [
-        null,
+        "Gave the length (w + 3 = 11) instead of the width",
         "Sign error when factorising, for example writing (w + 8)(w - 11)",
         "Kept the negative root and did not reject it, even though a width cannot be negative",
-        "Gave the length (w + 3 = 11) instead of the width"
+        null
       ],
       "solutions": [
         [
@@ -144,7 +144,8 @@
           "Write y = (x² - 6x + 9) - 9 + 13.",
           "Simplify to get y = (x - 3)² + 4.",
           "Since a squared term is never negative, the smallest value of (x - 3)² is 0, which occurs when x = 3.",
-          "Substitute x = 3 to find the minimum value of y."
+          "Substitute x = 3 to find the minimum value of y.",
+          "y = (3 − 3)² + 4 = 4, so the minimum value of y is 4."
         ],
         [
           "The axis of symmetry of y = ax² + bx + c is x = -b / 2a. Here x = -(-6) / 2 = 3.",

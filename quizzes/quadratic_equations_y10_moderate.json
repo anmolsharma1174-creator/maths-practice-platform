@@ -12,16 +12,16 @@
       "difficulty": "moderate",
       "question": "What is the larger solution of x² − 5x − 14 = 0?",
       "options": [
-        "7",
         "2",
+        "7",
         "-2",
         "-7"
       ],
-      "correct_option": "A",
+      "correct_option": "B",
       "answer_value": 7,
       "wrong_option_reasons": [
-        null,
         "Sign error when factorising as (x - 2)(x + 7) = 0, giving x = 2",
+        null,
         "Chose the negative root (x = -2) instead of the larger root",
         "Reversed the signs when factorising as (x + 7)(x - 2) = 0 and solved x + 7 = 0 to get x = -7"
       ],

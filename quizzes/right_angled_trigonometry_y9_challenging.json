@@ -52,18 +52,18 @@
       "difficulty": "challenging",
       "question": "A right-angled triangle has a hypotenuse of 17 cm. The side adjacent to the angle θ is 8 cm. Find θ to the nearest 0.1°.",
       "options": [
-        "61.9°",
+        "41.4°",
         "118.1°",
         "28.1°",
-        "41.4°"
+        "61.9°"
       ],
-      "correct_option": "A",
+      "correct_option": "D",
       "answer_value": 61.9,
       "wrong_option_reasons": [
-        null,
+        "Used the hypotenuse as the adjacent side, giving tan⁻¹(15/17)",
         "Read the inverse cosine result as an obtuse angle, using 180° minus the answer",
         "Found the other acute angle (90° − θ) by using the sine ratio with the adjacent side",
-        "Used the hypotenuse as the adjacent side, giving tan⁻¹(15/17)"
+        null
       ],
       "solutions": [
         [

@@ -50,17 +50,17 @@
       "difficulty": "challenging",
       "question": "A rectangular garden has an area of 90 m². Its length is 3 m more than twice its width. What is the width of the garden, in metres?",
       "options": [
-        "6",
-        "15",
         "7.5",
+        "15",
+        "6",
         "−7.5"
       ],
-      "correct_option": "A",
+      "correct_option": "C",
       "answer_value": 6,
       "wrong_option_reasons": [
-        null,
-        "Found the length (2w + 3 = 15) instead of the width",
         "Took the magnitude of the negative root (−7.5) and ignored its sign",
+        "Found the length (2w + 3 = 15) instead of the width",
+        null,
         "Accepted the negative root as the width"
       ],
       "solutions": [
@@ -146,14 +146,16 @@
           "Identify a = 2, b = 5 and c = k.",
           "Write the discriminant as 25 − 8k.",
           "Set √(25 − 8k)/2 = 3 and square both sides to remove the root.",
-          "Solve 25 − 8k = 36 for k."
+          "Solve 25 − 8k = 36 for k.",
+          "8k = 25 − 36 = −11, so k = −11/8."
         ],
         [
           "Let the roots be α and β with α − β = 3.",
           "From 2x² + 5x + k = 0, the sum is α + β = −5/2 and the product is αβ = k/2.",
           "Use (α − β)² = (α + β)² − 4αβ.",
           "Substitute: 9 = 25/4 − 4(k/2), which simplifies to 9 = 25/4 − 2k.",
-          "Solve 2k = 25/4 − 9 = −11/4 for k."
+          "Solve 2k = 25/4 − 9 = −11/4 for k.",
+          "k = −11/4 ÷ 2 = −11/8."
         ]
       ],
       "id": "q-004"

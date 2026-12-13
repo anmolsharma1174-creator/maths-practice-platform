@@ -49,16 +49,16 @@
       "difficulty": "advanced",
       "question": "Plan A for a mobile phone costs a $30 monthly fee plus 20 cents per minute of calls. Plan B costs a $12 monthly fee plus 45 cents per minute of calls. For how many minutes of calls do the two plans cost the same?",
       "options": [
-        "72 minutes",
         "42 minutes",
+        "72 minutes",
         "90 minutes",
         "40 minutes"
       ],
-      "correct_option": "A",
+      "correct_option": "B",
       "answer_value": 72,
       "wrong_option_reasons": [
-        null,
         "Added the two monthly fees ($30 + $12) instead of finding the difference between the costs",
+        null,
         "Divided the $18 difference by the Plan A rate of 0.20 only, ignoring the Plan B rate",
         "Divided the $18 difference by the Plan B rate of 0.45 only, ignoring the Plan A rate"
       ],

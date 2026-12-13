@@ -85,7 +85,7 @@ Each question object has exactly these fields: question_type, topic, year_level,
 - year_level: a number, not text.
 - answer_value: the correct answer as a number (for example 12 or 0.75), or null for statement questions.
 - wrong_option_reasons: an array of four items lined up with options: null for the correct option, and for each wrong option, the student mistake that leads to it.
-- solutions: an array of methods. Each method is an array of short steps, in order. Early steps should guide the student without giving the answer away; only the last step states the answer.
+- solutions: an array of methods. Each method is an array of short steps, in order. Early steps should guide the student without giving the answer away; only the last step states the answer. The last step of every method must state the final answer in full (for example "So x = 6.").
 
 ALLOWED VALUES (use only these, spelled exactly)
 - difficulty: {difficulties}

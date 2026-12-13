@@ -12,17 +12,17 @@
       "difficulty": "moderate",
       "question": "A right-angled triangle has hypotenuse 12 cm and one acute angle of 35°. Find the length of the side opposite the 35° angle, correct to one decimal place.",
       "options": [
-        "6.9 cm",
-        "8.4 cm",
         "9.8 cm",
+        "8.4 cm",
+        "6.9 cm",
         "20.9 cm"
       ],
-      "correct_option": "A",
+      "correct_option": "C",
       "answer_value": 6.9,
       "wrong_option_reasons": [
-        null,
-        "Used tan instead of sin, multiplying the hypotenuse by tan 35°",
         "Used cos instead of sin, so found the adjacent side (12 × cos 35°)",
+        "Used tan instead of sin, multiplying the hypotenuse by tan 35°",
+        null,
         "Divided the hypotenuse by sin 35° instead of multiplying"
       ],
       "solutions": [

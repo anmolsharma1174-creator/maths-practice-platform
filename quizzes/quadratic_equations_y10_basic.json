@@ -88,18 +88,18 @@
       "difficulty": "basic",
       "question": "A square vegetable garden has an area of 144 m². What is the side length of the garden?",
       "options": [
-        "12 m",
+        "24 m",
         "36 m",
         "72 m",
-        "24 m"
+        "12 m"
       ],
-      "correct_option": "A",
+      "correct_option": "D",
       "answer_value": 12,
       "wrong_option_reasons": [
-        null,
+        "Doubled the root, confusing the side length with a perimeter calculation",
         "Divided the area by 4 instead of taking the square root",
         "Halved the area instead of taking the square root",
-        "Doubled the root, confusing the side length with a perimeter calculation"
+        null
       ],
       "solutions": [
         [

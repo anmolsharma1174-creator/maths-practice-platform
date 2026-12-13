@@ -12,18 +12,18 @@
       "difficulty": "moderate",
       "question": "Find the gradient of the tangent to the curve y = 2x³ − 3x² at the point where x = 2.",
       "options": [
-        "12",
+        "18",
         "−12",
         "24",
-        "18"
+        "12"
       ],
-      "correct_option": "A",
+      "correct_option": "D",
       "answer_value": 12,
       "wrong_option_reasons": [
-        null,
+        "Differentiated −3x² as −3x, giving f′(x) = 6x² − 3x, then evaluated at x = 2",
         "Reversed the sign of the derivative when substituting",
         "Differentiated only the 2x³ term and left out the −3x² term",
-        "Differentiated −3x² as −3x, giving f′(x) = 6x² − 3x, then evaluated at x = 2"
+        null
       ],
       "solutions": [
         [

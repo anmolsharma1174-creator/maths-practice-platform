@@ -40,7 +40,11 @@ def add_ids(questions):
 def shuffle_options(questions):
     # The AI tends to put the right answer first. Spread the correct answers evenly
     # over A–D (e.g. 5 questions -> A, B, C, D and one extra), in a random order.
-    targets = [position % len(OPTION_LETTERS) for position in range(len(questions))]
+    # The extras go to randomly chosen letters; always using A made A the most
+    # common answer in every 5-question quiz.
+    letters = len(OPTION_LETTERS)
+    full_rounds, extras = divmod(len(questions), letters)
+    targets = list(range(letters)) * full_rounds + random.sample(range(letters), extras)
     random.shuffle(targets)
 
     for question, target in zip(questions, targets):
@@ -66,6 +70,27 @@ def letter_warnings(question):
     return [text for text in texts if re.search(LETTER_REFERENCE, text)]
 
 
+def tidy(text):
+    # "x = −1/5" and "x=-1/5" should match: real minus signs, no spaces or commas
+    return text.replace("−", "-").replace(" ", "").replace(",", "")
+
+
+def answer_warnings(question):
+    # Method numbers whose last step never states the answer: it contains neither
+    # the correct option's text nor answer_value. Statement questions have no
+    # single answer to state, so they're skipped.
+    if question["answer_value"] is None:
+        return []
+    correct = question["options"][OPTION_LETTERS.index(question["correct_option"])]
+    missing = []
+    for method_number, method in enumerate(question["solutions"], start=1):
+        last = tidy(method[-1])
+        numbers = [float(n) for n in re.findall(r"-?\d+(?:\.\d+)?", last)]
+        if tidy(correct) not in last and question["answer_value"] not in numbers:
+            missing.append(method_number)
+    return missing
+
+
 def print_for_review(questions):
     # Everything you need to check each question, in one readable block
     for question in questions:
@@ -81,6 +106,9 @@ def print_for_review(questions):
                 print(f"    {step_number}. {step}")
         for text in letter_warnings(question):
             print(f"  ⚠ Names an option by letter. Check it still matches after shuffling: \"{text}\"")
+        for method_number in answer_warnings(question):
+            last_step = question["solutions"][method_number - 1][-1]
+            print(f"  ⚠ Method {method_number}'s last step doesn't state the answer: \"{last_step}\"")
 
     letters = "".join(question["correct_option"] for question in questions)
     print(f"\nCorrect answers in order: {letters}")

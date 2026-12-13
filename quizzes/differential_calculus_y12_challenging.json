@@ -30,7 +30,8 @@
           "Find the point of tangency by evaluating f(3).",
           "Differentiate to get f′(x) = 3x² − 6x, then find the gradient f′(3).",
           "Write the tangent in the form y = mx + c, using the gradient m and the point (3, f(3)).",
-          "Substitute the point to find c, then state the y-intercept of the tangent."
+          "Substitute the point to find c, then state the y-intercept of the tangent.",
+          "f(3) = 27 − 27 + 2 = 2 and f′(3) = 27 − 18 = 9, so 2 = 9 × 3 + c, giving c = −25. The y-intercept is −25."
         ],
         [
           "Use the point-gradient form y − f(3) = f′(3)(x − 3).",
@@ -47,18 +48,18 @@
       "difficulty": "challenging",
       "question": "Let f(x) = x² e⁻ˣ. Find the non-zero x-coordinate of the stationary point of f.",
       "options": [
-        "2",
+        "−2",
         "0",
         "√2",
-        "−2"
+        "2"
       ],
-      "correct_option": "A",
+      "correct_option": "D",
       "answer_value": 2,
       "wrong_option_reasons": [
-        null,
+        "Dropped the minus sign in the derivative of e⁻ˣ, leading to the factor (2 + x) and a root of −2",
         "Confused stationary points with the zeros of f, giving x = 0 as the answer",
         "Wrote the derivative as e⁻ˣ(2 − x²), so solved x² = 2",
-        "Dropped the minus sign in the derivative of e⁻ˣ, leading to the factor (2 + x) and a root of −2"
+        null
       ],
       "solutions": [
         [
@@ -101,7 +102,8 @@
           "Write the volume as V = x(30 − 2x)².",
           "Differentiate using the product rule to get dV/dx in factorised form.",
           "Solve dV/dx = 0 for 0 < x < 15 and check that the solution gives a maximum.",
-          "Substitute the value of x into V to find the maximum volume."
+          "Substitute the value of x into V to find the maximum volume.",
+          "The solution is x = 5, so V = 5 × (30 − 10)² = 5 × 400 = 2000 cm³."
         ],
         [
           "Expand the volume: V = 900x − 120x² + 4x³.",
@@ -137,7 +139,8 @@
           "Write the surface area as S = 4πr², where both S and r depend on time t.",
           "Use the chain rule: dS/dt = (dS/dr)(dr/dt).",
           "Differentiate S with respect to r to find dS/dr.",
-          "Substitute r = 4 and dr/dt = 0.5, then simplify."
+          "Substitute r = 4 and dr/dt = 0.5, then simplify.",
+          "dS/dr = 8πr, so dS/dt = 8π × 4 × 0.5 = 16π cm²/s (about 50.27 cm²/s)."
         ],
         [
           "Write dS/dt = 8πr · dr/dt using the power rule and the chain rule.",
@@ -173,7 +176,8 @@
           "Simplify the derivative to a single fraction over x².",
           "Solve f′(x) = 0 to find the stationary point.",
           "Check the sign of f′(x) on either side of the stationary point to confirm it is a maximum.",
-          "Substitute the x-value into f(x) to find the maximum value."
+          "Substitute the x-value into f(x) to find the maximum value.",
+          "The stationary point is at x = e, so the maximum value is f(e) = ln(e)/e = 1/e ≈ 0.3679."
         ],
         [
           "Recognise that f′(x) = (1 − ln x)/x² has the same sign as 1 − ln x, because x² > 0.",

@@ -12,17 +12,17 @@
       "difficulty": "challenging",
       "question": "Solve 3(2x − 5) = 4x + 7.",
       "options": [
-        "x = 11",
-        "x = −4",
         "x = 4",
+        "x = −4",
+        "x = 11",
         "x = 6"
       ],
-      "correct_option": "A",
+      "correct_option": "C",
       "answer_value": 11,
       "wrong_option_reasons": [
-        null,
-        "Expanded 3(2x − 5) as 6x + 15 (sign error)",
         "Made a sign error when moving −7 across the equals sign, giving 6x − 15 = 4x − 7",
+        "Expanded 3(2x − 5) as 6x + 15 (sign error)",
+        null,
         "Multiplied 3 by 2x but did not multiply 3 by −5, so the equation became 6x − 5 = 4x + 7"
       ],
       "solutions": [

@@ -48,17 +48,17 @@
       "difficulty": "moderate",
       "question": "A jacket normally costs $80. It is on sale for 35% off. What is the sale price of the jacket?",
       "options": [
-        "$52",
-        "$108",
         "$45",
+        "$108",
+        "$52",
         "$28"
       ],
-      "correct_option": "A",
+      "correct_option": "C",
       "answer_value": 52,
       "wrong_option_reasons": [
-        null,
-        "Added the discount to the price instead of subtracting it",
         "Subtracted the percentage number 35 from $80 as if it were dollars",
+        "Added the discount to the price instead of subtracting it",
+        null,
         "Calculated the discount amount ($28) but gave it as the sale price"
       ],
       "solutions": [
