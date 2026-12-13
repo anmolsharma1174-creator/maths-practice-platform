@@ -9,6 +9,7 @@ from pathlib import Path
 
 import streamlit as st
 
+from dashboard import show_dashboard, passcode_ok, stored_passcode, NO_PASSCODE_MESSAGE
 from questions import check_question, OPTION_LETTERS
 from scores import build_record, save_score
 
@@ -58,7 +59,8 @@ def option_label(position, option):
 # ---------- Session state: what Streamlit remembers between clicks ----------
 
 def reset():
-    st.session_state.screen = "start"     # start -> question -> results
+    # login -> start -> question -> results (students), or login -> dashboard (tutor)
+    st.session_state.screen = "login"
     st.session_state.quiz = None
     st.session_state.mode = PRACTICE
     st.session_state.student_code = ""
@@ -79,6 +81,18 @@ def current_question():
 
 
 # ---------- Button actions ----------
+
+def student_login(code):
+    st.session_state.student_code = code
+    st.session_state.screen = "start"
+
+
+def another_quiz():
+    # Back to choosing a quiz, still signed in as the same student
+    code = st.session_state.student_code
+    reset()
+    student_login(code)
+
 
 def start_quiz(code, quiz, mode):
     st.session_state.student_code = code
@@ -147,22 +161,51 @@ def show_solution(question):
         st.markdown("\n".join(f"{step_number}. {md(step)}" for step_number, step in enumerate(method, start=1)))
 
 
+def login_screen():
+    # One front page: students enter their code, the tutor enters the passcode
+    st.title("Maths Practice")
+    student_tab, tutor_tab = st.tabs(["Student", "Tutor"])
+
+    with student_tab:
+        code = st.text_input("Your student code", placeholder="e.g. S01").strip().upper()
+        code_ok = re.search(STUDENT_CODE_PATTERN, code) is not None
+        if code and not code_ok:
+            st.warning("Your code is S followed by two digits, e.g. S01.")
+        st.button("Continue", type="primary", disabled=not code_ok,
+                  on_click=student_login, args=(code,))
+
+    with tutor_tab:
+        if not stored_passcode():
+            st.info(NO_PASSCODE_MESSAGE)
+            return
+        typed = st.text_input("Tutor passcode", type="password")
+        if st.button("Log in"):
+            if passcode_ok(typed):
+                st.session_state.screen = "dashboard"
+                st.rerun()
+            st.error("That passcode isn't right.")
+
+
 def start_screen():
     st.title("Maths Practice")
+    code = st.session_state.student_code
+    st.caption(f"Signed in as {code}")
+    st.button(f"Not {code}? Switch", on_click=reset)
     quizzes = list_checked_quizzes()
     if not quizzes:
         st.info("No quizzes are ready yet. Ask your tutor to set one up.")
         return
 
-    code = st.text_input("Your student code", placeholder="e.g. S01").strip().upper()
     quiz_name = st.selectbox("Quiz", list(quizzes))
     mode = st.radio("Mode", [PRACTICE, EXAM], captions=[MODE_HELP[PRACTICE], MODE_HELP[EXAM]])
+    st.button("Start", type="primary", on_click=start_quiz, args=(code, quizzes[quiz_name], mode))
 
-    code_ok = re.search(STUDENT_CODE_PATTERN, code) is not None
-    if code and not code_ok:
-        st.warning("Your code is S followed by two digits, e.g. S01.")
-    st.button("Start", type="primary", disabled=not code_ok,
-              on_click=start_quiz, args=(code, quizzes[quiz_name], mode))
+
+def dashboard_screen():
+    # Only reachable through the Tutor tab's passcode check
+    st.set_page_config(page_title="Tutor dashboard", page_icon="📊", layout="wide")
+    st.button("Log out", on_click=reset)
+    show_dashboard()
 
 
 def question_screen():
@@ -246,7 +289,7 @@ def results_screen():
                 show_solution(question)
         st.caption("Your results have been saved.")
 
-    st.button("Start another quiz", type="primary", on_click=reset)
+    st.button("Start another quiz", type="primary", on_click=another_quiz)
 
 
 def scroll_to_top():
@@ -266,5 +309,6 @@ def scroll_to_top():
     )
 
 
-{"start": start_screen, "question": question_screen, "results": results_screen}[st.session_state.screen]()
+{"login": login_screen, "start": start_screen, "question": question_screen,
+ "results": results_screen, "dashboard": dashboard_screen}[st.session_state.screen]()
 scroll_to_top()

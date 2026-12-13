@@ -11,7 +11,7 @@ An AI-assisted maths practice tool for NSW high-school students (Years 7–12). 
 
 - **Stage 1 (done):** `chatbot.py` + `history.py` + `llm.py`: terminal tutor chatbot with saved history.
 - **Stage 2 (mostly done):** quiz generator and student app (below).
-- **Next stages:** Stage 3: check numeric answers with code (SymPy) and measure the wrong-answer rate; Stage 4: tutor dashboard; Stage 5: pilot report; Stage 6: adaptive difficulty.
+- **Next stages:** Stage 3: check numeric answers with code (SymPy) and measure the wrong-answer rate; Stage 4: tutor dashboard (done, 14 Dec); Stage 5: pilot report; Stage 6: adaptive difficulty.
 
 A pilot with my own tutoring students runs 9–18 December 2026.
 
@@ -22,8 +22,10 @@ A pilot with my own tutoring students runs 9–18 December 2026.
 | `questions.py` | Prompt (`build_prompt`), `check_question`, `validate_questions`, `generate_checked_questions` (retries up to `MAX_ATTEMPTS = 3`, takes `reply_fn=get_reply` so tests can pass a fake; `max_tokens = 700 * n + 500`) |
 | `make_quiz.py` | Tutor tool: generate a quiz, shuffle options (correct answers spread over A–D), add ids `q-001…`, print a review, save to `quizzes/` with `"checked": false`. `--reshuffle <file>` re-orders an existing quiz. `--notes <file>` bases the questions on a `.txt`/`.md` notes file |
 | `quiz.py` | Terminal quiz runner (backup to the app). `--sample`, `--file <quiz>`, or on-the-spot generation. Logic / input / output kept in separate functions |
-| `app.py` | **Student app (Streamlit)**: `streamlit run app.py`. Start screen (student code, checked quizzes only, Practice or Exam mode), one question at a time, hints in Practice, results at the end. Uses `st.session_state`; no AI calls |
-| `scores.py` | `load_scores`, `save_score`, `build_record(..., finished=True, mode="practice")` → appends to `scores.json` |
+| `app.py` | **Student app and front page (Streamlit)**: `streamlit run app.py`. Front page has Student and Tutor tabs. Student: code → choose a checked quiz and Practice or Exam mode → one question at a time, hints in Practice → results. Tutor: passcode → dashboard. Screens via `st.session_state.screen` (`login`, `start`, `question`, `results`, `dashboard`); scrolls to the top on each new screen; no AI calls |
+| `dashboard.py` | Tutor dashboard page (`show_dashboard`), shown from app.py's Tutor tab or run alone. Passcode `dashboard_passcode` in `.streamlit/secrets.toml`, checked with `passcode_ok` (`hmac.compare_digest`). Reads `scores.json` only |
+| `progress.py` | Dashboard logic: `real_records` (drops `TEST_CODES = {"S99"}`), `student_summary`, `accuracy_by`, `hardest_questions` (most common wrong answer + the mistake behind it) |
+| `scores.py` | `load_scores`, `save_score`, `build_record(..., finished=True, mode="practice")` → appends to `scores.json`. Each question also stores `answer_text`, so results survive options being reordered |
 | `examples/sample_questions.json` | 5 hand-written questions, one per question type; the first is the one-shot example in the prompt |
 | `quizzes/*.json` | Tutor-checked quizzes |
 | `notes/quality_check.csv` | My hand-check of generated questions (Milestone 9): one row per question, with `answer_correct`, `explanation_ok`, `problem_type` (`none`, `wrong_reason`, `bad_distractor`, `ambiguous_answer`, `position_reference`, `unclear_step`, `formatting`) and notes |
@@ -50,14 +52,17 @@ Allowed values: difficulty `basic | moderate | advanced | challenging`; question
 - Tests must not call the real API: pass a fake `reply_fn` instead.
 
 ## Status and what's next (as of 9 Dec 2026)
-Done: Milestones 1–10 (pytest tests, 73 passing) of the Quiz Generator Spec, checked quizzes in advance, shuffling, the Streamlit student app with Practice/Exam modes, README, repo pushed to GitHub (`maths-practice-platform`). 24 checked quizzes in `quizzes/`: basic/moderate/advanced/challenging for each of Years 7–12 (one topic per year).
+Done: Milestones 1–10 (pytest tests, 88 passing) of the Quiz Generator Spec, checked quizzes in advance, shuffling, the Streamlit student app with Practice/Exam modes, README, repo pushed to GitHub (`maths-practice-platform`). 24 checked quizzes in `quizzes/`: basic/moderate/advanced/challenging for each of Years 7–12 (one topic per year).
 
 Milestone 9 result (all 125 questions hand-checked, 9 Dec): 0 wrong answers (0%), 13 explanation problems (10.4%), mostly in advanced/challenging (10 of 60 vs 3 of 65). Most common: wrong-option reasons that don't lead to the option. All 13 fixed.
 
 Milestone 5: `python make_quiz.py --notes <file>`. `load_notes` refuses files that are missing, not `.txt`/`.md`, empty, over `MAX_NOTES_CHARS = 20000`, or contain a student code; notes go in `<notes>` tags and are treated as reference material, not instructions.
 
+14 Dec: fixed the A-bias in `shuffle_options` (the extra answer in 5-question quizzes always went to A) and rebalanced all quizzes; added final answer steps to 14 questions and `answer_warnings` in the review; tutor dashboard and the Student/Tutor front page. `S99` is the tutor's test code.
+
 Still to do:
-1. Small: a tutor-only view of `scores.json` (per student, per topic).
+1. Update the README (it still describes only Stages 1–2).
+2. Stage 5: pilot report after 18 Dec.
 
 ## Not this project
 A separate project, the Sydney Rentals rebuild (`~/Sydney_rentals_rebuild`), is one I'm writing myself to learn. Don't write code for it; only explain concepts or errors if I ask.

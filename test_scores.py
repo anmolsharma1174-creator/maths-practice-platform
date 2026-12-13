@@ -2,9 +2,9 @@ from scores import build_record, save_score, load_scores
 
 QUESTIONS = [
     {"id": "q-001", "question": "Find 15% of $80.", "topic": "Percentages",
-     "difficulty": "basic", "correct_option": "A"},
+     "difficulty": "basic", "options": ["$12", "$8", "$15", "$68"], "correct_option": "A"},
     {"id": "q-002", "question": "Find 50% of $30.", "topic": "Percentages",
-     "difficulty": "basic", "correct_option": "C"},
+     "difficulty": "basic", "options": ["$60", "$3", "$15", "$50"], "correct_option": "C"},
 ]
 RESULTS = [
     {"number": 1, "answer": "A", "correct": True, "hints_used": 0},
@@ -20,6 +20,11 @@ def test_record_scores_the_quiz():
     assert record["finished"] is True
     assert record["mode"] == "practice"
     assert record["questions"][1]["hints_used"] == 2
+
+
+def test_record_keeps_the_chosen_option_as_text():
+    record = build_record("S01", "Percentages", 8, "basic", QUESTIONS, RESULTS)
+    assert [q["answer_text"] for q in record["questions"]] == ["$12", "$3"]   # answers A and B
 
 
 def test_record_for_a_quiz_stopped_early():

@@ -37,6 +37,9 @@ def build_record(student_code, topic, year_level, difficulty, questions, results
             "topic": question["topic"],
             "difficulty": question["difficulty"],
             "answer": result["answer"],
+            # The chosen option as text too: letters can point elsewhere if a quiz's
+            # options are ever reordered, the text can't ("ABCD".index("C") -> 2)
+            "answer_text": question["options"]["ABCD".index(result["answer"])],
             "correct_option": question["correct_option"],
             "correct": result["correct"],
             "hints_used": result["hints_used"],
@@ -68,7 +71,8 @@ if __name__ == "__main__":
     test_file.unlink(missing_ok=True)
 
     questions = [{"question": "Find 15% of $80.", "topic": "Percentages",
-                  "difficulty": "basic", "correct_option": "A"}]
+                  "difficulty": "basic", "options": ["$12", "$8", "$15", "$68"],
+                  "correct_option": "A"}]
     results = [{"number": 1, "answer": "B", "correct": False, "hints_used": 1}]
 
     record = build_record("S01", "Percentages", 8, "basic", questions, results)
