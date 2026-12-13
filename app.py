@@ -249,4 +249,22 @@ def results_screen():
     st.button("Start another quiz", type="primary", on_click=reset)
 
 
+def scroll_to_top():
+    # Streamlit keeps the scroll position between pages, so a new question or the
+    # results could open part-way down (hiding Questions 1-2 on the results page).
+    # This invisible snippet jumps back to the top. The page and question number in
+    # it make it re-run only when those change, not when an answer is checked.
+    # Only fixed text goes in here (never anything typed by a student or written by
+    # the AI), which is what st.iframe needs to be safe.
+    where = f"{st.session_state.screen}-{st.session_state.index}"
+    st.iframe(
+        f"<script>/* {where} */"
+        "window.parent.document.querySelectorAll('[data-testid=stMain], section')"
+        ".forEach(e => e.scrollTo(0, 0));"
+        "window.parent.scrollTo(0, 0);</script>",
+        height="content",
+    )
+
+
 {"start": start_screen, "question": question_screen, "results": results_screen}[st.session_state.screen]()
+scroll_to_top()
