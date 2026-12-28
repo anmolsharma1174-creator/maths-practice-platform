@@ -2,7 +2,27 @@
 
 An AI-assisted maths practice tool for NSW high-school students (Years 7–12), built while tutoring. Claude writes multiple-choice questions; code checks them, a tutor reviews them, and students sit them in a web app with step-by-step hints and worked solutions. A tutor dashboard shows how each student is going and which mistakes to reteach.
 
-**Status:** Stages 1, 2 and 4 are working: tutor chatbot, quiz generator, student web app and tutor dashboard. A pilot with my own tutoring students runs 9–18 December 2026, using 25 tutor-reviewed quizzes (all four difficulty levels for each of Years 7–12). 88 automated tests.
+**Status:** Stages 1, 2 and 4 are working: tutor chatbot, quiz generator, student web app and tutor dashboard. A pilot with my own tutoring students ran 9–18 December 2026, using 25 tutor-reviewed quizzes (all four difficulty levels for each of Years 7–12). 88 automated tests.
+
+## Screenshots
+
+*All student codes and results shown here are made up.*
+
+**Practice mode:** each hint reveals one more step of the worked solution
+
+<img src="screenshots/practice-hint.png" alt="A practice question about a taxi fare, with the first hint showing" width="600">
+
+**Results:** the mistake behind the wrong answer, then every solution method
+
+<img src="screenshots/results.png" alt="Results page showing 4 out of 5, with the wrong answer explained and two worked solutions" width="600">
+
+**Tutor dashboard:** progress per student, accuracy by topic and difficulty, and what to reteach
+
+<img src="screenshots/dashboard.png" alt="Tutor dashboard with student progress, accuracy charts and the questions answered wrong most often" width="800">
+
+**Front page:** one login page for students and the tutor
+
+<img src="screenshots/front-page.png" alt="Front page with Student and Tutor tabs and a student code box" width="600">
 
 ## What it does
 
