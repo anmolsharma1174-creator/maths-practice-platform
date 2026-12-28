@@ -2,7 +2,7 @@
 
 ## Who I am and how I want to work
 - I'm Anmol, a UTS student building this as a portfolio project (data / ML / AI roles) while tutoring maths.
-- I'm still learning Python. **Ask before editing files or running commands that change things**, keep changes small, and **after each change explain what it does and why** in plain English, so I can explain it in interviews.
+- **Ask before editing files or running commands that change things**, keep changes small, and **after each change explain what it does and why** in plain English, so I can explain it in interviews.
 - Don't rewrite working code unless I ask. Prefer the existing style: plain functions, clear names, short comments, no classes.
 - Mac, VS Code, Python 3.13, venv in `.venv/` (activate with `source .venv/bin/activate`).
 
